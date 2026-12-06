@@ -1,0 +1,28 @@
+{
+ "label": "B1 rerun: original frozen Boolean, all fields, same day as the variants",
+ "query": "(\"large language model\" OR \"large language models\" OR LLM OR LLMs OR ChatGPT OR \"GPT-4\") AND (\"Boolean query\" OR \"Boolean queries\" OR \"Boolean search\" OR \"search strategy\" OR \"search strategies\" OR \"search query\" OR \"search queries\") AND (\"systematic review\" OR \"systematic reviews\")",
+ "total": 6637,
+ "run_at": "2026-12-06",
+ "dois": [
+  "10.1093/jamiaopen/ooae098",
+  "10.1145/3673791.3698432",
+  "10.1002/hkj2.70085",
+  "10.1136/bmjdhai-2025-000017",
+  "10.48550/arxiv.2607.26670",
+  "10.1101/2025.09.18.25335860",
+  "10.1002/pra2.1039",
+  "10.1093/jamia/ocaf063",
+  "10.3390/info16060489",
+  "10.1002/pra2.1290",
+  "10.2196/52597",
+  "10.3390/bioengineering13030365",
+  "10.1101/2023.08.07.23293769",
+  "10.21203/rs.3.rs-5128451/v2",
+  "10.2196/76947",
+  "10.1101/2025.06.11.25329442",
+  "10.1101/2024.08.11.24311828",
+  "10.1136/bjo-2024-326254",
+  "10.1093/jamia/ocaf233",
+  "10.3390/informatics13100160"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "label": "V2 plus AI terms, OR a title-only branch (LLM/AI term AND Boolean/search-strategy term in title)",
+ "query": "((title:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR \"artificial intelligence\" OR AI OR chatbot OR chatbots) OR abstract:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR \"artificial intelligence\" OR AI OR chatbot OR chatbots)) AND title:(Boolean OR \"search strategy\" OR \"search strategies\" OR \"search string\" OR \"search strings\" OR \"search query\" OR \"search queries\" OR \"query generation\" OR \"query formulation\" OR \"query refinement\" OR \"literature search\" OR \"literature searches\" OR \"literature searching\" OR \"database search\" OR \"database searching\" OR \"systematic searching\" OR \"scholarly search\") AND (title:(\"systematic review\" OR \"systematic reviews\" OR \"systematic literature review\" OR \"systematic literature reviews\" OR \"evidence synthesis\" OR \"scoping review\" OR \"scoping reviews\") OR abstract:(\"systematic review\" OR \"systematic reviews\" OR \"systematic literature review\" OR \"systematic literature reviews\" OR \"evidence synthesis\" OR \"scoping review\" OR \"scoping reviews\"))) OR (title:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR \"artificial intelligence\" OR AI OR chatbot OR chatbots) AND title:(Boolean OR \"search strategy\" OR \"search strategies\" OR \"search string\" OR \"search strings\" OR \"systematic searching\" OR \"literature searches\"))",
+ "total": 207,
+ "run_at": "2026-12-06",
+ "dois": [
+  "10.2196/51187",
+  "10.1177/03400352241263532",
+  "10.1089/lap.2024.0277",
+  "10.5753/sbes.2025.11612",
+  "10.1136/rapm-2024-106231",
+  "10.18260/1-2--47414",
+  "10.48550/arxiv.2602.00005",
+  "10.69528/jkmla.2025.52.1.28",
+  "10.17802/2306-1278-2026-15-4-153-163",
+  "10.1111/jnu.70076",
+  "10.5753/sbes.2026.27478",
+  "10.1177/10926429251393122",
+  "10.1017/rsm.2025.10034",
+  "10.3390/publications14020036",
+  "10.1093/jamiaopen/ooae098",
+  "10.2174/0115748936492177260915061800",
+  "10.1145/3726302.3730329",
+  "10.48550/arxiv.2505.07155",
+  "10.48550/arxiv.2302.03495",
+  "10.1111/hir.12517"
+ ]
+}

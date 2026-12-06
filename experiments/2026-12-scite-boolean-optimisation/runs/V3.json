@@ -1,0 +1,28 @@
+{
+ "label": "Expanded vocabulary; all three concepts in title or abstract",
+ "query": "(title:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR chatbot OR chatbots) OR abstract:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR chatbot OR chatbots)) AND (title:(Boolean OR \"search strategy\" OR \"search strategies\" OR \"search string\" OR \"search strings\" OR \"search query\" OR \"search queries\" OR \"query generation\" OR \"query formulation\" OR \"query refinement\" OR \"literature search\" OR \"literature searches\" OR \"literature searching\" OR \"database search\" OR \"database searching\" OR \"systematic searching\" OR \"scholarly search\") OR abstract:(Boolean OR \"search strategy\" OR \"search strategies\" OR \"search string\" OR \"search strings\" OR \"search query\" OR \"search queries\" OR \"query generation\" OR \"query formulation\" OR \"query refinement\" OR \"literature search\" OR \"literature searches\" OR \"literature searching\" OR \"database search\" OR \"database searching\" OR \"systematic searching\" OR \"scholarly search\")) AND (title:(\"systematic review\" OR \"systematic reviews\" OR \"systematic literature review\" OR \"systematic literature reviews\" OR \"evidence synthesis\" OR \"scoping review\" OR \"scoping reviews\") OR abstract:(\"systematic review\" OR \"systematic reviews\" OR \"systematic literature review\" OR \"systematic literature reviews\" OR \"evidence synthesis\" OR \"scoping review\" OR \"scoping reviews\"))",
+ "total": 649,
+ "run_at": "2026-12-06",
+ "dois": [
+  "10.1038/s41746-026-03054-x",
+  "10.1093/jamiaopen/ooae098",
+  "10.2196/52597",
+  "10.1136/rapm-2024-106231",
+  "10.5753/sbes.2026.27478",
+  "10.1093/ejo/cjae011",
+  "10.3352/jeehp.2025.22.36",
+  "10.1101/2025.06.11.25329442",
+  "10.1177/10225536261459518",
+  "10.1101/2023.09.03.23294842",
+  "10.1093/eurpub/ckae144.686",
+  "10.48550/arxiv.2602.00005",
+  "10.7717/peerj-cs.2822",
+  "10.1093/jamia/ocae035",
+  "10.1101/2024.10.30.24316199",
+  "10.5753/sbes.2025.11612",
+  "10.1186/s12874-026-02941-x",
+  "10.1111/jnu.70076",
+  "10.21580/daluang.v6i1.2026.32053",
+  "10.1371/journal.pone.0341631"
+ ]
+}
