@@ -73,6 +73,52 @@ V2's complete result set is only 48 records (40 distinct works). It contains 25 
 For scale, from the original experiment (same P@20 definition): Scite keywords 0.35, Consensus
 question 0.55, Undermind semantic search 0.65, both deep research agents 0.80.
 
+## Against the best Undermind and Consensus basic searches
+
+Undermind's hypothetical abstract and Consensus's natural-language question were the best basic
+runs of those services in the original experiment; their figures are copied from its
+[metrics.csv](../2026-12-mcp-query-formulation/analysis/metrics.csv). R@20 here counts only the
+original 28 grade-2 works, so it matches the original figures. Rebuild with
+`python tools/compare.py`, which also writes `analysis/comparison.csv`.
+
+**Primary reading**
+
+| Run | P@10 | P@20 | R@20 | nDCG@10 | nDCG@20 |
+|---|---|---|---|---|---|
+| Undermind, hypothetical abstract | 1.00 | 0.65 | 0.46 | 1.000 | 0.822 |
+| Consensus, natural-language question | 0.70 | 0.55 | 0.39 | 0.827 | 0.749 |
+| Scite, original Boolean (4 Dec) | 0.40 | 0.20 | 0.14 | 0.642 | 0.448 |
+| Scite, original Boolean rerun (6 Dec) | 0.40 | 0.20 | 0.14 | 0.642 | 0.449 |
+| Scite V1: original terms, title or abstract only | 0.50 | 0.30 | 0.18 | 0.696 | 0.537 |
+| Scite V3: wider vocabulary, title or abstract | 0.40 | 0.40 | 0.21 | 0.419 | 0.437 |
+| Scite V4: search concept in title, no systematic-review concept | 0.60 | 0.35 | 0.18 | 0.629 | 0.441 |
+| **Scite V2: search concept in title (recommended)** | **0.90** | **0.85** | **0.36** | **0.907** | **0.889** |
+| Scite V5: V2 plus AI terms and a title-only branch | 0.90 | 0.80 | 0.36 | 0.956 | 0.889 |
+
+**Strict reading.** The Undermind and Consensus rows do not change, because neither returned an
+"LLM as literature finder" study in its top 20. Of the Scite rows, only these change:
+
+| Run | P@10 | P@20 | R@20 | nDCG@10 | nDCG@20 |
+|---|---|---|---|---|---|
+| Scite V3 | 0.40 | 0.35 | 0.21 | 0.419 | 0.414 |
+| Scite V4 | 0.50 | 0.25 | 0.18 | 0.482 | 0.323 |
+| Scite V2 | 0.60 | 0.70 | 0.36 | 0.672 | 0.737 |
+| Scite V5 | 0.70 | 0.65 | 0.36 | 0.736 | 0.721 |
+
+How to read it:
+
+- **V2 leads Undermind on precision at rank 20 but not at rank 10, and finds fewer of the original
+  relevant works** (R@20 0.36 against 0.46). Undermind's whole top 10 is relevant.
+- **Under the strict reading, V2's lead over Consensus narrows to precision only** (P@20 0.70
+  against 0.55; nDCG@20 0.737 against 0.749).
+- **V2 also returns relevant works outside the original pool,** which the R@20 column does not
+  credit. Against all 39 grade-2 works now known, V2's R@20 is 0.44. Undermind and Consensus were
+  not rescored against that larger set, because their lists were judged only within the original pool.
+- **Not like for like.** Undermind and Consensus ran once on 4 December with queries fixed in advance.
+  The Scite variants were built on 6 December after seeing which works were relevant.
+- **Either way, Scite's weak Boolean result came mainly from how the query was built,** not from
+  Boolean searching as such.
+
 ## Interpretation
 
 - **Field restriction plus putting the most discriminating concept in the title is what worked.**
@@ -126,3 +172,5 @@ Send it as one line in `term`.
 - `tools/score.py`: recomputes everything from the files above and the original experiment's
   `pool/works.json` and `judgements/judgements.csv`. Run `python tools/score.py`; it writes
   `analysis/metrics.csv`.
+- `tools/compare.py`: the comparison with Undermind and Consensus above. Run
+  `python tools/compare.py`; it writes `analysis/comparison.csv`.
