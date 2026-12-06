@@ -1,0 +1,19 @@
+reading,run,label,P@10,P@20,R@20,nDCG@10,nDCG@20
+primary,B7,"Undermind, hypothetical abstract",1.0,0.65,0.464,1.0,0.822
+primary,B6,"Consensus, natural-language question",0.7,0.55,0.393,0.827,0.749
+primary,B1,"Scite, original Boolean (4 Dec)",0.4,0.2,0.143,0.642,0.448
+primary,B1r,"Scite, original Boolean rerun (6 Dec)",0.4,0.2,0.143,0.642,0.449
+primary,V1,"Scite V1: original terms, title or abstract only",0.5,0.3,0.179,0.696,0.537
+primary,V3,"Scite V3: wider vocabulary, title or abstract",0.4,0.4,0.214,0.419,0.437
+primary,V4,"Scite V4: search concept in title, no systematic-review concept",0.6,0.35,0.179,0.629,0.441
+primary,V2,Scite V2: search concept in title (recommended),0.9,0.85,0.357,0.907,0.889
+primary,V5,Scite V5: V2 plus AI terms and a title-only branch,0.9,0.8,0.357,0.956,0.889
+strict,B7,"Undermind, hypothetical abstract",1.0,0.65,0.464,1.0,0.822
+strict,B6,"Consensus, natural-language question",0.7,0.55,0.393,0.827,0.749
+strict,B1,"Scite, original Boolean (4 Dec)",0.4,0.2,0.143,0.642,0.448
+strict,B1r,"Scite, original Boolean rerun (6 Dec)",0.4,0.2,0.143,0.642,0.449
+strict,V1,"Scite V1: original terms, title or abstract only",0.5,0.3,0.179,0.696,0.537
+strict,V3,"Scite V3: wider vocabulary, title or abstract",0.4,0.35,0.214,0.419,0.414
+strict,V4,"Scite V4: search concept in title, no systematic-review concept",0.5,0.25,0.179,0.482,0.323
+strict,V2,Scite V2: search concept in title (recommended),0.6,0.7,0.357,0.672,0.737
+strict,V5,Scite V5: V2 plus AI terms and a title-only branch,0.7,0.65,0.357,0.736,0.721
