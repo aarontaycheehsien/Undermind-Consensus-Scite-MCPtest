@@ -164,7 +164,7 @@ Studies*, which only Scite's natural-language search returned.
 |---|---|
 | Scite's Boolean query is its weakest | **Held in all three.** P@20 0.20 each time, against 0.30 to 0.35 for keywords and the question. Under the Codex judge, its nDCG@20 (0.449) almost equals the question's (0.451) |
 | The Consensus question beats its Boolean and keyword queries | **Held in all three.** P@20 0.55 against 0.40; nDCG@20 0.749 against 0.602 and 0.604 |
-| Undermind's hypothetical abstract is the best basic search | **Held in all three** under the primary grading (P@20 0.65, nDCG@20 0.822). The R1-reversed sensitivity cannot be repeated for Codex, whose judgement file does not record which rule applied |
+| Undermind's hypothetical abstract is the best basic search | **Held in all three** under the primary grading (P@20 0.65, nDCG@20 0.822). In each run's own sensitivity analysis S1, reversing rule R1 puts the Consensus question ahead (P@20 0.75 against 0.65; nDCG@20 0.841 against 0.822). The common relevance set cannot repeat S1, because Codex's judgement file does not record which rule applied |
 | Deep research finds works the basic searches miss | **Held in all three.** 10 or 11 grade-2 works per run came only from deep research |
 | Undermind keeps finding relevant works beyond rank 20 | **Held in all three.** 17 to 19 grade-2 works at rank 20, then 26 at rank 30 in every run |
 | At rank 20, D1 against D2 depends on rule R1 | **Not supported.** It depended on which list each deep run happened to return. D1 was never below D2 under the common grades, but the gap was 0.05, 0.05 and 0.20, from three runs |
