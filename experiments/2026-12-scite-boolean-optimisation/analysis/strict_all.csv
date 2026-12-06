@@ -1,0 +1,15 @@
+run,label,P@10,P@20,R@20,nDCG@10,nDCG@20,grade2_top20
+B1,"Scite, Boolean (original)",0.4,0.2,0.121,0.642,0.448,4
+B2,"Scite, keywords",0.5,0.35,0.212,0.658,0.56,7
+B3,"Scite, question",0.4,0.3,0.182,0.606,0.485,6
+B4,"Consensus, Boolean",0.5,0.4,0.242,0.671,0.602,8
+B5,"Consensus, keywords",0.6,0.4,0.242,0.681,0.604,8
+B6,"Consensus, question",0.7,0.55,0.333,0.827,0.749,11
+B7,"Undermind, hypothetical abstract",1.0,0.65,0.394,1.0,0.822,13
+D1,Undermind deep search,1.0,0.8,0.485,1.0,0.899,16
+D2,Consensus deep research,0.9,0.8,0.485,0.951,0.893,16
+V1,"Scite V1: original terms, title or abstract",0.5,0.3,0.182,0.696,0.537,6
+V3,"Scite V3: wider vocabulary, title or abstract",0.4,0.35,0.212,0.419,0.414,7
+V4,"Scite V4: search concept in title, no review concept",0.5,0.25,0.152,0.482,0.323,5
+V2,Scite V2: search concept in title,0.6,0.7,0.424,0.672,0.737,14
+V5,Scite V5: V2 plus AI terms and title-only branch,0.7,0.65,0.394,0.736,0.721,13
