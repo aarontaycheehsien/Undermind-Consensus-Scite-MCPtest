@@ -1,0 +1,39 @@
+# Undermind, Consensus and Scite: an MCP search experiment and two replications
+
+This repository holds an experiment comparing three academic search services through their
+MCP servers (Model Context Protocol, the interface an AI agent uses to call a service). It
+also holds two replications of that experiment and a comparison across all three runs.
+
+The services are Scite, Consensus and Undermind. On one topic, the experiment compared
+Boolean, keyword and natural-language queries in basic search, and the two deep research
+agents (Undermind deep search and Consensus deep research). Everything is recorded: the
+pre-registered protocol, every tool call with its verbatim (redacted) response, the pooled
+results, the relevance judgements and the scripts that compute the metrics.
+
+**Status: provisional.** Relevance was judged by language models, and no person has checked
+the grades. One topic, three runs on one day.
+
+## Contents
+
+| Folder | What it is | Agent and model |
+|---|---|---|
+| [`experiments/2026-12-mcp-query-formulation/`](experiments/2026-12-mcp-query-formulation/) | The original experiment, with the draft appendix for the post "Not all academic search MCP servers are created equal" and the replication instructions | Claude Code, Claude Opus 5.5, high effort |
+| [`experiments/2026-12-mcp-query-formulation-codex/`](experiments/2026-12-mcp-query-formulation-codex/) | Replication 1 | OpenAI Codex, GPT-6 |
+| [`experiments/2026-12-mcp-query-formulation-opus/`](experiments/2026-12-mcp-query-formulation-opus/) | Replication 2 | Claude Code, Claude Opus 5.5, high effort |
+| [`experiments/2026-12-mcp-query-formulation-three-way/`](experiments/2026-12-mcp-query-formulation-three-way/) | Post hoc comparison of all three runs | |
+
+Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
+Each folder's README explains its files and how to rebuild its figures. The scripts need only
+Python 3 and its standard library.
+
+## Main findings so far
+
+- The basic searches returned the same lists in all three runs, and the findings about query
+  formulation held each time.
+- The deep research agents returned different lists on each run: Consensus deep research
+  more so than Undermind deep search. One run per service cannot rank them.
+
+## Provenance
+
+The work was moved here from another repository with its commit history.
+[PROVENANCE.md](PROVENANCE.md) maps the commit hashes cited in the READMEs to this repository.
