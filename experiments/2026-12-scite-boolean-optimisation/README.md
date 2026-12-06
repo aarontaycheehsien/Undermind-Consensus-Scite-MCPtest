@@ -174,3 +174,7 @@ Send it as one line in `term`.
   `analysis/metrics.csv`.
 - `tools/compare.py`: the comparison with Undermind and Consensus above. Run
   `python tools/compare.py`; it writes `analysis/comparison.csv`.
+- `tools/strict_all.py`: every run of the original experiment (basic and deep) and every Scite
+  variant, scored under the strict reading only, with recall out of all 33 works graded 2 under
+  that reading. Run `python tools/strict_all.py`; it writes `analysis/strict_all.csv`. These are the
+  figures in Appendix D of the draft post.
