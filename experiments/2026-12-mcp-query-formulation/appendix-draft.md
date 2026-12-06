@@ -2,7 +2,7 @@
 
 Would I have got better results if I had not used strict Boolean in Scite? Would Boolean have helped or hurt in Consensus? And how do the two deep research agents compare once you look past the first 20 results? To find out, I ran a separate experiment on the same research question, designed in advance and logged end to end.
 
-The searches were run by Claude Code connected to the three MCP servers. Everything (the protocol, every tool call and its verbatim response, the pool, the relevance judgements and the scripts that compute the metrics) is on GitHub: [experiment folder](https://github.com/aarontaycheehsien/Information-retrieval-crashcourse/tree/ccr-049bc709-cmntmo/experiments/2026-12-mcp-query-formulation).
+The searches were run by Claude Code connected to the three MCP servers. Everything (the protocol, every tool call and its verbatim response, the pool, the relevance judgements and the scripts that compute the metrics) is on GitHub: [experiment folder](https://github.com/aarontaycheehsien/Undermind-Consensus-Scite-MCPtest/tree/main/experiments/2026-12-mcp-query-formulation).
 
 ## Design
 
