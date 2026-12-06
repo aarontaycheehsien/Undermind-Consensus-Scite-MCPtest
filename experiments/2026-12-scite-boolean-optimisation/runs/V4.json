@@ -1,0 +1,28 @@
+{
+ "label": "Expanded vocabulary; LLM concept in title or abstract; search concept in title; no systematic-review concept",
+ "query": "(title:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR chatbot OR chatbots) OR abstract:(\"large language model\" OR \"large language models\" OR \"language model\" OR \"language models\" OR LLM OR LLMs OR ChatGPT OR GPT OR \"GPT-4\" OR \"generative AI\" OR \"generative artificial intelligence\" OR chatbot OR chatbots)) AND title:(Boolean OR \"search strategy\" OR \"search strategies\" OR \"search string\" OR \"search strings\" OR \"search query\" OR \"search queries\" OR \"query generation\" OR \"query formulation\" OR \"query refinement\" OR \"literature search\" OR \"literature searches\" OR \"literature searching\" OR \"database search\" OR \"database searching\" OR \"systematic searching\" OR \"scholarly search\")",
+ "total": 294,
+ "run_at": "2026-12-06",
+ "dois": [
+  "10.1089/lap.2024.0277",
+  "10.3389/fdata.2025.1611389",
+  "10.1111/jnu.70076",
+  "10.65521/ijacte.v14i1.795",
+  "10.3390/fi16120438",
+  "10.17802/2306-1278-2026-15-4-153-163",
+  "10.1093/jamiaopen/ooae098",
+  "10.1136/rapm-2024-106231",
+  "10.48550/arxiv.2602.00005",
+  "10.2174/0115748936492177260915061800",
+  "10.1002/tee.70313",
+  "10.65521/mjret.v13i2.3366",
+  "10.47392/irjaem.2025.0189",
+  "10.3390/info17030258",
+  "10.70917/ijcisim-2026-4353",
+  "10.2196/51187",
+  "10.31891/csit-2025-4-11",
+  "10.58425/ajt.v4i1.352",
+  "10.22541/au.174491149.99244128/v1",
+  "10.48550/arxiv.2512.04852"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "label": "V1 frozen Boolean, each concept restricted to title OR abstract",
+ "query": "(title:(\"large language model\" OR \"large language models\" OR LLM OR LLMs OR ChatGPT OR \"GPT-4\") OR abstract:(\"large language model\" OR \"large language models\" OR LLM OR LLMs OR ChatGPT OR \"GPT-4\")) AND (title:(\"Boolean query\" OR \"Boolean queries\" OR \"Boolean search\" OR \"search strategy\" OR \"search strategies\" OR \"search query\" OR \"search queries\") OR abstract:(\"Boolean query\" OR \"Boolean queries\" OR \"Boolean search\" OR \"search strategy\" OR \"search strategies\" OR \"search query\" OR \"search queries\")) AND (title:(\"systematic review\" OR \"systematic reviews\") OR abstract:(\"systematic review\" OR \"systematic reviews\"))",
+ "total": 108,
+ "dois": [
+  "10.1093/jamiaopen/ooae098",
+  "10.48550/arxiv.2602.00005",
+  "10.48550/arxiv.2302.03495",
+  "10.1093/ejo/cjae011",
+  "10.12923/pielxxiw-2025-0002",
+  "10.1101/2025.09.18.25335860",
+  "10.1038/s41746-024-01157-x",
+  "10.2196/preprints.85051",
+  "10.3352/jeehp.2025.22.36",
+  "10.1101/2024.09.18.24313828",
+  "10.1002/pra2.1039",
+  "10.1017/rsm.2025.10034",
+  "10.2196/88163",
+  "10.1136/bmjdhai-2025-000017",
+  "10.21203/rs.3.rs-7265470/v1",
+  "10.3389/fmed.2026.1803921",
+  "10.2196/101785",
+  "10.1002/hkj2.70085",
+  "10.1101/2025.06.10.25329350",
+  "10.2196/preprints.76734"
+ ]
+}

@@ -1,0 +1,63 @@
+doi,work,grade,strict_grade,rule,evidence,title
+10.48550/arxiv.2505.07155,W046,2,2,version of pooled work W046,title,Reassessing Large Language Model Boolean Query Generation for Systematic Reviews (arXiv)
+10.2196/preprints.85051,W006,1,1,version of pooled work W006,title,MedRAGent (JMIR preprint)
+10.6084/m9.figshare.c.7005068,W079,2,2,version of pooled work W079 (figshare collection),title,Development of search strategies for systematic reviews in health using ChatGPT
+10.6084/m9.figshare.c.7005068.v1,W079,2,2,version of pooled work W079 (figshare collection),title,Development of search strategies for systematic reviews in health using ChatGPT
+10.6084/m9.figshare.26658613,W079,2,2,supplementary file of W079 counted as a later copy,title,Additional file 1 of Development of search strategies for systematic reviews in health using ChatGPT
+10.6084/m9.figshare.26658613.v1,W079,2,2,supplementary file of W079 counted as a later copy,title,Additional file 1 of Development of search strategies for systematic reviews in health using ChatGPT
+10.12923/pielxxiw-2025-0002,,2,2,core,abstract,Evidence-based advanced prompt engineering in nursing research: quality analysis of ChatGPT-generated Boolean search query
+10.18260/1-2--47414,,2,2,core,abstract,Exploring Generative AI and Natural Language Processing to Develop Search Strategies for Systematic Reviews
+10.5753/sbes.2026.27478,,2,2,review whose main subject is the topic,abstract,Towards the use of LLMs to generate search strings in Systematic Literature Review in Software Engineering
+10.1007/978-981-92-1766-3_37,,2,2,core,title only,Dynamic Search Query Refinement Using LLMs for Systematic Literature Review
+10.1080/02763869.2026.2758125,,2,2,core,title only,Reproducibility and query-level agreement of ChatGPT-5-based PubMed search strategies for rehabilitation systematic reviews
+10.1111/hir.12517,,2,2,R5,abstract,ChatGPT: Game-changer or wildcard for systematic searching?
+10.2196/51187,,2,1,W037 precedent: LLM as literature finder for a systematic review,abstract,The Use of Generative AI for Scientific Literature Searches for Systematic Reviews: ChatGPT and Microsoft Bing AI Performance Evaluation
+10.1089/lap.2024.0277,,2,1,W037 precedent: LLM as literature finder checked against systematic reviews,abstract,The Role of AI Large Language Models in Literature Search Assistance to Evaluate Inguinal Hernia Repair Approaches
+10.1177/10926429251393122,,2,1,W037 precedent: LLM as literature finder checked against systematic reviews,abstract,The Role of AI Large Language Models in Literature Search Assistance to Evaluate the Impact of Smoking on Hernia Repairs
+10.1186/s12874-026-02941-x,,2,1,W037 precedent: LLM vs conventional search for a scoping review,abstract,Large language models vs. conventional search in identifying delirium guidelines for a scoping review
+10.20517/2347-9264.2024.99,,2,1,W037 precedent: AI tools vs manual systematic literature search,abstract,Artificial intelligence versus human researcher performance for systematic literature searches
+10.3390/publications14020036,,1,1,R4: query design with generative AI mainly for bibliometric retrieval,abstract,Literature Search Query in Academic Databases: Artificial Intelligence Think Tank Guideline for Literature Reviews
+10.2139/ssrn.6446227,X01,1,1,R4: AI search tools for clinical evidence; SR comparison is a subanalysis,abstract,Comparative Evaluation of AI-Assisted Literature Search Tools for Identifying Clinically Meaningful Evidence (preprint)
+10.1093/ehjdh/ztag125,X01,1,1,R4: version of the SSRN preprint above,abstract,Comparative evaluation of AI-assisted literature search tools ... in cardiology
+10.5195/jmla.2026.2284,,1,1,R4,abstract,Comparing AI chat tools and PubMed for medical literature searches
+10.48550/arxiv.2209.08687,,1,1,R2: pre-trained (BERT-style) language models for MeSH suggestion,abstract,Automated MeSH Term Suggestion for Effective Query Formulation in Systematic Reviews Literature Search
+10.17802/2306-1278-2026-15-4-153-163,,1,1,other SR stage (abstract screening),abstract,Using Large Language Models for Literature Search in Cardiovascular Surgery Systematic Reviews and Meta-Analyses
+10.1101/2024.09.18.24313828,,1,1,other SR stage (study selection),abstract,Leveraging large language models for systematic reviewing: HIV medication adherence
+10.21203/rs.3.rs-7265470/v1,,1,1,R1,abstract,SPECTRUM SRA: An R Shiny Application to Automate Systematic Reviews Using AI and LLMs
+10.1177/10225536261459518,,1,1,other SR stage (quality assessment),title only,Automating methodological quality assessment in orthopedic systematic reviews using large language models
+10.1093/eurpub/ckae144.686,,1,1,other SR stage (screening),title only,Capability of ChatGPT to support the screening process of scoping reviews
+10.7717/peerj-cs.2822,,1,1,other SR stage (screening),title only,Validation of automated paper screening for esophagectomy systematic review using large language models
+10.1079/searchrxiv.2026.01549,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategy for a systematic review of evaluation practice in biological language models (PubMed)
+10.1079/searchrxiv.2026.01550,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategy ... biological language models (PubMed Central)
+10.1079/searchrxiv.2026.01551,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategy ... biological language models (IEEE Explore)
+10.1079/searchrxiv.2026.01552,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategy ... biological language models (ACM)
+10.17605/osf.io/gd3pv,,0,0,search-strategy deposit for a review about generative AI,title only,Scoping review search strategy and data extraction: generative AI in tertiary health education
+10.5281/zenodo.24404200,,0,0,search-strategy deposit for a review about generative AI,title only,Search strategy validation for the scoping review Generative AI and Adaptive Epistemology in Social Research
+10.5281/zenodo.24404201,,0,0,search-strategy deposit for a review about generative AI,title only,Search strategy validation ... (second DOI)
+10.5281/zenodo.23082995,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategies ... for a scoping review of ... multimodal large language model studies
+10.5281/zenodo.23082996,,0,0,search-strategy deposit for a review about LLMs,title only,Search strategies ... (second DOI)
+10.1038/s41746-024-01157-x,,0,0,LLM-topic review,title only,The ethics of ChatGPT in medicine and healthcare: a systematic review on LLMs
+10.3352/jeehp.2025.22.36,,0,0,LLM-topic review,title only,Performance of large language models in medical licensing examinations: a systematic review and meta-analysis
+10.2196/88163,,0,0,LLM-topic review protocol,title only,Applications of Large Language Models in Ovarian Cancer Management: Protocol for a Systematic Review
+10.3389/fmed.2026.1803921,,0,0,LLM-topic review,title only,Use of large language models for providing automated feedback in medical imaging education: a systematic review
+10.2196/101785,,0,0,LLM-topic review,title only,Large Language Models (LLMs) in Mental Health: Scoping Review
+10.1101/2025.06.10.25329350,,0,0,LLM-topic review protocol,title only,Large Language Models for Sentiment Analysis in Healthcare: A Systematic Review Protocol
+10.2196/preprints.76734,,0,0,LLM-topic review,title only,Large Language Models in Cardiology: A Systematic Review (Preprint)
+10.1038/s41746-026-03054-x,,0,0,LLM-topic review,title only,A scoping review on the mental health harms of LLM-based chatbots
+10.1101/2023.09.03.23294842,,0,0,LLM-topic review,title only,How Large Language Models Perform on the USMLE: A Systematic Review
+10.1093/jamia/ocae035,,0,0,not about search,title only,Large language models and generative AI in telehealth: a responsible use lens
+10.1101/2024.10.30.24316199,,0,0,LLM-topic review,title only,Clinical Applications and Limitations of Large Language Models in Nephrology: A Systematic Review
+10.21580/daluang.v6i1.2026.32053,,0,0,LLM-topic review (medical libraries; no evidence it concerns SR searching),title only,Use of generative artificial intelligence in medical libraries: A scoping review
+10.1371/journal.pone.0341631,,0,0,LLM-topic review protocol,title only,User experience and safety of generative AI-based mental health chatbots: Scoping review protocol
+10.3389/fdata.2025.1611389,,0,0,R3,title only,LLM-as-a-Judge: automated evaluation of search query parsing using LLMs
+10.65521/ijacte.v14i1.795,,0,0,R3 (no evidence of scholarly or SR searching),title only,Large Language Model - Based Query Generation
+10.3390/fi16120438,,0,0,R3,title only,Real-Time Text-to-Cypher Query Generation with LLMs for Graph Databases
+10.1002/tee.70313,,0,0,R3,title only,Enhancing Graph Query Generation for Medical Text by Aligning Domain Knowledge Graph with LLMs
+10.65521/mjret.v13i2.3366,,0,0,R3 (no evidence of scholarly or SR searching),title only,A Result Paper on LLM - Based Query Generation
+10.47392/irjaem.2025.0189,,0,0,R3,title only,Improving LLM Accuracy and Minimizing Hallucinations with Query Refinement and Knowledge Graphs
+10.3390/info17030258,,0,0,not about LLM searching,title only,Descriptive Heterogeneity of the Hornblower Sign Across Scientific Literature Search Engines and LLMs
+10.70917/ijcisim-2026-4353,,0,0,R3,title only,Evaluation of LLMs for Natural Language to SQL Query Generation
+10.31891/csit-2025-4-11,,0,0,R3,title only,LLM-driven query generation for graph-based business intelligence
+10.58425/ajt.v4i1.352,,0,0,R3,title only,Natural Language Query to SQL query generation using LSTMs Transformers LLMs and Gen AI
+10.22541/au.174491149.99244128/v1,,0,0,R3,title only,Enhancing LLM Accuracy and Reducing Hallucinations using Query Refinement Technique and Knowledge Graphs
+10.48550/arxiv.2512.04852,,0,0,R3,title only,Ask Safely: Privacy-Aware LLM Query Generation for Knowledge Graphs

@@ -21,6 +21,7 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-mcp-query-formulation-codex/`](experiments/2026-12-mcp-query-formulation-codex/) | Replication 1 | OpenAI Codex, GPT-6 |
 | [`experiments/2026-12-mcp-query-formulation-opus/`](experiments/2026-12-mcp-query-formulation-opus/) | Replication 2 | Claude Code, Claude Opus 5.5, high effort |
 | [`experiments/2026-12-mcp-query-formulation-three-way/`](experiments/2026-12-mcp-query-formulation-three-way/) | Post hoc comparison of all three runs | |
+| [`experiments/2026-12-scite-boolean-optimisation/`](experiments/2026-12-scite-boolean-optimisation/) | Post hoc: why Scite's Boolean did badly, and a field-restricted Boolean that does better | Claude Code |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
 Each folder's README explains its files and how to rebuild its figures. The scripts need only
