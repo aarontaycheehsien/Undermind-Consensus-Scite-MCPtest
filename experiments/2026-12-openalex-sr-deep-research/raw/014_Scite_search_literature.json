@@ -1,0 +1,23 @@
+{
+  "seq": 14,
+  "tool_use_id": "toolu_01VrKyvZaYfWZ4yUAsrzsjZd",
+  "tool": "mcp__Scite__search_literature",
+  "called_at": "2026-12-10T19:16:54.277Z",
+  "returned_at": "2026-12-10T19:16:54.870Z",
+  "is_error": false,
+  "arguments": {
+    "titles": [
+      "Quantitative comparison of publication metadata in eight free-access databases"
+    ],
+    "fields": [
+      "doi",
+      "title",
+      "year",
+      "abstract"
+    ],
+    "limit": 5
+  },
+  "response_text": "{\n  \"partial\": false,\n  \"count\": 0,\n  \"query\": \"\",\n  \"limit\": 5,\n  \"offset\": 0\n}",
+  "response_restored_from": null,
+  "redactions": null
+}
