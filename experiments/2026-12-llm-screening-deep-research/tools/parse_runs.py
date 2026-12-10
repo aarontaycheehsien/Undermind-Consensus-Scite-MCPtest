@@ -1,7 +1,11 @@
-"""Parse the verbatim tool responses in raw/ into one ranked list per run (runs/*.json).
+"""Parse the verbatim tool responses in raw/ into one ranked list per run (runs/D1.json, runs/D2.json).
 
-Each run file records which raw response(s) it was parsed from, so every rank can be
-traced back to the vendor's own output.
+Raw files are chosen from their recorded call arguments, not from hard-coded numbers:
+  D1 list   the first complete read of each page of the D1 deep search
+            (inspect_deep_searches, not status_only, by offset)
+  D1 info   every get_reference_info response (abstracts, DOIs)
+  D2        the first Consensus get_thread response with status 'idle' and no trace
+Each run file records which raw responses it was parsed from.
 """
 import json
 import re
@@ -10,18 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent
 RAW = HERE / "raw"
 RUNS = HERE / "runs"
-
-# Basic runs: run id -> (service, tool, query type, raw file)
-BASIC = {
-    "B1": ("Scite", "search_literature", "Boolean", "006_Scite_search_literature.json"),
-    "B2": ("Scite", "search_literature", "Keywords", "007_Scite_search_literature.json"),
-    "B3": ("Scite", "search_literature", "Natural-language question", "008_Scite_search_literature.json"),
-    "B4": ("Consensus", "search", "Boolean", "009_Consensus_search.json"),
-    "B5": ("Consensus", "search", "Keywords", "010_Consensus_search.json"),
-    "B6": ("Consensus", "search", "Natural-language question", "011_Consensus_search.json"),
-    "B7": ("Undermind", "search_papers", "Hypothetical abstract", "012_Undermind_search_papers.json"),
-}
-UNDERMIND_DOIS = ["013_Undermind_get_paper_info.json"]
+D1_NAME = "D1 LLM title and abstract screening deep search"
 
 
 def norm_doi(doi):
@@ -35,157 +28,150 @@ def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
-def load(name):
-    text = json.loads((RAW / name).read_text(encoding="utf-8"))["response_text"]
+def records():
+    for f in sorted(RAW.glob("*.json")):
+        yield f.name, json.loads(f.read_text(encoding="utf-8"))
+
+
+def text_of(rec):
+    text = rec["response_text"]
     if text.startswith('{"result"'):
         text = json.loads(text)["result"]  # Undermind wraps its text in {"result": ...}
     return text
 
 
-def parse_scite(text):
-    data = json.loads(text)
-    return [{"rank": i, "title": clean(h.get("title")), "doi": norm_doi(h.get("doi")),
-             "year": h.get("year"), "vendor_id": h.get("doi"), "abstract": clean(h.get("abstract"))}
-            for i, h in enumerate(data["hits"], 1)]
+def d1_files():
+    pages, info = {}, []
+    for name, rec in records():
+        tool, args = rec["tool"], rec["arguments"] or {}
+        if tool.endswith("inspect_deep_searches") and args.get("names") == [D1_NAME] \
+                and not args.get("status_only") and "completed" in text_of(rec)[:300]:
+            pages.setdefault(args.get("offset", 0), name)  # first complete read of each page only
+        elif tool.endswith("get_reference_info"):
+            info.append(name)
+    return [pages[k] for k in sorted(pages)], info
 
 
-CONS_HEAD = re.compile(r"^\[(\d+)\] \[(.+?)\]\((.+?)\) \((.*)\)$", re.M)
-
-
-def parse_consensus_search(text):
-    heads = list(CONS_HEAD.finditer(text))
-    items = []
-    for j, m in enumerate(heads):
-        end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
-        block = text[m.end():end]
-        lines = [ln for ln in block.splitlines()
-                 if not re.match(r"\s*(id:|Study:|Institutions:|Access through|Full-text excerpts|>)", ln)]
-        meta = m.group(4)
-        doi = re.search(r"DOI: (\S+?)\)?$", meta)
-        year = re.search(r"\b(19|20)\d{2}\b", meta)
-        vid = re.search(r"id: (\S+)", block)
-        items.append({"rank": int(m.group(1)), "title": clean(m.group(2)),
-                      "doi": norm_doi(doi.group(1)) if doi else None,
-                      "year": int(year.group(0)) if year else None,
-                      "vendor_id": vid.group(1) if vid else m.group(3),
-                      "abstract": clean(" ".join(lines))[:4000]})
-    return items
-
-
-UM_ENTRY = re.compile(r"^\[(\w+)\] (.+?) \((\d{4})\)\n", re.M | re.S)
-
-
-def undermind_dois():
-    dois = {}
-    for name in UNDERMIND_DOIS:
-        text = load(name)
-        for m in re.finditer(r"\[(\w+)\] .*? - (?:DOI: (\S+)|Link: (\S+))", text, re.S):
-            dois[m.group(1)] = norm_doi(m.group(2)) if m.group(2) else None
-    return dois
-
-
-def parse_undermind_search(text, dois):
-    heads = list(UM_ENTRY.finditer(text))
-    items = []
-    for j, m in enumerate(heads):
-        end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
-        body = text[m.end():end].split("\nPDF symbols")[0]
-        abstract = body.split("\n\n", 1)[1] if "\n\n" in body else ""
-        items.append({"rank": j + 1, "title": clean(m.group(2)), "doi": dois.get(m.group(1)),
-                      "year": int(m.group(3)), "vendor_id": m.group(1), "abstract": clean(abstract)})
-    return items
-
-
-D1_LIST = "018_Undermind_inspect_deep_searches.json"
-D1_INFO = "019_Undermind_get_paper_info.json"
-
-
-def undermind_info(name):
-    """cite key -> {doi, title, year, abstract} from a get_paper_info (full) response."""
-    text = load(name)
-    heads = list(re.finditer(r"^\[(\w+)\] (.+?) \((\d{4}|Unknown Year)\)\n", text, re.M | re.S))
+def undermind_info(names):
+    """cite key -> {doi, link, title, year, abstract} from get_reference_info (full) responses."""
     info = {}
-    for j, m in enumerate(heads):
-        end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
-        body = text[m.end():end].split("\nPDF symbols")[0]
-        doi = re.search(r"^DOI: (\S+)", body, re.M)
-        abstract = body.split("\n\n", 1)[1] if "\n\n" in body else ""
-        info[m.group(1)] = {"doi": norm_doi(doi.group(1)) if doi else None, "title": clean(m.group(2)),
-                            "year": int(m.group(3)) if m.group(3).isdigit() else None,
-                            "abstract": clean(abstract)}
+    for name in names:
+        text = text_of(json.loads((RAW / name).read_text(encoding="utf-8")))
+        text = text.split("\nPDF symbols - ")[0]
+        heads = list(re.finditer(r"^\[(\w+)\] (.+?) \((\d{4}|Unknown Year)\)\n", text, re.M))
+        for j, m in enumerate(heads):
+            end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
+            body = text[m.end():end]
+            doi = re.search(r"^DOI: (\S+)", body, re.M)
+            link = re.search(r"^No DOI found\. Link: (\S+)", body, re.M)
+            abstract = body.split("\n\n", 1)[1] if "\n\n" in body else ""
+            abstract = "" if clean(abstract) == "Abstract unavailable" else abstract
+            info[m.group(1)] = {"doi": norm_doi(doi.group(1)) if doi else None,
+                                "link": link.group(1) if link else None, "title": clean(m.group(2)),
+                                "year": int(m.group(3)) if m.group(3).isdigit() else None,
+                                "abstract": clean(abstract)}
     return info
 
 
 def parse_d1():
-    text = load(D1_LIST)
-    info = undermind_info(D1_INFO)
-    native = re.findall(r"^\s+\[(\w+)\] r=([\d.]+) - ", text, re.M)
+    pages, info_files = d1_files()
+    info = undermind_info(info_files)
+    native, total = [], None
+    for name in pages:
+        text = text_of(json.loads((RAW / name).read_text(encoding="utf-8")))
+        native += re.findall(r"^\s+\[(\w+)\] r=([\d.]+) - ", text, re.M)
+        t = re.search(r"Relevant Papers \(showing \d+-\d+ of (\d+)\)", text)
+        total = int(t.group(1)) if t else total
     items = []
     for rank, (key, score) in enumerate(native, 1):
         rec = info[key]
-        items.append({"rank": rank, "title": rec["title"], "doi": rec["doi"], "year": rec["year"],
-                      "vendor_id": key, "vendor_score": float(score), "abstract": rec["abstract"]})
-    summary_list = re.findall(r"^\s+\d+\. \[(\w+)\] \*", text, re.M)
-    return items, summary_list
+        items.append({"rank": rank, "title": rec["title"], "doi": rec["doi"], "link": rec["link"],
+                      "year": rec["year"], "vendor_id": key, "vendor_score": float(score),
+                      "abstract": rec["abstract"]})
+    first = text_of(json.loads((RAW / pages[0]).read_text(encoding="utf-8")))
+    summary_list = re.findall(r"^\s+\d+\. \[(\w+)\] \*", first, re.M)  # numbered list in the report, if any
+    return items, summary_list, total, pages, info_files
 
 
-D2_THREAD = "022_Consensus_get_thread.json"
+def d2_file():
+    for name, rec in records():
+        args = rec["arguments"] or {}
+        if rec["tool"].endswith("get_thread") and not args.get("include_trace"):
+            d = json.loads(rec["response_text"])
+            if d.get("status") == "idle":
+                return name, d
+    raise SystemExit("no idle Consensus get_thread response without trace")
+
+
+def ntitle(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
 
 
 def parse_d2():
-    d = json.loads(load(D2_THREAD))
+    name, d = d2_file()
     it = d["interactions"][0]
     resp = it["response"]
-    section = resp[resp.index("## Ranked Papers"):]
-    section = section[:section.index("\n## ", 5)] if "\n## " in section[5:] else section
-    rows = re.findall(r"^\| (\d+) \| (.+?) \| .*\| ([^|]*?) \|\s*$", section, re.M)
     cites = {norm_doi(c.get("doi")): c for c in it["citations"] if c.get("doi")}
-    by_title = {re.sub(r"[^a-z0-9]", "", c["title"].lower()): c for c in it["citations"]}
-    items = []
-    for rank, title, doi in rows:
-        doi = norm_doi(doi) if doi.strip().lower().startswith("10.") else None  # e.g. "doi not available"
-        c = cites.get(doi) or by_title.get(re.sub(r"[^a-z0-9]", "", title.lower()))
-        items.append({"rank": int(rank), "title": clean(title), "doi": doi or (norm_doi(c.get("doi")) if c else None),
-                      "year": c.get("year") if c else None, "vendor_id": c.get("paper_id") if c else None,
-                      "abstract": ""})
+    by_title = {ntitle(c["title"]): c for c in it["citations"]}
+    by_n = {c["n"]: c for c in it["citations"]}
+    m = re.search(r"^#+ .*Ranked.*$", resp, re.M | re.I)
+    items, how = [], None
+    if m:
+        section = resp[m.start():]
+        nxt = re.search(r"^#+ ", section[3:], re.M)
+        section = section[:nxt.start() + 3] if nxt else section
+        header = next((ln for ln in section.splitlines() if ln.startswith("|")), "")
+        cols = [c.strip().lower() for c in header.strip("|").split("|")]
+        for ln in section.splitlines():
+            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+            if not ln.startswith("|") or not cells or not re.fullmatch(r"\d+", cells[0]):
+                continue
+            row = dict(zip(cols, cells))
+            title = next((row[c] for c in cols if "title" in c or "paper" in c or "study" in c), cells[1])
+            title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title).strip("*_ ")  # drop markdown links
+            doi_cell = next((row[c] for c in cols if "doi" in c), "")
+            doi_m = re.search(r"10\.\d{4,9}/[^\s|)\]]+", doi_cell)
+            doi = norm_doi(doi_m.group(0)) if doi_m else None
+            refs = [int(x) for x in re.findall(r"\[(\d+)(?:\.\d+)?\]", ln)]
+            c = cites.get(doi) or by_title.get(ntitle(title)) or (by_n.get(refs[0]) if refs else None)
+            items.append({"rank": int(cells[0]), "title": clean(title),
+                          "doi": doi or (norm_doi(c.get("doi")) if c else None),
+                          "year": c.get("year") if c else None, "vendor_id": c.get("paper_id") if c else None,
+                          "abstract": ""})
+        how = f"the explicit ranked table under the heading '{m.group(0).strip('# ')}' (protocol section 5.2, C5)"
+    if not items:
+        for rank, c in enumerate(sorted(it["citations"], key=lambda x: x["n"]), 1):
+            items.append({"rank": rank, "title": clean(c["title"]), "doi": norm_doi(c.get("doi")),
+                          "year": c.get("year"), "vendor_id": c.get("paper_id"), "abstract": ""})
+        how = "order of first citation in the report (no explicit ranked list; protocol section 5.2, C5)"
     meta = {"stats": it["stats"], "step_count": it["step_count"], "n_cited": len(it["citations"]),
-            "status": it["status"], "mode": it["mode"]}
-    return items, meta
+            "status": it["status"], "effort": it.get("effort"), "search_mode": it.get("search_mode")}
+    return items, meta, how, name
 
 
 def main():
     RUNS.mkdir(exist_ok=True)
-    items2, meta2 = parse_d2()
-    out = {"run_id": "D2", "service": "Consensus", "tool": "create_thread (deep)", "query_type": "Research brief",
-           "parsed_from": [f"raw/{D2_THREAD}"],
-           "ranking_used": "the explicit 'Ranked Papers' table in the Consensus report (protocol section 5)",
-           "consensus_reported": meta2, "n_items": len(items2), "items": items2}
-    (RUNS / "D2.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("D2 Consensus deep", len(items2), "items,", sum(1 for i in items2 if not i["doi"]), "without DOI;", meta2)
-    items, summary_list = parse_d1()
+    items, summary_list, total, pages, info_files = parse_d1()
     out = {"run_id": "D1", "service": "Undermind", "tool": "launch_deep_search", "query_type": "Research brief",
-           "parsed_from": [f"raw/{D1_LIST}", f"raw/{D1_INFO}"],
-           "ranking_used": "native relevant-paper list, ordered by Undermind's relevance score r (protocol section 5)",
-           "summary_ranked_list_not_scored": summary_list,
+           "parsed_from": [f"raw/{n}" for n in pages + info_files],
+           "ranking_used": "native relevant-paper list, ordered by Undermind's relevance score r (protocol 5.1, U5)",
+           "reported_total": total, "summary_ranked_list_not_scored": summary_list,
            "n_items": len(items), "items": items}
     (RUNS / "D1.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("D1 Undermind deep", len(items), "items,", sum(1 for i in items if not i["doi"]), "without DOI;",
-          "summary list", len(summary_list))
-    um = undermind_dois()
-    for run, (service, tool, qtype, raw) in BASIC.items():
-        text = load(raw)
-        if service == "Scite":
-            items = parse_scite(text)
-        elif service == "Consensus":
-            items = parse_consensus_search(text)
-        else:
-            items = parse_undermind_search(text, um)
-        out = {"run_id": run, "service": service, "tool": tool, "query_type": qtype,
-               "parsed_from": [f"raw/{raw}"] + ([f"raw/{n}" for n in UNDERMIND_DOIS] if service == "Undermind" else []),
-               "n_items": len(items), "items": items}
-        (RUNS / f"{run}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-        missing = sum(1 for i in items if not i["doi"])
-        print(run, service, qtype, len(items), "items,", missing, "without DOI")
+    print("D1 Undermind deep:", len(items), "items (reported", total, "),",
+          sum(1 for i in items if not i["doi"]), "without DOI,", sum(1 for i in items if len(i["abstract"]) < 150),
+          "with abstract under 150 chars; summary list", len(summary_list))
+    try:
+        items2, meta2, how, name = parse_d2()
+    except SystemExit as e:
+        print("D2 not parsed:", e)
+        return
+    out = {"run_id": "D2", "service": "Consensus", "tool": "create_thread (effort max)",
+           "query_type": "Research brief", "parsed_from": [f"raw/{name}"], "ranking_used": how,
+           "consensus_reported": meta2, "n_items": len(items2), "items": items2}
+    (RUNS / "D2.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("D2 Consensus deep:", len(items2), "items,", sum(1 for i in items2 if not i["doi"]), "without DOI;",
+          how, meta2)
 
 
 if __name__ == "__main__":
