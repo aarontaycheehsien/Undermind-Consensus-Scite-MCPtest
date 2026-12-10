@@ -1,0 +1,27 @@
+{
+  "seq": 17,
+  "tool_use_id": "toolu_01QTLvHTZx4pFvFkewFfdAXa",
+  "tool": "mcp__Scite__search_literature",
+  "called_at": "2026-12-10T18:52:42.987Z",
+  "returned_at": "2026-12-10T18:52:43.536Z",
+  "is_error": false,
+  "arguments": {
+    "titles": [
+      "Developing a Library Value Indicator for a Disciplinary Population",
+      "O impacto das fontes electrónicas de informação no ensino superior em Portugal: uma contribuição para a sua análise no contexto das bibliotecas",
+      "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students"
+    ],
+    "fields": [
+      "doi",
+      "title",
+      "year",
+      "authors",
+      "journal",
+      "abstract"
+    ],
+    "limit": 10
+  },
+  "response_text": "{\n  \"partial\": false,\n  \"count\": 0,\n  \"query\": \"\",\n  \"limit\": 10,\n  \"offset\": 0\n}",
+  "response_restored_from": null,
+  "redactions": null
+}

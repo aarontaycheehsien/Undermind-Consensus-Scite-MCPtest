@@ -15,6 +15,7 @@ import csv
 import json
 import random
 import re
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -24,7 +25,18 @@ BASIC_DEPTH = 20
 SEED = 20261212
 
 # Pairs of DOIs that are versions of one study but whose titles differ.
-MANUAL_MERGES = []  # filled after the runs, each with a reason
+MANUAL_MERGES = [
+    ('title:demandfordocumentdeliveryandinterlibraryloaninacademicsettings', '10.1108/10650759410798369',
+     'Kinnucan: Library & Information Science Research 1993 and OCLC Systems & Services 1994 reports of the same conjoint survey (79 faculty and graduate students at three Ohio universities), same results'),
+    ('10.1142/9789814350303_0016', '10.1177/0961000611408645',
+     'Melo and Pires: 2011 conference paper and 2012 JoLIS article with the same aims, b-on e-survey and regression models (the journal version adds OLS and Tobit)'),
+    ('title:theimpactofelectronicinformationresourcesinportugueseacademiclibraries', 'title:oimpactodasfonteseletrónicasdeinformaçãoeocasobonbibliotecaconhecimentoonlinenasbibliotecasacadémicasportuguesas',
+     "Melo 2012: English and Portuguese versions of the same communication of the project's final results, with the same five objectives"),
+    ('title:ökonomischermehrwertvonbibliothekenaufgezeigtanhandausgewählterdienstederzentralundhochschulbibliothekluzern', '10.82310/fhgr/100430',
+     'Dürring: the same Lucerne bachelor thesis, listed by Undermind under its title and by Consensus by DOI (title confirmed by Scite, raw/016)'),
+]
+# Not merged: the four Seifouri et al. papers (2018-2019) report overlapping analyses of one survey of 854 users;
+# they are separate articles with different titles and foci, not versions.
 
 
 SUP_FILE = Path(__file__).resolve().parent.parent / "pool" / "supplementary_evidence.json"
@@ -32,7 +44,8 @@ SUP = json.loads(SUP_FILE.read_text(encoding="utf-8")) if SUP_FILE.exists() else
 
 
 def norm_title(t):
-    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+    # Unicode-aware: keeps letters and digits in every script (Persian, Korean, accented Latin)
+    return re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or "").casefold())
 
 
 def main():

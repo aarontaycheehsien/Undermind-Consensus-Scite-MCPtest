@@ -7,6 +7,7 @@ import csv
 import json
 import math
 import re
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -148,7 +149,7 @@ def main():
             it = by_key.get(k)
             if not it:
                 continue
-            wid = key_to_work.get(it["doi"]) or key_to_work.get("title:" + re.sub(r"[^a-z0-9]", "", it["title"].lower()))
+            wid = key_to_work.get(it["doi"]) or key_to_work.get("title:" + re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", it["title"]).casefold()))
             seq.append(None if wid in seen else wid)
             seen.add(wid)
         parts = []

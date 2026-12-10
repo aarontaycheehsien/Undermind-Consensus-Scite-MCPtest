@@ -11,6 +11,7 @@ Each run file records which raw responses it was parsed from.
 """
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -106,7 +107,18 @@ def d2_file():
 
 
 def ntitle(t):
-    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+    # Unicode-aware: keeps letters and digits in every script (Persian, Korean, accented Latin)
+    return re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or "").casefold())
+
+
+def prefix_match(title, citations):
+    """A table title that is a prefix of a cited title (or the reverse), at least 25 characters long."""
+    t = ntitle(title)
+    if len(t) < 25:
+        return None
+    hits = [c for c in citations if len(ntitle(c["title"])) >= 25
+            and (ntitle(c["title"]).startswith(t) or t.startswith(ntitle(c["title"])))]
+    return hits[0] if len(hits) == 1 else None
 
 
 def parse_d2():
@@ -131,13 +143,17 @@ def parse_d2():
                 continue
             row = dict(zip(cols, cells))
             title = next((row[c] for c in cols if "title" in c or "paper" in c or "study" in c), cells[1])
-            title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title).strip("*_ ")  # drop markdown links
+            row_text = title
+            title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)  # drop markdown links
+            ital = re.search(r"\*([^*]+)\*", title)  # "Author (Year), *Title*": keep the italic title
+            title = (ital.group(1) if ital else title).strip("*_ ")
             doi_cell = next((row[c] for c in cols if "doi" in c), "")
             doi_m = re.search(r"10\.\d{4,9}/[^\s|)\]]+", doi_cell)
             doi = norm_doi(doi_m.group(0)) if doi_m else None
             refs = [int(x) for x in re.findall(r"\[(\d+)(?:\.\d+)?\]", ln)]
-            c = cites.get(doi) or by_title.get(ntitle(title)) or (by_n.get(refs[0]) if refs else None)
-            items.append({"rank": int(cells[0]), "title": clean(title),
+            c = cites.get(doi) or by_title.get(ntitle(title)) or prefix_match(title, it["citations"]) \
+                or (by_n.get(refs[0]) if refs else None)
+            items.append({"rank": int(cells[0]), "title": clean(c["title"] if c else title), "table_text": clean(row_text),
                           "doi": doi or (norm_doi(c.get("doi")) if c else None),
                           "year": c.get("year") if c else None, "vendor_id": c.get("paper_id") if c else None,
                           "abstract": ""})

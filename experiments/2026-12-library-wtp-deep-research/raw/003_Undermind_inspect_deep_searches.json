@@ -1,0 +1,15 @@
+{
+  "seq": 3,
+  "tool_use_id": "toolu_011dQQYHjNB9FjAE46rZYTQo",
+  "tool": "mcp__Undermind__inspect_deep_searches",
+  "called_at": "2026-12-10T18:32:55.859Z",
+  "returned_at": "2026-12-10T18:32:56.640Z",
+  "is_error": false,
+  "arguments": {
+    "workspace_id": "8533162a-f22f-4b7e-b498-06c023ca5dd6",
+    "names": []
+  },
+  "response_text": "{\"result\":\"No deep searches found.\\n\\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\"}",
+  "response_restored_from": null,
+  "redactions": null
+}
