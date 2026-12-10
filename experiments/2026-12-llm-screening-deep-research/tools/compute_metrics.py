@@ -56,7 +56,7 @@ def table(lists, grades, runs):
         for k in sorted(set(CUTS + [n])):
             m = metrics(lists[run], grades, k)
             rows.append({"run": run, "label": LABEL[run], "list_length": n, "k": k,
-                         **{key: round(v, 3) if isinstance(v, float) else v for key, v in m.items()}})
+                         **{key: round(v, 4) if isinstance(v, float) else v for key, v in m.items()}})
     return rows
 
 
@@ -114,6 +114,22 @@ def main():
                 md.append(f"- rank {ranks[w]}: {w} {works[w]['title']} ({works[w]['year']})")
             md.append("")
 
+    reviews = {w for w, g in grades.items() if g == 2 and rules[w] in ("S5", "S10")}
+    primary = rel - reviews
+    md += ["## Exploratory (post hoc, not in the protocol): reviews and primary studies", "",
+           "Grade-2 works split into evidence syntheses (rule S5 or S10: systematic, scoping, rapid or "
+           "meta-epidemiological reviews and meta-analyses) and primary empirical studies.", "",
+           "| Run | Reviews found | Primary studies found |", "|---|---|---|"]
+    for run in runs:
+        md.append(f"| {run} | {len(sets[run] & reviews)} of {len(reviews)} | {len(sets[run] & primary)} of {len(primary)} |")
+    md.append("")
+    if len(runs) == 2:
+        a, b = runs
+        ranks_a = {w: i for i, w in reversed(list(enumerate(lists[a], 1))) if w}
+        top_a = {w for w in lists[a][:len(lists[b])] if w}
+        md += [f"{b}'s {len(lists[b])} works against {a}'s top {len(lists[b])}: {len(top_a & sets[b])} in common. "
+               f"Ranks in {a} of the works both runs found: "
+               + ", ".join(str(ranks_a[w]) for w in sorted(sets[a] & sets[b], key=lambda x: ranks_a[x])) + ".", ""]
     md += ["## Sensitivity (fixed in the protocol)", ""]
     s1 = [w for w, r in rules.items() if r == "S1"]
     alt = {w: (1 if rules[w] == "S1" and g == 2 else g) for w, g in grades.items()}
