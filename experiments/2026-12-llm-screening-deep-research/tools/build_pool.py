@@ -24,7 +24,34 @@ BASIC_DEPTH = 20
 SEED = 20261210
 
 # Pairs of DOIs that are versions of one study but whose titles differ.
-MANUAL_MERGES = []  # filled after the runs, each with a reason
+MANUAL_MERGES = [
+    ("10.1101/2023.12.15.23300018", "10.7326/m23-3389",
+     "Tran et al.: medRxiv preprint and Annals of Internal Medicine 2024 article; same authors, same five Cochrane reviews "
+     "(22,665 citations) and GPT-3.5 Turbo screening"),
+    ("10.1101/2023.09.06.23295072", "10.1186/s12874-025-02569-3",
+     "Cai et al.: medRxiv preprint and BMC Medical Research Methodology 2025 article; same authors and the same LARS pipeline"),
+    ("10.1101/2025.09.02.25334159", "10.1002/cesm.70082",
+     "Fagerberg et al.: medRxiv preprint and Cochrane Evidence Synthesis and Methods 2026 article; same authors, same batch-size study"),
+    ("10.1101/2025.07.16.25331632", "10.1097/fjc.0000000000001768",
+     "Teperikidis et al.: medRxiv preprint and Journal of Cardiovascular Pharmacology article; same Synthesa AI validation"),
+    ("10.1101/2023.12.17.23300102", "10.1093/jamia/ocae166",
+     "Akinseloyin et al.: medRxiv preprint and JAMIA 2024 article; same authors, same question-answering framework and CLEF data"),
+    ("10.1093/eurpub/ckae144.686", "10.1093/jamiaopen/ooaf098",
+     "Nordmann et al.: conference abstract and JAMIA Open 2026 article; same ChatGPT 4.0 versus Rayyan study with the same results "
+     "(accuracy 68%, sensitivity 88-89%, NPV 99%)"),
+    ("10.48550/arxiv.2412.15247", "10.1186/s12874-025-02583-5",
+     "Trad et al.: arXiv preprint and BMC Medical Research Methodology article; same authors and the same vitamin D review"),
+    ("10.1101/2024.09.06.24313186", "10.1016/j.jval.2025.09.008",
+     "Janoudi et al.: Loon Lens 1.0 medRxiv preprint and Value in Health 2025 article; same eight CDA reviews, 3,796 citations and "
+     "results; the journal version adds a confidence analysis"),
+    ("10.64898/2026.09.25.26364021", "10.3390/info17111160",
+     "Matsui and Takaesu: medRxiv preprint and Information 2026 article on Jev; same 4,527 records and results"),
+    ("10.23970/ahrqepcwhitepapermachine2", "10.1017/rsm.2026.10118",
+     "Adam et al.: AHRQ white paper and Research Synthesis Methods 2026 article of the same living rapid review and evidence map"),
+]
+# Considered and not merged: 10.48550/arxiv.2307.06464 (Syriani et al. 2023, arXiv) and 10.1016/j.cola.2024.101287
+# (Syriani et al. 2024, Journal of Computer Languages). Same authors, but the abstracts describe different analyses
+# (consistency and comparison with traditional classifiers, against prompt strategies on five datasets).
 
 
 SUP_FILE = Path(__file__).resolve().parent.parent / "pool" / "supplementary_evidence.json"
