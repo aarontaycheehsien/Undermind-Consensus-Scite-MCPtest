@@ -23,6 +23,7 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-mcp-query-formulation-three-way/`](experiments/2026-12-mcp-query-formulation-three-way/) | Post hoc comparison of all three runs | |
 | [`experiments/2026-12-scite-boolean-optimisation/`](experiments/2026-12-scite-boolean-optimisation/) | Post hoc: why Scite's Boolean did badly, and a field-restricted Boolean that does better | Claude Code |
 | [`experiments/2026-12-llm-screening-deep-research/`](experiments/2026-12-llm-screening-deep-research/) | New topic (LLMs as title and abstract screeners): Undermind deep search against Consensus deep research at `max` effort, deep agents only | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-llm-boolean-search-deep-research/`](experiments/2026-12-llm-boolean-search-deep-research/) | Same design on LLM-generated Boolean search strategies, with Consensus's cited-only papers pre-registered as a secondary list | Claude Code, Claude Opus 5.5 |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
 Each folder's README explains its files and how to rebuild its figures. The scripts need only
@@ -40,6 +41,11 @@ Python 3 and its standard library.
   (`max` effort). Consensus's table, not its search, set the limit: it reported 100 included
   papers and cited 15 papers it left out of the table
   ([details](experiments/2026-12-llm-screening-deep-research/README.md)).
+
+- On LLM-generated Boolean search strategies, a smaller literature, the two agents were close:
+  Undermind 35 relevant works from 40, Consensus 32 from its 35-row table (37 counting papers it
+  cited outside the table). Each found works the other missed (Jaccard 0.60)
+  ([details](experiments/2026-12-llm-boolean-search-deep-research/README.md)).
 
 ## Provenance
 
