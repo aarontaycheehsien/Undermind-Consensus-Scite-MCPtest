@@ -60,7 +60,7 @@ def undermind_info(names):
     for name in names:
         text = text_of(json.loads((RAW / name).read_text(encoding="utf-8")))
         text = text.split("\nPDF symbols - ")[0]
-        heads = list(re.finditer(r"^\[(\w+)\] (.+?) \((\d{4}|Unknown Year)\)\n", text, re.M))
+        heads = list(re.finditer(r"^\[(\w+)\] (.+?) \((\d{4}|Unknown Year)\)\n", text, re.M | re.S))  # titles may wrap
         for j, m in enumerate(heads):
             end = heads[j + 1].start() if j + 1 < len(heads) else len(text)
             body = text[m.end():end]
