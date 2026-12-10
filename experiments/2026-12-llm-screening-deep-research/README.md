@@ -63,6 +63,9 @@ Full tables are in [analysis/RESULTS.md](analysis/RESULTS.md).
   relevant paper you find". The report also cites 15 papers that are not in its own table.
   Counting those (post hoc, [analysis/POSTHOC_D2_CITED.md](analysis/POSTHOC_D2_CITED.md))
   raises Consensus to 42 grade-2 works (relative recall 0.27) and 6 of 15 reviews.
+  Asked afterwards for the 100 "included" papers, the same thread listed only 20, all
+  already cited; the 100 are not retrievable through the MCP tools
+  ([posthoc_followup/](posthoc_followup/README.md)).
 - **Reviews.** The brief asked for systematic reviews, scoping reviews and meta-analyses.
   Undermind returned all 15 review-type works in the pool; Consensus's table returned 3.
 - **At equal depth the two cannot be separated.** Both have P@30 = 1.00 and nDCG@30 = 1.000.
@@ -155,6 +158,7 @@ Full tables are in [analysis/RESULTS.md](analysis/RESULTS.md).
 - `pool/`: deduplicated works, merges, the blind judging file and supplementary evidence.
 - `judgements/`: grades and decision rules.
 - `analysis/`: `metrics.csv`, `RESULTS.md`, `POSTHOC_D2_CITED.md`.
+- `posthoc_followup/`: the post hoc request for Consensus's 100 included papers.
 - `tools/`: the scripts (Python 3 standard library only). To recompute after changing grades:
   `python3 -I tools/compute_metrics.py && python3 -I tools/posthoc_d2_cited.py`. To rebuild from
   the raw responses: `python3 -I tools/parse_runs.py && python3 -I tools/build_pool.py`, then the
