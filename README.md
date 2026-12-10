@@ -25,6 +25,7 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-llm-screening-deep-research/`](experiments/2026-12-llm-screening-deep-research/) | New topic (LLMs as title and abstract screeners): Undermind deep search against Consensus deep research at `max` effort, deep agents only | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-llm-boolean-search-deep-research/`](experiments/2026-12-llm-boolean-search-deep-research/) | Same design on LLM-generated Boolean search strategies, with Consensus's cited-only papers pre-registered as a secondary list | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-library-wtp-deep-research/`](experiments/2026-12-library-wtp-deep-research/) | Same design on users' willingness to pay for academic library services, a library-science topic outside AI | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-openalex-sr-deep-research/`](experiments/2026-12-openalex-sr-deep-research/) | Same design on whether OpenAlex alone can serve systematic-review searching | Claude Code, Claude Opus 5.5 |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
 Each folder's README explains its files and how to rebuild its figures. The scripts need only
@@ -53,6 +54,11 @@ Python 3 and its standard library.
   relevant works): Undermind 24 relevant works from 29, Consensus 23 from a 34-row table that
   ended with four broad valuation reviews. Neither found a qualifying review
   ([details](experiments/2026-12-library-wtp-deep-research/README.md)).
+
+- On whether OpenAlex alone can serve systematic reviews, a very small literature (9 relevant
+  studies), Consensus found all nine in its top 10 and Undermind seven; Consensus then padded its
+  list with general coverage studies
+  ([details](experiments/2026-12-openalex-sr-deep-research/README.md)).
 
 ## Provenance
 
