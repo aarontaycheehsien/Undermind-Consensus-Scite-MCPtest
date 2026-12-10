@@ -24,7 +24,11 @@ BASIC_DEPTH = 20
 SEED = 20261211
 
 # Pairs of DOIs that are versions of one study but whose titles differ.
-MANUAL_MERGES = []  # filled after the runs, each with a reason
+MANUAL_MERGES = [
+    ("10.48550/arxiv.2602.00005", "10.18653/v1/2026.eacl-long.68",
+     "AutoBool: arXiv preprint and EACL 2026 paper, same authors (Wang, Scells, Koopman, Zuccon) and same study; "
+     "the Consensus table itself labels the preprint as the same core study"),
+]
 
 
 SUP_FILE = Path(__file__).resolve().parent.parent / "pool" / "supplementary_evidence.json"
