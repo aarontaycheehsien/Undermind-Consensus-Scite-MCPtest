@@ -12,7 +12,7 @@ are unchanged.
   number hints at a `high`-only work.
 - Rules: each topic's frozen rules (its `PROTOCOL.md` section 8 and the rules its own judging added).
   No rules were added here. Borderline grades say "borderline" in the note.
-- Evidence: 22 works graded on a Sol-pool abstract; 25 on a Scite or OpenAlex abstract (11 of them
+- Evidence: 20 works graded on a Sol-pool abstract (one, OA-N004, truncated); 27 on a Scite or OpenAlex abstract (9 of them
   because the Sol-pool abstract was truncated; deviation 2); 1 (WTP-N011) on passages quoted by
   Consensus; 1 (OA-N007) on title alone.
 - Committed before any metric was computed.
