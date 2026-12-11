@@ -13,3 +13,9 @@ k = 5, 10, 20, 30, 50, full list length and matched depth (the length of the sho
 plus its cited-only papers. [analysis/metrics.csv](analysis/metrics.csv) has every value. All are
 recomputed by `python3 -I tools/compare.py` from the committed pools, judgements and lists; they
 match each experiment's own results. Not pre-registered; provisional LLM judgements.
+
+[analysis/comparison_chart.png](analysis/comparison_chart.png) plots relative recall@k and precision@k
+for each topic (`python3 -I tools/chart.py`; needs matplotlib). Each line stops at the end of its own
+list, so no run is penalised for empty positions.
+
+![Comparison chart](analysis/comparison_chart.png)
