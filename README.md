@@ -27,6 +27,7 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-library-wtp-deep-research/`](experiments/2026-12-library-wtp-deep-research/) | Same design on users' willingness to pay for academic library services, a library-science topic outside AI | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-openalex-sr-deep-research/`](experiments/2026-12-openalex-sr-deep-research/) | Same design on whether OpenAlex alone can serve systematic-review searching | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-cross-experiment-comparison/`](experiments/2026-12-cross-experiment-comparison/) | Post hoc: precision, relative recall and nDCG at 5, 10, 20, 30, 50 and full length across the four deep research experiments | |
+| [`experiments/2026-12-deep-research-sol-xhigh/`](experiments/2026-12-deep-research-sol-xhigh/) | Fresh replication of the four deep research experiments, with call logs, relevance judgements, ranking metrics and the screening follow-up | OpenAI Codex, GPT-6.2 Sol, extra-high reasoning |
 | [`experiments/2026-12-gold-standard-arm-b/`](experiments/2026-12-gold-standard-arm-b/) | Draft protocol, not yet run: the deep research agents scored against published reviews' included studies, with leak controls | Claude Code |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).

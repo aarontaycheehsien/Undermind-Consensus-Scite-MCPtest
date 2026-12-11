@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-11T05:28:39.216Z",
+  "completed_at": "2026-12-11T05:28:47.965Z",
+  "tool": "consensus_add_to_thread",
+  "arguments": {
+    "thread_id": "C69uaySbQymxuGGn61H_mg",
+    "input_message": "Your previous answer's search funnel reported 987 eligible papers and 100 included in the analysis, but the ranked table listed only 40 papers. Please list all 100 papers that you counted as included in that analysis, not only the papers you cited. Do not run new searches; use only the papers from the previous turn. Return one markdown table with all 100 rows and these columns: Rank (most relevant first), Title, First author, Year, DOI (or 'none'), and Meets criterion (yes or no), where the criterion is: an empirical evaluation of LLMs screening titles and abstracts for an evidence synthesis, or a systematic review, scoping review or meta-analysis on that topic. Do not truncate, summarise or omit rows. If fewer than 100 papers were actually included, say how many and list them all.",
+    "effort": "standard"
+  },
+  "response_text": "{\"thread_id\":\"C69uaySbQymxuGGn61H_mg\",\"interaction_id\":\"4JmfKNwHQyiYodQvyNalbg\",\"created_at\":\"2026-12-11T05:28:47.759619Z\",\"title\":\"Untitled\",\"status\":\"running\",\"effort\":\"standard\",\"url\":\"https://consensus.app/search/how-well-do-large-language-models-llms-work-as-tit/C69uaySbQymxuGGn61H_mg/\",\"message_for_user\":\"Consensus research thread started: [View this in Consensus](https://consensus.app/search/how-well-do-large-language-models-llms-work-as-tit/C69uaySbQymxuGGn61H_mg/)\",\"display_first\":true,\"poll_after_seconds\":5,\"max_wait_seconds\":180,\"next_steps\":\"Wait 5 seconds (use a sleep/timeout) between each get_thread(thread_id='C69uaySbQymxuGGn61H_mg') call. Poll until status becomes 'idle'. Stop after ~3 minutes. Polling faster does not speed up the agent. Do not call add_to_thread on this thread while its status is 'running'.\",\"render_instructions\":[\"1. FIRST, before any other output, reproduce message_for_user verbatim so the user gets the Consensus link immediately. The anchor text must be exactly 'View this in Consensus' — never hyperlink the thread title, a paper title, or any other phrase.\",\"2. Then tell the user the agent is running and that results usually arrive in under a minute.\",\"3. When the final get_thread response returns status='idle', follow the render_instructions in that response. Do not paste the analysis inline into chat.\"],\"schema_note\":\"Dispatch confirmation (status='running'). Fields: thread_id, interaction_id, created_at, title, status, effort, url, message_for_user, display_first, poll_after_seconds, max_wait_seconds, next_steps.\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"thread_id\": \"C69uaySbQymxuGGn61H_mg\", \"interaction_id\": \"4JmfKNwHQyiYodQvyNalbg\", \"created_at\": \"2026-12-11T05:28:47.759619Z\", \"title\": \"Untitled\", \"status\": \"running\", \"effort\": \"standard\", \"url\": \"https://consensus.app/search/how-well-do-large-language-models-llms-work-as-tit/C69uaySbQymxuGGn61H_mg/\", \"message_for_user\": \"Consensus research thread started: [View this in Consensus](https://consensus.app/search/how-well-do-large-language-models-llms-work-as-tit/C69uaySbQymxuGGn61H_mg/)\", \"display_first\": true, \"poll_after_seconds\": 5, \"max_wait_seconds\": 180, \"next_steps\": \"Wait 5 seconds (use a sleep/timeout) between each get_thread(thread_id='C69uaySbQymxuGGn61H_mg') call. Poll until status becomes 'idle'. Stop after ~3 minutes. Polling faster does not speed up the agent. Do not call add_to_thread on this thread while its status is 'running'.\", \"render_instructions\": [\"1. FIRST, before any other output, reproduce message_for_user verbatim so the user gets the Consensus link immediately. The anchor text must be exactly 'View this in Consensus' — never hyperlink the thread title, a paper title, or any other phrase.\", \"2. Then tell the user the agent is running and that results usually arrive in under a minute.\", \"3. When the final get_thread response returns status='idle', follow the render_instructions in that response. Do not paste the analysis inline into chat.\"], \"schema_note\": \"Dispatch confirmation (status='running'). Fields: thread_id, interaction_id, created_at, title, status, effort, url, message_for_user, display_first, poll_after_seconds, max_wait_seconds, next_steps.\"}"
+      }
+    ],
+    "structuredContent": {
+      "thread_id": "C69uaySbQymxuGGn61H_mg",
+      "interaction_id": "4JmfKNwHQyiYodQvyNalbg",
+      "title": "Untitled",
+      "effort": "standard",
+      "mode": "pro",
+      "status": "running",
+      "step_count": 0,
+      "url": "https://consensus.app/search/how-well-do-large-language-models-llms-work-as-tit/C69uaySbQymxuGGn61H_mg/",
+      "poll_after_seconds": 5,
+      "max_wait_seconds": 180
+    },
+    "isError": false
+  }
+}

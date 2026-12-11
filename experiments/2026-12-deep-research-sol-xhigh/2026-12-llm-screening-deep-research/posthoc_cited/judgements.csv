@@ -1,0 +1,10 @@
+work_id,grade,rule,rationale
+P001,1,S4,The evidence concerns literature monitoring for pharmacovigilance rather than screening for an evidence synthesis.
+P002,1,S1,TrialMind has separate screening results but the available passages do not identify title and abstract performance.
+P003,1,E1,The package is evaluated for review screening but the passages do not specify the title and abstract stage.
+P004,1,E1,The title and performance quotation establish a relevant comparison but do not identify the review screening stage.
+P005,1,E1,The title identifies an empirical study-selection comparison in scoping reviews but the quotation does not identify title or abstract screening.
+P006,1,S1,The quotation reports screening scores for a multi-stage synthesis system without identifying title and abstract screening.
+P007,1,E1,The study reports evidence-screening agreement but the available passages do not identify the bibliographic input or the review screening stage.
+P008,2,S2,The evaluation names title and abstract screening and reports GPT-4.1 mini sensitivity and workload reduction.
+P009,2,S2,The title identifies title and abstract screening and the quotation reports human and LLM agreement from multiple systematic reviews.
