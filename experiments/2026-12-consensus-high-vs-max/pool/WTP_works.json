@@ -1,0 +1,882 @@
+{
+ "W001": {
+  "title": "Using the Contingent Valuation Method to Measure Patron Benefits of Reference Desk Service in an Academic Library",
+  "doi": "10.5860/crl.60.1.56",
+  "year": 1999,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    1
+   ],
+   "Ac": [
+    1
+   ],
+   "B": [
+    1
+   ],
+   "Bc": [
+    1
+   ]
+  }
+ },
+ "W002": {
+  "title": "Lib-Value: Values, Outcomes, and Return on Investment of Academic Libraries, Phase III: ROI of the Syracuse University Library",
+  "doi": "10.5860/crl.76.1.63",
+  "year": 2015,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    9
+   ],
+   "Ac": [
+    9
+   ],
+   "B": [
+    2
+   ],
+   "Bc": [
+    2
+   ]
+  }
+ },
+ "W003": {
+  "title": "بررسی تمایل به پرداخت کاربران برای خدمات کتابخانههای دانشگاهی: مطالعه موردی دانشگاه علوم پزشکی کرمانشاه",
+  "doi": "10.22054/jks.2019.41882.1224",
+  "year": 2019,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    8
+   ],
+   "Ac": [
+    8
+   ],
+   "B": [
+    9
+   ],
+   "Bc": [
+    9
+   ]
+  }
+ },
+ "W004": {
+  "title": "Which factors influence the willingness to pay for electronic library services? A study of the Portuguese electronic scientific information consortium b-on 1",
+  "doi": "10.1177/0961000611408645",
+  "year": 2012,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    2,
+    21
+   ],
+   "Ac": [
+    2,
+    21
+   ],
+   "B": [
+    5,
+    25
+   ],
+   "Bc": [
+    5,
+    25
+   ]
+  }
+ },
+ "W005": {
+  "title": "Factors affecting users’ assessment of the economic value of university library services",
+  "doi": "10.1177/0961000614566338",
+  "year": 2016,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    4
+   ],
+   "Ac": [
+    4
+   ],
+   "B": [
+    3
+   ],
+   "Bc": [
+    3
+   ]
+  }
+ },
+ "W006": {
+  "title": "برآورد ارزش اقتصادی خدمات کتابخانه های دانشگاهی و میزان تمایل به پرداخت کاربران در شرایط بحران و بهبود با استفاده از روش مشروط",
+  "doi": "10.22059/jlib.2018.228504.1192",
+  "year": 2018,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    7
+   ],
+   "Ac": [
+    7
+   ],
+   "B": [
+    7
+   ],
+   "Bc": [
+    7
+   ]
+  }
+ },
+ "W007": {
+  "title": "Measuring the economic value of the electronic scientific information services in Portuguese academic libraries",
+  "doi": "10.1177/0961000611411708",
+  "year": 2011,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    3
+   ],
+   "Ac": [
+    3
+   ],
+   "B": [
+    4
+   ],
+   "Bc": [
+    4
+   ]
+  }
+ },
+ "W008": {
+  "title": "Analysis of Factors that Influence Users’ Willingness to Pay for the Services of Iranian Academic Libraries by Using the Contingent Valuation Method",
+  "doi": null,
+  "year": 2018,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    6
+   ],
+   "Ac": [
+    6
+   ],
+   "B": [
+    6
+   ],
+   "Bc": [
+    6
+   ]
+  }
+ },
+ "W009": {
+  "title": "A Study on the Effects of Users’ Use Patterns and Their Recognition of Service Benefits on the Value Assessments of University Library Services",
+  "doi": "10.4275/kslis.2014.48.1.329",
+  "year": 2014,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    5
+   ],
+   "Ac": [
+    5
+   ],
+   "B": [
+    11
+   ],
+   "Bc": [
+    11
+   ]
+  }
+ },
+ "W010": {
+  "title": "برآورد ارزش پولی خدمات کتابخانههای دانشگاهی ایران و تعیین عوامل مؤثر بر تمایل به پرداخت کاربران",
+  "doi": null,
+  "year": 2019,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "B": [
+    8
+   ],
+   "Bc": [
+    8
+   ]
+  }
+ },
+ "W011": {
+  "title": "Free Access: Providers and Users of Information ‐Reactions in a Developing Economy",
+  "doi": "10.1108/00242539410134192",
+  "year": 1989,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    26
+   ],
+   "Ac": [
+    26
+   ],
+   "B": [
+    17
+   ],
+   "Bc": [
+    17
+   ]
+  }
+ },
+ "W012": {
+  "title": "A Pilot Study of the Economic Valuation of Academic Libraries",
+  "doi": "10.4275/kslis.2012.46.4.061",
+  "year": 2012,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    15
+   ],
+   "Ac": [
+    15
+   ],
+   "B": [
+    10
+   ],
+   "Bc": [
+    10
+   ]
+  }
+ },
+ "W013": {
+  "title": "Demand for document delivery and interlibrary loan in academic settings",
+  "doi": null,
+  "year": 1993,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    10,
+    11
+   ],
+   "Ac": [
+    10,
+    11
+   ],
+   "B": [
+    14,
+    15
+   ],
+   "Bc": [
+    14,
+    15
+   ]
+  }
+ },
+ "W014": {
+  "title": "مقایسه کاربرد روشهای اقتصاد سنجی در ارزشگذاری اقتصادی خدمات کتابخانهها",
+  "doi": null,
+  "year": 2019,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {}
+ },
+ "W015": {
+  "title": "Measuring the economic value of special libraries",
+  "doi": "10.1108/08880450710747434",
+  "year": 2007,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    30
+   ],
+   "Ac": [
+    30
+   ]
+  }
+ },
+ "W016": {
+  "title": "How Much Are Customers Willing To Pay for Interlibrary Loan Service",
+  "doi": "10.1300/j111v23n01_08",
+  "year": 1997,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    13
+   ],
+   "Ac": [
+    13
+   ],
+   "B": [
+    13
+   ],
+   "Bc": [
+    13
+   ]
+  }
+ },
+ "W017": {
+  "title": "A Study on the Economic Value Measurement of Domestic Monograph Full-Text Information Services",
+  "doi": "10.3743/kosim.2006.23.4.111",
+  "year": 2006,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    18
+   ],
+   "Ac": [
+    18
+   ],
+   "B": [
+    12
+   ],
+   "Bc": [
+    12
+   ]
+  }
+ },
+ "W018": {
+  "title": "Ökonomischer Mehrwert von Bibliotheken, aufgezeigt anhand ausgewählter Dienste der Zentral- und Hochschulbibliothek Luzern",
+  "doi": null,
+  "year": 2011,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    29
+   ],
+   "Ac": [
+    29
+   ]
+  }
+ },
+ "W019": {
+  "title": "The Value of Interlibrary Loan",
+  "doi": "10.1300/j111v23n01_04",
+  "year": 1997,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {}
+ },
+ "W020": {
+  "title": "Empirical Studies on Assessment of the Value of University Libraries",
+  "doi": null,
+  "year": 2013,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    16
+   ],
+   "Ac": [
+    16
+   ]
+  }
+ },
+ "W021": {
+  "title": "O impacto das fontes eletrónicas de informação e o caso b-on - Biblioteca Conhecimento Online nas bibliotecas académicas portuguesas",
+  "doi": null,
+  "year": 2012,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    22,
+    23
+   ],
+   "Ac": [
+    22,
+    23
+   ],
+   "B": [
+    27,
+    28
+   ],
+   "Bc": [
+    27,
+    28
+   ]
+  }
+ },
+ "W022": {
+  "title": "An Application of Cost-Benefit Analysis to the Economic Value Evaluation of China ' s University Libraries : Model Construction and Empirical Research",
+  "doi": null,
+  "year": 2017,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    17
+   ],
+   "Ac": [
+    17
+   ]
+  }
+ },
+ "W023": {
+  "title": "COST-BENEFIT ANALYSIS OF JOURNALS SUBSCRIPTION AT NEHRU LIBRARY, CCSHAU, HISAR, HARYANA",
+  "doi": "10.34218/jom.6.2.2019.029",
+  "year": 2019,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    14
+   ],
+   "Ac": [
+    14
+   ],
+   "Bc": [
+    37
+   ]
+  }
+ },
+ "W024": {
+  "title": "CVM-based analysis of return for investment of college and university libraries",
+  "doi": null,
+  "year": 2014,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {}
+ },
+ "W025": {
+  "title": "Development of an Economic Valuation Methodology and Model for the DDS of Foreign Journals",
+  "doi": "10.3743/kosim.2008.25.4.245",
+  "year": 2008,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {}
+ },
+ "W026": {
+  "title": "Contingent valuation method-based assessment of hospital library value",
+  "doi": null,
+  "year": 2016,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {}
+ },
+ "W027": {
+  "title": "A Conjoint Analysis of Reference Services in Academic Libraries (Research Note)",
+  "doi": "10.5860/crl_55_03_257",
+  "year": 1994,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    12
+   ],
+   "Ac": [
+    12
+   ]
+  }
+ },
+ "W028": {
+  "title": "Developing a Library Value Indicator for a Disciplinary Population",
+  "doi": null,
+  "year": null,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    19
+   ],
+   "Ac": [
+    19
+   ]
+  }
+ },
+ "W029": {
+  "title": "O impacto das fontes electrónicas de informação no ensino superior em Portugal: uma contribuição para a sua análise no contexto das bibliotecas",
+  "doi": null,
+  "year": 2012,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    20
+   ],
+   "Ac": [
+    20
+   ],
+   "B": [
+    26
+   ],
+   "Bc": [
+    26
+   ]
+  }
+ },
+ "W030": {
+  "title": "O impacto das fontes electrónicas de informação nas bibliotecas académicas portuguesas",
+  "doi": "10.14195/978-989-26-0869-3_13",
+  "year": null,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    24
+   ],
+   "Ac": [
+    24
+   ]
+  }
+ },
+ "W031": {
+  "title": "Planning and Evaluation of New Academic Library Services by Means of Web-based Conjoint Analysis",
+  "doi": "10.1016/j.acalib.2006.06.016",
+  "year": null,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    25
+   ],
+   "Ac": [
+    25
+   ]
+  }
+ },
+ "W032": {
+  "title": "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students",
+  "doi": null,
+  "year": 2007,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    27
+   ],
+   "Ac": [
+    27
+   ],
+   "B": [
+    19
+   ],
+   "Bc": [
+    19
+   ]
+  }
+ },
+ "W033": {
+  "title": "Lee (2013), Korean college library information-commons study",
+  "doi": null,
+  "year": null,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    28
+   ],
+   "Ac": [
+    28
+   ]
+  }
+ },
+ "W034": {
+  "title": "The perceived value of the academic library: a systematic review",
+  "doi": "10.47989/irpaper874",
+  "year": 2020,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    31
+   ],
+   "Ac": [
+    31
+   ],
+   "B": [
+    21
+   ],
+   "Bc": [
+    21
+   ]
+  }
+ },
+ "W035": {
+  "title": "A Critical Review of Research on the Economic Valuation of Libraries",
+  "doi": "10.4275/kslis.2011.45.4.027",
+  "year": 2011,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    32
+   ],
+   "Ac": [
+    32
+   ],
+   "Bc": [
+    32
+   ]
+  }
+ },
+ "W036": {
+  "title": "An Exploratory Meta Analysis of Library Economic Valuation Studies",
+  "doi": "10.4275/kslis.2009.43.4.117",
+  "year": 2009,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    33
+   ],
+   "Ac": [
+    33
+   ],
+   "B": [
+    23
+   ],
+   "Bc": [
+    23
+   ]
+  }
+ },
+ "W037": {
+  "title": "Libraries and return on investment (ROI): a meta‐analysis",
+  "doi": "10.1108/03074800910975142",
+  "year": 2009,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    34
+   ],
+   "Ac": [
+    34
+   ],
+   "B": [
+    22
+   ],
+   "Bc": [
+    22
+   ]
+  }
+ },
+ "W038": {
+  "title": "Public Library Service Value Assession in Xi’an by CVM",
+  "doi": "10.2991/icemct-14.2014.134",
+  "year": 2014,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    35
+   ]
+  }
+ },
+ "W039": {
+  "title": "The economic value of library services for children: The case of the Czech public libraries",
+  "doi": "10.1016/j.lisr.2019.100963",
+  "year": 2019,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    36
+   ]
+  }
+ },
+ "W040": {
+  "title": "Assessing the warm glow effect in contingent valuations for public libraries",
+  "doi": "10.1177/0961000610380819",
+  "year": 2010,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    37
+   ],
+   "Bc": [
+    33
+   ]
+  }
+ },
+ "W041": {
+  "title": "Charges for on line searches in university libraries: a report on a survey",
+  "doi": "10.1177/096100068201400302",
+  "year": 1982,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    38
+   ]
+  }
+ },
+ "W042": {
+  "title": "Charging for registration at the Delta State University Library",
+  "doi": "10.1108/08880450510632262",
+  "year": 2005,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "Ac": [
+    39
+   ],
+   "Bc": [
+    30
+   ]
+  }
+ },
+ "W043": {
+  "title": "Modelling public library value using the contingent valuation method: The case of the Municipal Library of Prague",
+  "doi": "10.1177/0961000614525217",
+  "year": 2014,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    40
+   ],
+   "Bc": [
+    35
+   ]
+  }
+ },
+ "WTP-N001": {
+  "title": "Characteristics of Interlibrary Loan Usage in the Small College Library",
+  "doi": "10.1300/j472v01n02_08",
+  "year": 1991,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "A key component of modern librarianship is resource sharing. This report is concerned with the characteristics of users of interlibrary loan at one small college library. Some of the factors examined include the number of students and faculty who use ILL, the general subject areas they request, and their willingness to pay for those materials. Student requests, in particular, were reviewed using a variety of factors. Included were class standing, type of material requested, number of items received, and trends in usage throughout the year. The findings indicate that seniors were the predominant student users, that materials in the sciences were most commonly asked for, and that periodicals were requested more often than books. The evidence also lends credence to the idea that faculty support of ILL is important if it is to be an integral part of the library's programs.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    16
+   ],
+   "Bc": [
+    16
+   ]
+  }
+ },
+ "WTP-N002": {
+  "title": "Economics of Information Resource Utilization: Applied Research in the Academic Community.",
+  "doi": null,
+  "year": 1995,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Use and cost of two fee-based search services, U-SEARCH and IRS (Information Retrieval Services), are compared.\nin general, there appears a greater willingness on the part of the user to invest time and physical effort, with the possibility of error or omission, rather than spend money for a fast, sure, guaranteed product.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    18
+   ],
+   "Bc": [
+    18
+   ]
+  }
+ },
+ "WTP-N003": {
+  "title": "Gauging Academic Unit Perceptions of Library Services During a Transition in University Budget Models",
+  "doi": "10.18438/eblip30379",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Objective – Beginning in Fiscal Year 2023, a university initiated a multi-year transition to an incentive-based budget model, under which the University Libraries budget would eventually be dependent upon yearly contributions from colleges. Such a change could result in the colleges having a more pr...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    20
+   ],
+   "Bc": [
+    20
+   ]
+  }
+ },
+ "WTP-N004": {
+  "title": "Revenue generation in libraries: A systematized review",
+  "doi": "10.1177/02666669221147249",
+  "year": 2022,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Many libraries are currently facing challenges in obtaining sufficient financial support to continue and develop their services. Libraries around the world employed new strategies for overcoming this issue by adopting various revenue generation and marketing activities. This study is a systematized ...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    24
+   ],
+   "Bc": [
+    24
+   ]
+  }
+ },
+ "WTP-N005": {
+  "title": "Assessing the economic value of academic libraries: a case study in the University of Lisbon",
+  "doi": null,
+  "year": 2019,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The main aim of this paper is to calculate the tangible value in monetary terms of certain services of two libraries of the University of Lisbon.\nThe cost-benefit value is also calculated, that is, the return on investment, the relationship between the total economic benefit of these indicators and the total resources invested in the library according to these indicators.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    29
+   ],
+   "Bc": [
+    29
+   ]
+  }
+ },
+ "WTP-N006": {
+  "title": "Evaluation ex-ante du service offert par le RFId à la bibliothèque",
+  "doi": null,
+  "year": 2009,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The survey, carried out amongst 347 library users residing in Luxembourg, demonstrates user‟s willingness to pay in order to benefit of this service.\nIt can be estimated at next 29EUR per year.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    31
+   ]
+  }
+ },
+ "WTP-N007": {
+  "title": "Valuing the benefits of public libraries",
+  "doi": "10.1016/j.infoecopol.2004.05.003",
+  "year": 2004,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Estimates of WTA among non-protesters are higher than estimates of WTP but only by a factor of about 4.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    34
+   ]
+  }
+ },
+ "WTP-N008": {
+  "title": "The Comparative Study of Public Library Valuation Using CVM: Case of the Payment Vehicles",
+  "doi": "10.3743/kosim.2012.29.2.173",
+  "year": 2012,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "CVM (Contingent Valuation Method) has been most widely used for valuation of public libraries. However, there have been a debate on the validity of CVM in that many kind of biases could exist due to its hypothetical nature, the type of questions, payment vehicles and so on. To ensure the validity an...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    36
+   ]
+  }
+ },
+ "WTP-N009": {
+  "title": "The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence",
+  "doi": "10.1016/j.socscimed.2019.04.015",
+  "year": 2019,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "BACKGROUND: The contingent valuation (CV) method is used to estimate the willingness to pay (WTP) for services and products to inform cost benefit analyses (CBA). A long-standing criticism that stated WTP estimates may be poor indicators of actual WTP, calls into question their validity and the use of such estimates for welfare evaluation, especially in the health sector. Available evidence on the validity of CV studies so far is inconclusive. We systematically reviewed the literature to (1) synthesize the evidence on the criterion validity of WTP/willingness to accept (WTA), (2) undertake a meta-analysis, pooling evidence on the extent of variation between stated and actual WTP values and, (3) explore the reasons for the variation. METHODS: Eight electronic databases were searched, along with citations and reference reviews. 50 papers detailing 159 comparisons were identified and reviewed using a standard proforma. Two reviewers each were involved in the paper selection, review and data extraction. Meta-analysis was conducted using random effects models for ratios of means and percentage differences separately. Meta-bias was investigated using funnel plots. RESULTS: Hypothetical WTP was on average 3.2 times greater than actual WTP, with a range of 0.7-11.8 and 5.7 (0.0-13.6) for ratios of means and percentage differences respectively. However, key methodological differences between surveys of hypothetical and actual values were found. In the meta-analysis, high levels of heterogeneity existed. The overall effect size for mean summaries was 1.79 (1.56-2.04) and 2.37 (1.93-2.80) for percent summaries. Regression analyses identified mixed results on the influence of the different experimental protocols on the variation between stated and actual WTP values. Results indicating publication bias did not account for differences in study design. CONCLUSIONS: The evidence on the criterion validity for CV studies is more mixed than authors are representing because substantial differences in study design between hypothetical and actual WTP/WTA surveys are not accounted for.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    38
+   ]
+  }
+ }
+}

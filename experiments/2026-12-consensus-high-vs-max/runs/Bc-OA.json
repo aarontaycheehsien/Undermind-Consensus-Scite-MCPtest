@@ -1,0 +1,138 @@
+{
+  "run": "Bc",
+  "topic": "OA",
+  "source": "2026-12-deep-research-sol-xhigh/2026-12-openalex-sr-deep-research/runs/D2c.json",
+  "ranking_used": "table, then cited-only papers in order of first citation",
+  "n_items": 20,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "doi": "10.1016/j.jclinepi.2025.111789",
+      "year": 2025
+    },
+    {
+      "rank": 2,
+      "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "doi": "10.1002/cesm.70038",
+      "year": 2025
+    },
+    {
+      "rank": 3,
+      "title": "Automated citation searching in systematic review production: A simulation study",
+      "doi": "10.1017/rsm.2024.15",
+      "year": 2025
+    },
+    {
+      "rank": 4,
+      "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "doi": "10.1016/j.jclinepi.2026.112349",
+      "year": 2026
+    },
+    {
+      "rank": 5,
+      "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+      "doi": "10.1002/jrsm.1729",
+      "year": 2024
+    },
+    {
+      "rank": 6,
+      "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "doi": "10.1080/20008066.2025.2546214",
+      "year": 2025
+    },
+    {
+      "rank": 7,
+      "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
+      "doi": "10.1017/rsm.2026.10101",
+      "year": 2026
+    },
+    {
+      "rank": 8,
+      "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
+      "doi": "10.1186/s13063-026-09747-8",
+      "year": 2026
+    },
+    {
+      "rank": 9,
+      "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "doi": "10.64898/2026.05.26.26354093",
+      "year": 2026
+    },
+    {
+      "rank": 10,
+      "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+      "doi": "10.5753/sbes.2025.11559",
+      "year": 2025
+    },
+    {
+      "rank": 11,
+      "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+      "doi": "10.48550/arxiv.2604.22864",
+      "year": 2026
+    },
+    {
+      "rank": 12,
+      "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research",
+      "doi": "10.12688/wellcomeopenres.17141.2",
+      "year": 2021,
+      "citation_n": 7
+    },
+    {
+      "rank": 13,
+      "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework",
+      "doi": "10.22541/au.169028985.56828301/v1",
+      "year": 2023,
+      "citation_n": 8
+    },
+    {
+      "rank": 14,
+      "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
+      "doi": "10.26180/26785558",
+      "year": 2024,
+      "citation_n": 9
+    },
+    {
+      "rank": 15,
+      "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text",
+      "doi": "10.1101/2025.06.09.25329285",
+      "year": 2025,
+      "citation_n": 11
+    },
+    {
+      "rank": 16,
+      "title": "OpenAlex (product review)",
+      "doi": "10.29173/jchla29885",
+      "year": 2025,
+      "citation_n": 13
+    },
+    {
+      "rank": 17,
+      "title": "Alternative mechanisms of discovering and accessing the economics literature",
+      "doi": "10.1177/02663821251413486",
+      "year": 2025,
+      "citation_n": 14
+    },
+    {
+      "rank": 18,
+      "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
+      "doi": "10.1016/j.joi.2026.101800",
+      "year": 2026,
+      "citation_n": 15
+    },
+    {
+      "rank": 19,
+      "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
+      "doi": "10.48550/arxiv.2607.09409",
+      "year": 2026,
+      "citation_n": 19
+    },
+    {
+      "rank": 20,
+      "title": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models",
+      "doi": "10.26434/chemrxiv.15011880/v1",
+      "year": 2026,
+      "citation_n": 20
+    }
+  ]
+}

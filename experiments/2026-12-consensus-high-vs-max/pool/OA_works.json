@@ -1,0 +1,610 @@
+{
+ "W001": {
+  "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+  "doi": "10.1002/cesm.70038",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    1
+   ],
+   "Ac": [
+    1
+   ],
+   "B": [
+    2
+   ],
+   "Bc": [
+    2
+   ]
+  }
+ },
+ "W002": {
+  "title": "Assessing the Coverage of PubMed, Embase, OpenAlex and Semantic Scholar for Automated Single Database Searches in Living Guideline Evidence Surveillance: A Case Study of the International PCOS Guidelines 2023.",
+  "doi": "10.1016/j.jclinepi.2025.111789",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    2
+   ],
+   "Ac": [
+    2
+   ],
+   "B": [
+    1
+   ],
+   "Bc": [
+    1
+   ]
+  }
+ },
+ "W003": {
+  "title": "Automated citation searching in systematic review production: A simulation study",
+  "doi": "10.1017/rsm.2024.15",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    4
+   ],
+   "Ac": [
+    4
+   ],
+   "B": [
+    3
+   ],
+   "Bc": [
+    3
+   ]
+  }
+ },
+ "W004": {
+  "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+  "doi": "10.1002/jrsm.1729",
+  "year": 2024,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    8
+   ],
+   "Ac": [
+    8
+   ],
+   "B": [
+    5
+   ],
+   "Bc": [
+    5
+   ]
+  }
+ },
+ "W005": {
+  "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+  "doi": "10.48550/arxiv.2604.22864",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    7
+   ],
+   "Ac": [
+    7
+   ],
+   "B": [
+    11
+   ],
+   "Bc": [
+    11
+   ]
+  }
+ },
+ "W006": {
+  "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+  "doi": "10.1080/20008066.2025.2546214",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    6
+   ],
+   "Ac": [
+    6
+   ],
+   "B": [
+    6
+   ],
+   "Bc": [
+    6
+   ]
+  }
+ },
+ "W007": {
+  "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+  "doi": "10.64898/2026.05.26.26354093",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    5
+   ],
+   "Ac": [
+    5
+   ],
+   "B": [
+    9
+   ],
+   "Bc": [
+    9
+   ]
+  }
+ },
+ "W008": {
+  "title": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus",
+  "doi": "10.1007/s11192-025-05293-3",
+  "year": 2024,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    11
+   ],
+   "Ac": [
+    11
+   ]
+  }
+ },
+ "W009": {
+  "title": "Completeness degree of publication metadata in eight free-access scholarly databases",
+  "doi": "10.1162/qss_a_00286",
+  "year": 2024,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    12
+   ],
+   "Ac": [
+    12
+   ]
+  }
+ },
+ "W010": {
+  "title": "Research entity information and coverage in eight free access scholarly databases",
+  "doi": "10.1108/oir-03-2024-0131",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {}
+ },
+ "W011": {
+  "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+  "doi": "10.1016/j.jclinepi.2026.112349",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    3
+   ],
+   "Ac": [
+    3
+   ],
+   "B": [
+    4
+   ],
+   "Bc": [
+    4
+   ]
+  }
+ },
+ "W012": {
+  "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+  "doi": "10.5753/sbes.2025.11559",
+  "year": null,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    9
+   ],
+   "Ac": [
+    9
+   ],
+   "B": [
+    10
+   ],
+   "Bc": [
+    10
+   ]
+  }
+ },
+ "W013": {
+  "title": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models",
+  "doi": "10.26434/chemrxiv.15011880/v1",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 2,
+  "found_by": {
+   "A": [
+    10
+   ],
+   "Ac": [
+    10
+   ],
+   "Bc": [
+    20
+   ]
+  }
+ },
+ "W014": {
+  "title": "One in Eight OpenAlex Abstracts Has Integrity Issues",
+  "doi": "10.48550/arxiv.2605.20168",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    13
+   ],
+   "Ac": [
+    13
+   ]
+  }
+ },
+ "W015": {
+  "title": "OpenAlex in focus: Metadata quality of publication type and language fields in an open peer review corpus",
+  "doi": "10.47989/ir31iconf64207",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    14
+   ],
+   "Ac": [
+    14
+   ]
+  }
+ },
+ "W016": {
+  "title": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis",
+  "doi": "10.1162/qss.a.396",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    15
+   ],
+   "Ac": [
+    15
+   ]
+  }
+ },
+ "W017": {
+  "title": "Analysis of the publication and document types in OpenAlex, Web of Science, Scopus, PubMed and Semantic Scholar",
+  "doi": "10.1162/qss.a.406",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    16
+   ],
+   "Ac": [
+    16
+   ]
+  }
+ },
+ "W018": {
+  "title": "Evaluating the linguistic coverage of OpenAlex: An assessment of metadata accuracy and completeness",
+  "doi": "10.1002/asi.24979",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    17
+   ],
+   "Ac": [
+    17
+   ]
+  }
+ },
+ "W019": {
+  "title": "Widespread reference missingness disparities in open scholarly metadata",
+  "doi": "10.1162/qss.a.400",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    18
+   ],
+   "Ac": [
+    18
+   ]
+  }
+ },
+ "W020": {
+  "title": "Comparing conventional and alternative mechanisms of discovering and accessing the scientific literature",
+  "doi": "10.1073/pnas.2503051122",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    19
+   ],
+   "Ac": [
+    19
+   ]
+  }
+ },
+ "W021": {
+  "title": "Alternative mechanisms of discovering and accessing the economics literature",
+  "doi": "10.1177/02663821251413486",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "A": [
+    20
+   ],
+   "Ac": [
+    20
+   ],
+   "Bc": [
+    17
+   ]
+  }
+ },
+ "W022": {
+  "title": "OpenAlex: Features, advantages and limitations of an open database for retrieving and analysing scholarly outputs",
+  "doi": "10.48550/arxiv.2512.16434",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    21
+   ]
+  }
+ },
+ "W023": {
+  "title": "Quantitative comparison of publication metadata in eight free-access databases",
+  "doi": null,
+  "year": 2023,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    22
+   ]
+  }
+ },
+ "W024": {
+  "title": "The 'Big Three' of Scientific Information: A comparative bibliometric review of Web of Science, Scopus, and OpenAlex",
+  "doi": "10.5281/zenodo.18411228",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    23
+   ]
+  }
+ },
+ "W025": {
+  "title": "Presenting a classifier to improve the identification of research journal publications in OpenAlex",
+  "doi": "10.1007/s11192-025-05524-7",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    24
+   ]
+  }
+ },
+ "W026": {
+  "title": "Beyond openness: inclusiveness and usability of Chinese scholarly data in OpenAlex",
+  "doi": "10.1007/s11192-026-05664-4",
+  "year": 2026,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    25
+   ]
+  }
+ },
+ "W027": {
+  "title": "Geographical and disciplinary coverage of open access journals: OpenAlex, Scopus, and WoS",
+  "doi": "10.1371/journal.pone.0320347",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    26
+   ]
+  }
+ },
+ "W028": {
+  "title": "How well does OpenAlex cover the Flemish Social Sciences and Humanities?",
+  "doi": "10.51408/issi2025_074",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    27
+   ]
+  }
+ },
+ "W029": {
+  "title": "On the open road to universal indexing: OpenAlex and Open Journal Systems",
+  "doi": "10.1162/qss.a.17",
+  "year": 2025,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    28
+   ]
+  }
+ },
+ "W030": {
+  "title": "Equity in Scholarly Visibility: Bridging the Gap for Journals using Open Journal Systems in OpenAlex",
+  "doi": "10.5281/zenodo.13951503",
+  "year": 2024,
+  "origin": "original",
+  "grade_carried": 1,
+  "found_by": {
+   "Ac": [
+    29
+   ]
+  }
+ },
+ "OA-N001": {
+  "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
+  "doi": "10.1017/rsm.2026.10101",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Abstract This study investigated information retrieval of preprint records in the context of evidence synthesis work and compared 12 sources used to discover preprints. Identification of grey literature is often required or recommended in evidence synthesis guidance, and preprints ...\nOpenAlex had the highest coverage of preprints among the sources we tested.\nAs of October 31, 2024, it contained 6,398,000 preprint records.\nIn medRxiv coverage tests, OpenAlex had 94.44% and 92.4% of the total and 2022 coverage compared to the original server counts.\nFor desirable features, it provides the ability to limit to specific servers and publication dates, proximity searching, and wildcards, but lacks multi-line searches, controlled vocabulary, links to the final publication, and the ability to exclude published preprints.\nFor this reason, we recommend Europe PMC, Lens.org, and OpenAlex.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    7
+   ],
+   "Bc": [
+    7
+   ]
+  }
+ },
+ "OA-N002": {
+  "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
+  "doi": "10.1186/s13063-026-09747-8",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    8
+   ],
+   "Bc": [
+    8
+   ]
+  }
+ },
+ "OA-N003": {
+  "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research",
+  "doi": "10.12688/wellcomeopenres.17141.2",
+  "year": 2021,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Background Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, wit...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    12
+   ]
+  }
+ },
+ "OA-N004": {
+  "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework",
+  "doi": "10.22541/au.169028985.56828301/v1",
+  "year": 2023,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Citation mining, citation searching or snowball searches have been recommended as a supplementary search method in the conduct of systematic searches for evidence retrieval as part of systematic review production. However, manual methods are extremely costly and time-consuming, with limited empirica...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    13
+   ]
+  }
+ },
+ "OA-N005": {
+  "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
+  "doi": "10.26180/26785558",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Citation searching involves looking through the reference section of an article (Backward citation) and also all papers that have cited the starting article (Forward citation) as a means to obtain potentially relevant articles for a given research question or evidence synthesis task. This is also known as snowballing. This app aims to facilitate that to a non-technical audience. Under the hood we are querying the Semantic Scholar Application Programming Interface, which holds a database of over 200 million papers, from a range of sources, including PubMed, Preprint servers, and Microsoft Academic Graph. We recently added support for OpenAlex as well which has comparable coverage. This is part of a doctoral project investigating how to incorporate AI and automation into evidence synthesis, and work is underway in empirically investigating best practice in utilising automated citation searching during evidence retrieval.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    14
+   ]
+  }
+ },
+ "OA-N006": {
+  "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text",
+  "doi": "10.1101/2025.06.09.25329285",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    15
+   ]
+  }
+ },
+ "OA-N007": {
+  "title": "OpenAlex (product review)",
+  "doi": "10.29173/jchla29885",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliom...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    16
+   ]
+  }
+ },
+ "OA-N008": {
+  "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
+  "doi": "10.1016/j.joi.2026.101800",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    18
+   ]
+  }
+ },
+ "OA-N009": {
+  "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
+  "doi": "10.48550/arxiv.2607.09409",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Declining fertility is one of the defining policy questions of the next decade, and increasingly, what policymakers know about it is shaped by AI-synthesising the evidence base. But ask such a tool about reproduction and the answer depends on the word you use. The same phenomenon, framed clinically (e.g, infertility, IVF) or socially (e.g., childlessness, fertility intentions), is catalogued with radically different completeness. And the catalogue as much, if not more than the underlying scholarship, is what AI synthesis begins with (Bolaños et al., 2024). That databases under-index the social sciences, books, and grey literature is well established (Visser et al., 2021). What is new here is holding the topic fixed and asking whether metadata gaps act as a hidden policy filter on a single contested issue: the determinants of (in)fertility. We use two OpenAlex queries on the same phenomenon: a clinical basket (infertility, subfertility, ART, IVF, fecundity; n=101,645) and a social basket (childlessness, social infertility, fertility intentions, reproductive decision-making; n=3,646). We compare them on metadata completeness, open access, output type, and institutional provenance. The social framing is consistently less machine-legible: output skewed to books and dissertations, authorship university -- rather than healthcare-based. Open access rates are essentially equal (43.1% vs 41.3%), so the gap is in indexing depth, not paywalls, suggesting simple OA mandates will not fix it. On this same mixed literature, even before any coverage bias enters the picture, LLM tools already miss more than they catch when asked to extract hypotheses and claims (Uprety et al., 2025); the bias documented here compounds an already-imperfect extraction stage.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    19
+   ]
+  }
+ }
+}

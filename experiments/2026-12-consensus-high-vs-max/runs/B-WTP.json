@@ -1,0 +1,195 @@
+{
+  "run": "B",
+  "topic": "WTP",
+  "source": "2026-12-deep-research-sol-xhigh/2026-12-library-wtp-deep-research/runs/D2.json",
+  "ranking_used": "the explicit ranked table (first table with a Rank column, under the heading 'Reviews, Meta-analyses, and Ranked Paper List')",
+  "n_items": 29,
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 83725527,
+      "eligible": 2167,
+      "included": 85
+    },
+    "step_count": 131,
+    "n_cited": 38,
+    "status": "idle",
+    "effort": "max",
+    "search_mode": "PRO_RESEARCH"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Using the Contingent Valuation Method to Measure Patron Benefits of Reference Desk Service in an Academic Library",
+      "doi": "10.5860/crl.60.1.56",
+      "year": 1999
+    },
+    {
+      "rank": 2,
+      "title": "Lib-Value: Values, Outcomes, and Return on Investment of Academic Libraries, Phase III: ROI of the Syracuse University Library",
+      "doi": "10.5860/crl.76.1.63",
+      "year": 2015
+    },
+    {
+      "rank": 3,
+      "title": "Factors affecting users’ assessment of the economic value of university library services",
+      "doi": "10.1177/0961000614566338",
+      "year": 2016
+    },
+    {
+      "rank": 4,
+      "title": "Measuring the economic value of the electronic scientific information services in Portuguese academic libraries",
+      "doi": "10.1177/0961000611411708",
+      "year": 2011
+    },
+    {
+      "rank": 5,
+      "title": "Which factors influence the willingness to pay for electronic library services? A study of the Portuguese electronic scientific information consortium b-on",
+      "doi": "10.1177/0961000611408645",
+      "year": 2011
+    },
+    {
+      "rank": 6,
+      "title": "Analysis of Factors that Influence Users’ Willingness to Pay for the Services of Iranian Academic Libraries by Using the Contingent Valuation Method",
+      "doi": null,
+      "year": 2018
+    },
+    {
+      "rank": 7,
+      "title": "برآورد ارزش اقتصادی خدمات کتابخانه های دانشگاهی و میزان تمایل به پرداخت کاربران در شرایط بحران و بهبود با استفاده از روش مشروط",
+      "doi": "10.22059/jlib.2018.228504.1192",
+      "year": 2018
+    },
+    {
+      "rank": 8,
+      "title": "برآورد ارزش پولی خدمات کتابخانههای دانشگاهی ایران و تعیین عوامل مؤثر بر تمایل به پرداخت کاربران",
+      "doi": "10.30484/nastinfo.2019.2279",
+      "year": 2019
+    },
+    {
+      "rank": 9,
+      "title": "بررسی تمایل به پرداخت کاربران برای خدمات کتابخانههای دانشگاهی: مطالعه موردی دانشگاه علوم پزشکی کرمانشاه",
+      "doi": "10.22054/jks.2019.41882.1224",
+      "year": 2019
+    },
+    {
+      "rank": 10,
+      "title": "A Pilot Study of the Economic Valuation of Academic Libraries",
+      "doi": "10.4275/kslis.2012.46.4.061",
+      "year": 2012
+    },
+    {
+      "rank": 11,
+      "title": "A Study on the Effects of Users' Use Patterns and Their Recognition of Service Benefits on the Value Assessments of University Library Services",
+      "doi": "10.4275/kslis.2014.48.1.329",
+      "year": 2014
+    },
+    {
+      "rank": 12,
+      "title": "A Study on the Economic Value Measurement of Domestic Monograph Full-Text Information Services",
+      "doi": "10.3743/kosim.2006.23.4.111",
+      "year": 2006
+    },
+    {
+      "rank": 13,
+      "title": "How Much Are Customers Willing to Pay for Interlibrary Loan Service?",
+      "doi": "10.1300/j111v23n01_08",
+      "year": 1997
+    },
+    {
+      "rank": 14,
+      "title": "Demand for document delivery and interlibrary loan in academic settings",
+      "doi": null,
+      "year": 1993
+    },
+    {
+      "rank": 15,
+      "title": "Modeling user′s preferences for document delivery",
+      "doi": "10.1108/10650759410798369",
+      "year": 1994
+    },
+    {
+      "rank": 16,
+      "title": "Characteristics of Interlibrary Loan Usage in the Small College Library",
+      "doi": "10.1300/j472v01n02_08",
+      "year": 1991
+    },
+    {
+      "rank": 17,
+      "title": "Free Access: Providers and Users of Information ‐Reactions in a Developing Economy",
+      "doi": "10.1108/00242539410134192",
+      "year": 1989
+    },
+    {
+      "rank": 18,
+      "title": "Economics of Information Resource Utilization: Applied Research in the Academic Community.",
+      "doi": null,
+      "year": 1995
+    },
+    {
+      "rank": 19,
+      "title": "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students",
+      "doi": null,
+      "year": 2007
+    },
+    {
+      "rank": 20,
+      "title": "Gauging Academic Unit Perceptions of Library Services During a Transition in University Budget Models",
+      "doi": "10.18438/eblip30379",
+      "year": 2024
+    },
+    {
+      "rank": 21,
+      "title": "The perceived value of the academic library: a systematic review",
+      "doi": "10.47989/irpaper874",
+      "year": 2020
+    },
+    {
+      "rank": 22,
+      "title": "Libraries and return on investment (ROI): a meta‐analysis",
+      "doi": "10.1108/03074800910975142",
+      "year": 2009
+    },
+    {
+      "rank": 23,
+      "title": "An Exploratory Meta Analysis of Library Economic Valuation Studies",
+      "doi": "10.4275/kslis.2009.43.4.117",
+      "year": 2009
+    },
+    {
+      "rank": 24,
+      "title": "Revenue generation in libraries: A systematized review",
+      "doi": "10.1177/02666669221147249",
+      "year": 2022
+    },
+    {
+      "rank": 25,
+      "title": "Electronic Academic Libraries Services Valuation: A Case Study of the Portuguese Electronic Scientific Information Consortium b-on",
+      "doi": "10.1142/9789814350303_0016",
+      "year": 2011
+    },
+    {
+      "rank": 26,
+      "title": "O impacto das fontes electrónicas de informação no ensino superior em Portugal: uma contribuição para a sua análise no contexto das bibliotecas",
+      "doi": null,
+      "year": 2012
+    },
+    {
+      "rank": 27,
+      "title": "The Impact of Electronic Information Resources in Portuguese Academic Libraries",
+      "doi": null,
+      "year": 2012
+    },
+    {
+      "rank": 28,
+      "title": "O impacto das fontes eletrónicas de informação e o caso b-on - Biblioteca Conhecimento Online nas bibliotecas académicas portuguesas",
+      "doi": null,
+      "year": 2012
+    },
+    {
+      "rank": 29,
+      "title": "Assessing the economic value of academic libraries: a case study in the University of Lisbon",
+      "doi": null,
+      "year": 2019
+    }
+  ]
+}

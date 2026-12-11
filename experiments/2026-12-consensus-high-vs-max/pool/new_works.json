@@ -1,0 +1,620 @@
+{
+ "SCR-N001": {
+  "title": "Exploring the use of LLMs for the selection phase in systematic literature studies",
+  "doi": "10.1016/j.infsof.2025.107757",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Systematic literature studies, such as secondary studies, are crucial to aggregate evidence. An essential part of these studies is the selection phase of relevant studies. This, however, is time-consuming, resource-intensive, and error-prone as it highly depends on manual labor and domain expertise. The increasing popularity of Large Language Models (LLMs) raises the question to what extent these manual study selection tasks could be supported in an automated manner. In this manuscript, we report on our effort to explore and evaluate the use of state-of-the-art LLMs to automate the selection phase in systematic literature studies. We evaluated LLMs for the selection phase using two published systematic literature studies in software engineering as ground truth. Three prompts were designed and applied across five LLMs to the studies’ titles and abstracts based on their inclusion and exclusion criteria. Additionally, we analyzed combining two LLMs to replicate a practical selection phase. We analyzed recall and precision and reflected upon the accuracy of the LLMs, and whether the ground truth studies were conducted by early career scholars or by more advanced ones. Our results show a high average recall of up to 98% combined with a precision of 27% in a single LLM approach and an average recall of 99% with a precision of 27% in a two-model approach replicating a two-reviewer procedure. Further the Llama 2 models showed the highest average recall 98% across all prompt templates and datasets while GPT4-turbo had the highest average precision 72%. Our results demonstrate how LLMs could support a selection phase in the future. We recommend a two LLM-approach to archive a higher recall. However, we also critically reflect upon how further studies are required using other models and prompts on more datasets to strengthen the confidence in our presented approach. • Automation of study selection in Systematic Literature Studies using different LLMs. • Recall of up to 98% indicating the usefulness when using LLMs to assist. • Precision of 27% indicates the need for further research when lacking supervision by experienced researchers.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    30
+   ],
+   "Bc": [
+    30
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N002": {
+  "title": "Leveraging LLMs for semi-automatic corpus filtration in systematic literature reviews",
+  "doi": "10.1016/j.cag.2026.104537",
+  "year": null,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The creation of systematic literature reviews (SLR) is critical for analyzing the landscape of a research field and guiding future research directions. However, retrieving and filtering the literature corpus for an SLR is highly time-consuming and requires extensive manual effort, as keyword-based searches in digital libraries often return numerous irrelevant publications. In this work, we propose a pipeline leveraging multiple large language models (LLMs), classifying papers based on descriptive prompts and deciding jointly using a consensus scheme. The entire process is human-supervised and interactively controlled via our open-source visual analytics web interface, LLMSurver, which enables real-time inspection and modification of model outputs. We evaluate our approach using ground-truth data from a recent SLR comprising over 8,000 candidate papers, benchmarking both open and commercial state-of-the-art LLMs from mid-2024 and fall 2025. Results demonstrate that our pipeline significantly reduces manual effort while achieving lower error rates than single human annotators. Furthermore, modern open-source models prove sufficient for this task, making the method accessible and cost-effective. Overall, our work demonstrates how responsible human-AI collaboration can accelerate and enhance systematic literature reviews within academic workflows.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    33
+   ],
+   "Bc": [
+    33
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N003": {
+  "title": "Cal-X: Enhancing Systematic Review Screening with LLMs and Next-Token Likelihood Calibration",
+  "doi": "10.1109/fllm67465.2025.11391146",
+  "year": null,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "B": [
+    35
+   ],
+   "Bc": [
+    35
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N004": {
+  "title": "Overcoming high volume and complexity: Developing a large language model-assisted scoping review method for identifying long-term caesarean section outcomes",
+  "doi": "10.1016/j.annepidem.2026.110319",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "BACKGROUND AND OBJECTIVE Rapid growth in medical literature limits traditional systematic review methods, particularly in high-volume fields like maternity care. This paper presents a novel methodological approach using a hybrid workflow that combines Large Language Model (LLM) semantic data extraction with programmatic filtering to automate title and abstract screening. METHODS The workflow was deployed on a high-volume clinical dataset (51,281 records retrieved from six databases) as a validation case study. Google Gemini 1.5-pro and 2.5-flash extracted 12 structured semantic variables, followed by a seven-stage rule-based filtering pipeline to determine eligibility. The workflow's accuracy was validated against a large-scale manual audit. RESULTS The workflow reduced the human manual screening burden by 96%. Validation demonstrated an estimated sensitivity of 89.9% (95% confidence interval; CI 87.3-92.1%), specificity of 96.4% (95% CI 96.2-96.5%), and false negative rate of 0.18% (95% CI 0.09-0.35%), achieving accuracy comparable to dual-human review. Total API expenditure was US$458.73. Subgroup analysis found no change in screening accuracy after changing LLM. DISCUSSION This approach offers a scalable, transparent, cost-effective, and model-agnostic solution for evidence synthesis. By decoupling data extraction from inclusion logic, researchers maintain granular control over eligibility criteria, supporting scalable evidence synthesis and living systematic reviews.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    42
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N005": {
+  "title": "Assessing the performance of large language models in literature screening for pharmacovigilance: a comparative study",
+  "doi": "10.3389/fdsfr.2024.1379260",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    51
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N006": {
+  "title": "LLMscreen: A Python Package for Systematic Review Screening of Scientific Texts Using Prompt Engineering",
+  "doi": "10.21203/rs.3.rs-5063165/v1",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    55
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N007": {
+  "title": "From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies",
+  "doi": "10.1109/sami68106.2026.11420449",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    57
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N008": {
+  "title": "Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?",
+  "doi": "10.1109/saner-c67878.2026.00047",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    58
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N009": {
+  "title": "Knowledge Synthesis Review Framework: Task-Level Benchmarking of LLM-Based Systems for Multi-Source Evidence Synthesis",
+  "doi": "10.48550/arxiv.2608.12741",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    60
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N010": {
+  "title": "Cost-Efficient Large Language Model-Assisted Title and Abstract Screening for Systematic Reviews: Method Evaluation and Validation",
+  "doi": "10.21203/rs.3.rs-10909832/v1",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    62
+   ]
+  },
+  "topic": "SCR"
+ },
+ "SCR-N011": {
+  "title": "Can generative AI reliably synthesise literature? exploring hallucination issues in ChatGPT",
+  "doi": "10.1007/s00146-025-02406-7",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This study evaluates the capabilities and limitations of generative AI, specifically ChatGPT, in conducting systematic literature reviews. Using the PRISMA methodology, we analysed 124 recent studies, focusing in-depth on a subset of 40 selected through strict inclusion criteria. Findings show that ChatGPT can enhance efficiency, with reported workload reductions averaging around 60–65%, though accuracy varies widely by task and context. In structured domains such as clinical research, title and abstract screening sensitivity ranged from 80.6% to 96.2%, while precision dropped as low as 4.6% in more interpretive tasks. Hallucination rates reached 91%, underscoring the need for careful oversight. Comparative analysis shows that AI matches or exceeds human performance in simple screening but underperforms in nuanced synthesis. To support more reliable integration, we introduce the Systematic Research Processing Framework (SRPF) as a guiding model for hybrid AI–human collaboration in research review workflows.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    66
+   ]
+  },
+  "topic": "SCR"
+ },
+ "BOOL-N001": {
+  "title": "Leveraging prompt-driven generative AI for systematic reviews in digital psychiatry",
+  "doi": "10.1371/journal.pdig.0001666",
+  "year": null,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The scale and pace of evidence generation in digital psychiatry increasingly exceed the capacity of traditional systematic literature review (SLR) methods. Large language models (LLMs) are gaining traction in evidence synthesis, yet limited guidance exists for integrating generative AI into transpar...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    29
+   ],
+   "Bc": [
+    29
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N002": {
+  "title": "Automatic Boolean Query Refinement for Systematic Review Literature Search",
+  "doi": "10.1145/3308558.3313544",
+  "year": 2019,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "In the medical domain, systematic reviews are a highly trustworthy evidence source used to inform clinical diagnosis and treatment, and governmental policy making. Systematic reviews must be complete in that all relevant literature for the research question of the review must be synthesised in order to produce a recommendation. To identify the literature to screen for inclusion in systematic reviews, information specialists construct complex Boolean queries that capture the information needs defined by the research questions of the systemic review. However, in the quest for total recall, these Boolean queries return many non relevant results. In this paper, we propose automatic methods for Boolean query refinement in the context of systematic review literature retrieval with the aim of alleviating this high-recall, low-precision problem. To do this, we build upon current literature and define additional semantic transformations for Boolean queries in the form of query expansion and reduction. Empirical evaluation is done on a set of real systematic review queries to show how our method performs in a realistic setting. We found that query refinement strategies produced queries that were more effective than the original in terms of six information retrieval evaluation measures. In particular, queries were refined to increase precision, while maintaining, or even increasing, recall - this, in turn, translates into both time and cost savings when creating laborious and expensive systematic reviews.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    34
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N003": {
+  "title": "Automatic Boolean Query Formulation for Systematic Review Literature Search",
+  "doi": "10.1145/3366423.3380185",
+  "year": 2020,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Formulating Boolean queries for systematic review literature search is a challenging task. Commonly, queries are formulated by information specialists using the protocol specified in the review and interactions with the research team. Information specialists have in-depth experience in how to formulate queries in this domain, but may not have in-depth knowledge about the reviews’ topics. Query formulation requires a significant amount of time and effort, and is performed interactively; specialists repeatedly formulate queries, attempt to validate their results, and reformulate specific Boolean clauses. In this paper, we investigate the possibility of automatically formulating a Boolean query from the systematic review protocol. We propose a novel five-step approach to automatic query formulation, specific to Boolean queries in this domain, which approximates the process by which information specialists formulate queries. In this process, we use syntax parsing to derive the logical structure of high-level concepts in a query, automatically extract and map concepts to entities in order to perform entity expansion, and finally apply post-processing operations (such as stemming and search filters). Automatic query formulation for systematic review literature search has several benefits: (i) it can provide reviewers with an indication of the types of studies that will be retrieved, without the involvement of an information specialist, (ii) it can provide information specialists with an initial query to begin the formulation process, and (iii) it can provide researchers that perform rapid reviews with a method to quickly perform searches.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    35
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N004": {
+  "title": "Refining Boolean queries to identify relevant studies for systematic review updates",
+  "doi": "10.1093/jamia/ocaa148",
+  "year": 2020,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Abstract Objective Systematic reviews are important in health care but are expensive to produce and maintain. The authors explore the use of automated transformations of Boolean queries to improve the identification of relevant studies for updates ...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    36
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N005": {
+  "title": "Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation",
+  "doi": "10.1007/978-3-031-07472-1_8",
+  "year": 2022,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Empirical evaluations with 10 SLR datasets showed our approach to achieve comparable performance to that of queries manually composed by SLR authors.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    37
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N006": {
+  "title": "Automated MeSH term suggestion for effective query formulation in systematic reviews literature search",
+  "doi": "10.1016/j.iswa.2022.200141",
+  "year": 2022,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "High-quality medical systematic reviews require comprehensive literature searches to ensure the recommendations and outcomes are sufficiently reliable. Indeed, searching for relevant medical literature is a key phase in constructing systematic reviews and often involves domain (medical researchers) and search (information specialists) experts in developing the search queries. Queries in this context are highly complex, based on Boolean logic, include free-text terms and index terms from standardised terminologies (e.g., the Medical Subject Headings (MeSH) thesaurus), and are difficult and time-consuming to build. The use of MeSH terms, in particular, has been shown to improve the quality of the search results. However, identifying the correct MeSH terms to include in a query is difficult: information experts are often unfamiliar with the MeSH database and unsure about the appropriateness of MeSH terms for a query. Naturally, the full value of the MeSH terminology is often not fully exploited. This article investigates methods to suggest MeSH terms based on an initial Boolean query that includes only free-text terms. In this context, we devise lexical and pre-trained language models based methods. These methods promise to automatically identify highly effective MeSH terms for inclusion in a systematic review query. Our study contributes an empirical evaluation of several MeSH term suggestion methods. We further contribute an extensive analysis of MeSH term suggestions for each method and how these suggestions impact the effectiveness of Boolean queries.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    38
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N007": {
+  "title": "Adaptive search query generation and refinement in systematic literature review",
+  "doi": "10.1016/j.is.2023.102231",
+  "year": 2023,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Empirical evaluations with 10 SLR datasets showed our approach to achieve comparable performance to that of queries manually composed by SLR authors.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    39
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N008": {
+  "title": "Streamlining evidence based clinical recommendations with large language models",
+  "doi": "10.1038/s41746-025-02273-y",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Clinical evidence underpins informed healthcare decisions, yet integrating it into real-time practice remains challenging due to intensive workloads, complex procedures, and time constraints. This study presents Quicker, an LLM-powered system that automates evidence synthesis and generates clinical ...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    42
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N009": {
+  "title": "Uso do ChatGPT em Revisões Sistemáticas da Literatura: preenchimento do protocolo de pesquisa",
+  "doi": "10.22477/vi.widat.19",
+  "year": 2023,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Introdução: Desde seu lançamento o ChatGPT 3 (Generative Pretrained Transformer), uma Inteligência artificial generativa, do tipo texto para texto, passou a ser testado e aplicado em diversos contextos, inclusive no contexto científico. Objetivos: A presente pesquisa tem como objetivo verificar as...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    43
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "BOOL-N010": {
+  "title": "Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map",
+  "doi": "10.23970/ahrqepcwhitepapermachine2",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Introduction. Tools that leverage machine learning, a subset of artificial intelligence, are becoming increasingly important for conducting evidence synthesis as the volume and complexity of primary literature expands exponentially. In response, we have created a living rapid review and evidence map...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    47
+   ]
+  },
+  "topic": "BOOL"
+ },
+ "WTP-N001": {
+  "title": "Characteristics of Interlibrary Loan Usage in the Small College Library",
+  "doi": "10.1300/j472v01n02_08",
+  "year": 1991,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "A key component of modern librarianship is resource sharing. This report is concerned with the characteristics of users of interlibrary loan at one small college library. Some of the factors examined include the number of students and faculty who use ILL, the general subject areas they request, and their willingness to pay for those materials. Student requests, in particular, were reviewed using a variety of factors. Included were class standing, type of material requested, number of items received, and trends in usage throughout the year. The findings indicate that seniors were the predominant student users, that materials in the sciences were most commonly asked for, and that periodicals were requested more often than books. The evidence also lends credence to the idea that faculty support of ILL is important if it is to be an integral part of the library's programs.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    16
+   ],
+   "Bc": [
+    16
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N002": {
+  "title": "Economics of Information Resource Utilization: Applied Research in the Academic Community.",
+  "doi": null,
+  "year": 1995,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Use and cost of two fee-based search services, U-SEARCH and IRS (Information Retrieval Services), are compared.\nin general, there appears a greater willingness on the part of the user to invest time and physical effort, with the possibility of error or omission, rather than spend money for a fast, sure, guaranteed product.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    18
+   ],
+   "Bc": [
+    18
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N003": {
+  "title": "Gauging Academic Unit Perceptions of Library Services During a Transition in University Budget Models",
+  "doi": "10.18438/eblip30379",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Objective – Beginning in Fiscal Year 2023, a university initiated a multi-year transition to an incentive-based budget model, under which the University Libraries budget would eventually be dependent upon yearly contributions from colleges. Such a change could result in the colleges having a more pr...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    20
+   ],
+   "Bc": [
+    20
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N004": {
+  "title": "Revenue generation in libraries: A systematized review",
+  "doi": "10.1177/02666669221147249",
+  "year": 2022,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Many libraries are currently facing challenges in obtaining sufficient financial support to continue and develop their services. Libraries around the world employed new strategies for overcoming this issue by adopting various revenue generation and marketing activities. This study is a systematized ...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    24
+   ],
+   "Bc": [
+    24
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N005": {
+  "title": "Assessing the economic value of academic libraries: a case study in the University of Lisbon",
+  "doi": null,
+  "year": 2019,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The main aim of this paper is to calculate the tangible value in monetary terms of certain services of two libraries of the University of Lisbon.\nThe cost-benefit value is also calculated, that is, the return on investment, the relationship between the total economic benefit of these indicators and the total resources invested in the library according to these indicators.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    29
+   ],
+   "Bc": [
+    29
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N006": {
+  "title": "Evaluation ex-ante du service offert par le RFId à la bibliothèque",
+  "doi": null,
+  "year": 2009,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The survey, carried out amongst 347 library users residing in Luxembourg, demonstrates user‟s willingness to pay in order to benefit of this service.\nIt can be estimated at next 29EUR per year.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    31
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N007": {
+  "title": "Valuing the benefits of public libraries",
+  "doi": "10.1016/j.infoecopol.2004.05.003",
+  "year": 2004,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Estimates of WTA among non-protesters are higher than estimates of WTP but only by a factor of about 4.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    34
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N008": {
+  "title": "The Comparative Study of Public Library Valuation Using CVM: Case of the Payment Vehicles",
+  "doi": "10.3743/kosim.2012.29.2.173",
+  "year": 2012,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "CVM (Contingent Valuation Method) has been most widely used for valuation of public libraries. However, there have been a debate on the validity of CVM in that many kind of biases could exist due to its hypothetical nature, the type of questions, payment vehicles and so on. To ensure the validity an...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    36
+   ]
+  },
+  "topic": "WTP"
+ },
+ "WTP-N009": {
+  "title": "The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence",
+  "doi": "10.1016/j.socscimed.2019.04.015",
+  "year": 2019,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "BACKGROUND: The contingent valuation (CV) method is used to estimate the willingness to pay (WTP) for services and products to inform cost benefit analyses (CBA). A long-standing criticism that stated WTP estimates may be poor indicators of actual WTP, calls into question their validity and the use of such estimates for welfare evaluation, especially in the health sector. Available evidence on the validity of CV studies so far is inconclusive. We systematically reviewed the literature to (1) synthesize the evidence on the criterion validity of WTP/willingness to accept (WTA), (2) undertake a meta-analysis, pooling evidence on the extent of variation between stated and actual WTP values and, (3) explore the reasons for the variation. METHODS: Eight electronic databases were searched, along with citations and reference reviews. 50 papers detailing 159 comparisons were identified and reviewed using a standard proforma. Two reviewers each were involved in the paper selection, review and data extraction. Meta-analysis was conducted using random effects models for ratios of means and percentage differences separately. Meta-bias was investigated using funnel plots. RESULTS: Hypothetical WTP was on average 3.2 times greater than actual WTP, with a range of 0.7-11.8 and 5.7 (0.0-13.6) for ratios of means and percentage differences respectively. However, key methodological differences between surveys of hypothetical and actual values were found. In the meta-analysis, high levels of heterogeneity existed. The overall effect size for mean summaries was 1.79 (1.56-2.04) and 2.37 (1.93-2.80) for percent summaries. Regression analyses identified mixed results on the influence of the different experimental protocols on the variation between stated and actual WTP values. Results indicating publication bias did not account for differences in study design. CONCLUSIONS: The evidence on the criterion validity for CV studies is more mixed than authors are representing because substantial differences in study design between hypothetical and actual WTP/WTA surveys are not accounted for.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    38
+   ]
+  },
+  "topic": "WTP"
+ },
+ "OA-N001": {
+  "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
+  "doi": "10.1017/rsm.2026.10101",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Abstract This study investigated information retrieval of preprint records in the context of evidence synthesis work and compared 12 sources used to discover preprints. Identification of grey literature is often required or recommended in evidence synthesis guidance, and preprints ...\nOpenAlex had the highest coverage of preprints among the sources we tested.\nAs of October 31, 2024, it contained 6,398,000 preprint records.\nIn medRxiv coverage tests, OpenAlex had 94.44% and 92.4% of the total and 2022 coverage compared to the original server counts.\nFor desirable features, it provides the ability to limit to specific servers and publication dates, proximity searching, and wildcards, but lacks multi-line searches, controlled vocabulary, links to the final publication, and the ability to exclude published preprints.\nFor this reason, we recommend Europe PMC, Lens.org, and OpenAlex.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    7
+   ],
+   "Bc": [
+    7
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N002": {
+  "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
+  "doi": "10.1186/s13063-026-09747-8",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "B": [
+    8
+   ],
+   "Bc": [
+    8
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N003": {
+  "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research",
+  "doi": "10.12688/wellcomeopenres.17141.2",
+  "year": 2021,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Background Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, wit...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    12
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N004": {
+  "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework",
+  "doi": "10.22541/au.169028985.56828301/v1",
+  "year": 2023,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Citation mining, citation searching or snowball searches have been recommended as a supplementary search method in the conduct of systematic searches for evidence retrieval as part of systematic review production. However, manual methods are extremely costly and time-consuming, with limited empirica...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    13
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N005": {
+  "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
+  "doi": "10.26180/26785558",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Citation searching involves looking through the reference section of an article (Backward citation) and also all papers that have cited the starting article (Forward citation) as a means to obtain potentially relevant articles for a given research question or evidence synthesis task. This is also known as snowballing. This app aims to facilitate that to a non-technical audience. Under the hood we are querying the Semantic Scholar Application Programming Interface, which holds a database of over 200 million papers, from a range of sources, including PubMed, Preprint servers, and Microsoft Academic Graph. We recently added support for OpenAlex as well which has comparable coverage. This is part of a doctoral project investigating how to incorporate AI and automation into evidence synthesis, and work is underway in empirically investigating best practice in utilising automated citation searching during evidence retrieval.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    14
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N006": {
+  "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text",
+  "doi": "10.1101/2025.06.09.25329285",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    15
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N007": {
+  "title": "OpenAlex (product review)",
+  "doi": "10.29173/jchla29885",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliom...",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    16
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N008": {
+  "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
+  "doi": "10.1016/j.joi.2026.101800",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Bc": [
+    18
+   ]
+  },
+  "topic": "OA"
+ },
+ "OA-N009": {
+  "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
+  "doi": "10.48550/arxiv.2607.09409",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Declining fertility is one of the defining policy questions of the next decade, and increasingly, what policymakers know about it is shaped by AI-synthesising the evidence base. But ask such a tool about reproduction and the answer depends on the word you use. The same phenomenon, framed clinically (e.g, infertility, IVF) or socially (e.g., childlessness, fertility intentions), is catalogued with radically different completeness. And the catalogue as much, if not more than the underlying scholarship, is what AI synthesis begins with (Bolaños et al., 2024). That databases under-index the social sciences, books, and grey literature is well established (Visser et al., 2021). What is new here is holding the topic fixed and asking whether metadata gaps act as a hidden policy filter on a single contested issue: the determinants of (in)fertility. We use two OpenAlex queries on the same phenomenon: a clinical basket (infertility, subfertility, ART, IVF, fecundity; n=101,645) and a social basket (childlessness, social infertility, fertility intentions, reproductive decision-making; n=3,646). We compare them on metadata completeness, open access, output type, and institutional provenance. The social framing is consistently less machine-legible: output skewed to books and dissertations, authorship university -- rather than healthcare-based. Open access rates are essentially equal (43.1% vs 41.3%), so the gap is in indexing depth, not paywalls, suggesting simple OA mandates will not fix it. On this same mixed literature, even before any coverage bias enters the picture, LLM tools already miss more than they catch when asked to extract hypotheses and claims (Uprety et al., 2025); the bias documented here compounds an already-imperfect extraction stage.",
+  "abstract_source": "Sol pool works.json",
+  "found_by": {
+   "Bc": [
+    19
+   ]
+  },
+  "topic": "OA"
+ }
+}
