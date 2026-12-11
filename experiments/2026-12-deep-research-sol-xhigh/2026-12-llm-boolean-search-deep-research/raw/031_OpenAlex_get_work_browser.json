@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T05:47:15.246Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-07472-1_8?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W4285132273",
+    "doi": "10.1007/978-3-031-07472-1_8",
+    "title": "Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation",
+    "year": 2022,
+    "abstract": ""
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}

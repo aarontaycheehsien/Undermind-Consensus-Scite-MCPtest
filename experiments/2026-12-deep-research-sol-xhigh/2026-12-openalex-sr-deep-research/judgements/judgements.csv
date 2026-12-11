@@ -1,0 +1,24 @@
+work_id,grade,rule,rationale
+W005,2,S1,The study measures forward and backward citation coverage across individual databases including OpenAlex and addresses source choice for systematic citation searching.
+W007,2,S3,An OpenAlex-based citation ranking tool was evaluated on three completed systematic reviews and a prospective case.
+W014,2,S1,The evaluated trial-linking tool reports separate OpenAlex full-text coverage for NCT registry mentions against PubMed and EuroPMC.
+W003,2,S1,Single-source search performance is evaluated across databases including OpenAlex against living-guideline inclusions.
+W011,1,S9,The title identifies a general citation-coverage comparison without a systematic-review or evidence-synthesis aim.
+W013,2,S1,The preprint synthesis-search comparison reports separate OpenAlex coverage of medRxiv and relative coverage against other sources.
+W008,1,S2,The OpenAlex reference and metadata comparisons are explicitly for bibliometrics.
+W009,1,S2,The study evaluates general Crossref-indexed publication metadata without an evidence-synthesis objective.
+W022,2,S2,OpenAlex metadata coverage is compared for two vocabulary frames specifically to assess bias in evidence synthesis.
+W019,1,S5,The product review discusses use for systematic searching but the available evidence does not establish an empirical evaluation.
+W002,2,S1,The study reports OpenAlex-specific coverage of included studies from a published international guideline.
+W021,1,S9,The general review title does not identify results for systematic or evidence-synthesis searching.
+W018,1,S11,The app describes the OpenAlex backend but says empirical work is underway and reports no retrieval evaluation.
+W020,1,S2,The available excerpt evaluates economics coverage for general discovery and access without a systematic-review objective.
+W006,2,S2,The corpus study runs systematic-review search strategies in OpenAlex and evaluates retrieval against resolved reference lists.
+W001,2,S2,The case study measures OpenAlex record coverage and Boolean retrieval against the eligible studies of a systematic map.
+W004,2,S1,The simulation compares citation searching using OpenAlex and Semantic Scholar against original search performance on 27 systematic reviews.
+W015,2,S1,The comparative forward-snowballing evaluation reports OpenAlex separately including cases where it returned no results.
+W016,1,S4,The evidence-synthesis retrieval study evaluates Microsoft Academic Graph without separate OpenAlex results.
+W017,1,S6,The identified record is a simulation study protocol without reported results.
+W023,1,S4,The abstract excerpt describes citation expansion for evidence synthesis without confirming separate OpenAlex findings.
+W012,2,S1,The empirical case tests a set of individually assessed search strategies including OpenAlex semantic search against review relevance outcomes.
+W010,1,S2,This evaluates OpenAlex coverage and metadata of African research for general scholarly applications.

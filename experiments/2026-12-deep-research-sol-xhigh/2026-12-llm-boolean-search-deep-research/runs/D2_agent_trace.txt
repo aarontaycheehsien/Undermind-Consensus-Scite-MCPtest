@@ -1,0 +1,149 @@
+- I’ll identify empirical evaluations and eligible evidence reviews, then rank the relevant papers and summarize their findings.
+- I'll search broadly for empirical evaluations and evidence reviews, including studies reporting retrieval performance, search errors and expert quality assessments.
+- Searched "large language models Boolean search strategies systematic reviews empirical evaluation"
+- Searched "ChatGPT Boolean search strategy generation systematic review comparison librarian"
+- Searched "large language model refining Boolean database search strategies evidence synthesis"
+- Searched "ChatGPT search strategies scoping reviews evaluation"
+- Searched "large language models search strategy rapid reviews Boolean"
+- Searched "large language models Boolean search meta-analysis evidence synthesis evaluation"
+- Searched "ChatGPT systematic review search strategies recall sensitivity precision"
+- Searched "large language model Boolean queries retrieval included studies systematic reviews"
+- Searched "ChatGPT search strategy syntax errors MeSH controlled vocabulary evaluation"
+- Searched "large language models search strategies PRESS peer review electronic search strategies"
+- Searched "systematic review large language models Boolean search strategy generation evaluation"
+- Searched "scoping review ChatGPT Boolean database search strategies"
+- Searched "meta-analysis large language models systematic review search strategy performance"
+- Searched "generative artificial intelligence Boolean literature search expert published search strategies"
+- Searched "GPT-4 systematic review Boolean query formulation PubMed evaluation"
+- Searched "automated Boolean query generation large language models evidence synthesis retrieval evaluation"
+- Searched "large language models Boolean search strategy precision number records retrieved"
+- Searched "large language models Boolean search strategies Embase MEDLINE Cochrane evaluation"
+- I'll assess the search results across all formulations before choosing the most informative studies to read.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Several direct evaluations emerged. I'll read core benchmarks and evidence reviews to verify what was tested and identify additional studies.
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- The benchmarks show major differences between prompting and trained systems. I'll trace follow-up studies and look specifically for translation and nonmedical evaluations.
+- Forward citation search on 4 papers (50 papers)
+- Searched "large language models Boolean search strategy translation databases empirical evaluation systematic reviews"
+- Searched "ChatGPT search strategy rapid evidence review search strings evaluation"
+- Searched "large language models Boolean queries systematic literature reviews software engineering computer science evaluation"
+- Searched "large language models Boolean evidence synthesis environmental fisheries social science search strategy"
+- Searched "large language model search strategy refinement errors keyword generation drug harms evaluation"
+- Searched "LLM systematic review search strategy controlled vocabulary hallucinations PRESS empirical comparison"
+- Searched "large language models Boolean search strategies systematic reviews empirical evaluation" (page 2)
+- Searched "ChatGPT Boolean search strategy generation systematic review comparison librarian" (page 2)
+- Searched "systematic review large language models Boolean search strategy generation evaluation" (page 2)
+- I'll assess the expanded results, checking especially for empirical studies hidden among broader automation and search papers.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll check the new multi-database studies and smaller case studies, separating actual search-strategy evaluations from illustrative workflows.
+- Read 4 papers (full text)
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- The evidence now includes favorable and unfavorable results across several fields. I'll follow newer systems and specialist studies to check for missed evaluations.
+- Forward citation search on 6 papers (50 papers)
+- Found papers sharing references (50 papers)
+- Searched "generative AI chatbot database searching systematic review Cochrane PubMed Embase evaluation"
+- Searched "large language model knowledge grounded Boolean query construction systematic review evaluation"
+- Searched "LLM seed study guided Boolean query refinement systematic review retrieval"
+- Searched "systematic mapping review large language models search string generation Boolean evaluation"
+- Searched "scoping review Boolean search strategy ChatGPT empirical comparison"
+- Searched "rapid review Boolean search string generative AI empirical evaluation"
+- Graded 16 papers
+- I'll assess the follow-up results and verify the remaining workflow reports so that adjacent tasks are not mistaken for Boolean-search evaluations.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 5 papers (full text)
+- I'll read the remaining promising comparisons and reviews, checking whether their reported outcomes genuinely assess Boolean strategies.
+- Read 5 papers (full text)
+- Read 3 papers (full text)
+- Graded 20 papers
+- Graded 0 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll deepen the refinement and expert-assessment searches, and check the references of reviews whose full text is unavailable.
+- Searched "ChatGPT systematic review search strategy PRESS librarian iterative prompt refinement empirical"
+- Searched "large language models Boolean query refinement traditional Chinese medicine evaluation"
+- Searched "ChatGPT search strategies drug harms omission detection keyword regeneration"
+- Searched "large language models Boolean database search strategy translation error evaluation"
+- Searched "ChatGPT anesthesiology systematic review search strings recall"
+- Searched "LLM Boolean query generation systematic review reinforcement learning sensitivity"
+- Searched "large language model refining Boolean database search strategies evidence synthesis" (page 2)
+- Searched "large language models search strategies PRESS peer review electronic search strategies" (page 2)
+- Searched "automated Boolean query generation large language models evidence synthesis retrieval evaluation" (page 2)
+- Forward citation search on 4 papers (50 papers)
+- Backward citation search on 2 papers (50 papers)
+- I'll assess the targeted results for additional evaluations, especially query repair, controlled vocabulary and specialist quality ratings.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The latest searches mostly returned unrelated work. I'll now verify the remaining plausible studies and review the unscreened candidates.
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- An agentic refinement study adds a useful positive comparison. I'll trace its neighbours and check newer models and databases beyond PubMed.
+- Forward citation search on 5 papers (49 papers)
+- Backward citation search (50 papers)
+- Found co-cited papers (50 papers)
+- Searched "Claude Gemini DeepSeek Boolean search strategies systematic review evaluation"
+- Searched "large language model Boolean search Embase Ovid PsycINFO CINAHL evaluation systematic review"
+- Searched "large language model Scopus Web of Science Boolean systematic review search string evaluation"
+- Searched "systematic review meta-analysis Boolean query generation large language models recall precision"
+- Searched "ChatGPT database search strategy translation systematic review empirical syntax"
+- I'll assess the latest searches and citation trails, then distinguish any new evaluations from duplicate versions and unrelated retrieval tasks.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll verify the remaining accessible review and borderline reports, and check duplicate versions before handing over the evidence.
+- Read 5 papers (full text)
+- I'll check the final review lead and a comparative search-tool study to settle their eligibility before concluding the search.
+- Read 1 paper (full text)
+- The search found well over 20 plausible papers, with substantial full-text verification. I'll hand over the evidence with clear exclusions and access limitations.
+- The search found more than 20 plausible evaluations, alongside relevant reviews. I’ll distinguish confirmed evidence from uncertain cases and exclude duplicates and ineligible work.
+- Read 90 papers (abstracts and PDFs)
+Papers: 118,884,304 retrieved, 1,963 eligible, 90 included in the analysis.

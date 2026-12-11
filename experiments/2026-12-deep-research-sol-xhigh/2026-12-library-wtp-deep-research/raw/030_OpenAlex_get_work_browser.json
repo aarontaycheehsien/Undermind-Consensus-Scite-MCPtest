@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T06:02:59.123Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.infoecopol.2004.05.003?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W2037687991",
+    "doi": "10.1016/j.infoecopol.2004.05.003",
+    "title": "Valuing the benefits of public libraries",
+    "year": 2004,
+    "abstract": ""
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}
