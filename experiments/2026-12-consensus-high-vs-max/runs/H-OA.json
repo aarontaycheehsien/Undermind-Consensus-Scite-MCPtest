@@ -1,0 +1,142 @@
+{
+  "run": "H",
+  "topic": "OA",
+  "source": "raw/017_Consensus_get_thread.json",
+  "ranking_used": "the explicit ranked table (first table with a Rank column, under the heading 'Ranked Relevant Papers'), continued in 1 further table(s) with consecutive ranks; extended rule (deviation 1)",
+  "n_items": 20,
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 10843454,
+      "eligible": 311,
+      "included": 24
+    },
+    "step_count": 47,
+    "n_cited": 21,
+    "status": "idle",
+    "effort": "high",
+    "search_mode": "PRO_RESEARCH",
+    "created_at": "2026-12-11T12:30:39.937330Z"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "doi": "10.1002/cesm.70038",
+      "year": 2025
+    },
+    {
+      "rank": 2,
+      "title": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "doi": "10.1016/j.jclinepi.2025.111789",
+      "year": 2025
+    },
+    {
+      "rank": 3,
+      "title": "Automated citation searching in systematic review production: A simulation study",
+      "doi": "10.1017/rsm.2024.15",
+      "year": 2025
+    },
+    {
+      "rank": 4,
+      "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "doi": "10.1016/j.jclinepi.2026.112349",
+      "year": 2026
+    },
+    {
+      "rank": 5,
+      "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "doi": "10.64898/2026.05.26.26354093",
+      "year": 2026
+    },
+    {
+      "rank": 6,
+      "title": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus",
+      "doi": "10.1007/s11192-025-05293-3",
+      "year": 2025
+    },
+    {
+      "rank": 7,
+      "title": "Completeness degree of publication metadata in eight free-access scholarly databases",
+      "doi": "10.1162/qss_a_00286",
+      "year": 2024
+    },
+    {
+      "rank": 8,
+      "title": "An analysis of the suitability of OpenAlex for bibliometric analyses",
+      "doi": "10.48550/arxiv.2404.17663",
+      "year": 2024
+    },
+    {
+      "rank": 9,
+      "title": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis",
+      "doi": "10.1162/qss.a.396",
+      "year": 2025
+    },
+    {
+      "rank": 10,
+      "title": "Evaluating the linguistic coverage of OpenAlex: An assessment of metadata accuracy and completeness",
+      "doi": "10.1002/asi.24979",
+      "year": 2025
+    },
+    {
+      "rank": 11,
+      "title": "Analysis of the publication and document types in OpenAlex, Web of Science, Scopus, PubMed and Semantic Scholar",
+      "doi": "10.1162/qss.a.406",
+      "year": 2026
+    },
+    {
+      "rank": 12,
+      "title": "OpenAlex in focus: Metadata quality of publication type and language fields in an open peer review corpus",
+      "doi": "10.47989/ir31iconf64207",
+      "year": 2026
+    },
+    {
+      "rank": 13,
+      "title": "Investigating Document Type, Language, Publication Year, and Author Count Discrepancies Between OpenAlex and Web of Science",
+      "doi": "10.48550/arxiv.2508.18620",
+      "year": 2025
+    },
+    {
+      "rank": 14,
+      "title": "Beyond openness: inclusiveness and usability of Chinese scholarly data in OpenAlex",
+      "doi": "10.1007/s11192-026-05664-4",
+      "year": 2026
+    },
+    {
+      "rank": 15,
+      "title": "How well does OpenAlex cover the Flemish Social Sciences and Humanities?",
+      "doi": "10.51408/issi2025_074",
+      "year": 2025
+    },
+    {
+      "rank": 16,
+      "title": "Geographical and disciplinary coverage of open access journals: OpenAlex, Scopus, and WoS",
+      "doi": "10.1371/journal.pone.0320347",
+      "year": 2025
+    },
+    {
+      "rank": 17,
+      "title": "On the open road to universal indexing: OpenAlex and Open Journal Systems",
+      "doi": "10.1162/qss.a.17",
+      "year": 2025
+    },
+    {
+      "rank": 18,
+      "title": "The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science",
+      "doi": "10.1007/s11192-024-05034-y",
+      "year": 2024
+    },
+    {
+      "rank": 19,
+      "title": "Comparing conventional and alternative mechanisms of discovering and accessing the scientific literature",
+      "doi": "10.1073/pnas.2503051122",
+      "year": 2025
+    },
+    {
+      "rank": 20,
+      "title": "A Comparison of OpenAlex With Scopus and Web of Science for Tracking Scholarly Nursing Literature",
+      "doi": "10.1177/23779608251361012",
+      "year": 2025
+    }
+  ]
+}

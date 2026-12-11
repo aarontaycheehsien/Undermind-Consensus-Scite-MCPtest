@@ -19,7 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import EXP, POOL, RUNS, SOL, TOPICS, load_json, norm_doi, ntitle, ntitle_ascii  # noqa: E402
 
-RUN_ORDER = ["A", "Ac", "B", "Bc", "H", "Hc"]
+RUN_ORDER = ["A", "Ac", "B", "Bc", "H", "Hc", "Hlit", "Hlitc"]
 # Carried over from the screening experiment's post hoc cited-only analysis (POSTHOC_D2_CITED.md),
 # as in ../2026-12-cross-experiment-comparison/tools/compare.py.
 EXTRA_KEYS = {"SCR": {"10.1101/2024.06.01.24308323": "W006"}}
@@ -32,6 +32,12 @@ MANUAL_MERGES = [
      "medRxiv preprint of the Biology Methods and Protocols paper; same title apart from case and hyphenation"),
     ("BOOL", "10.2196/preprints.85051", "W011",
      "JMIR preprint record of MedRAGent; same title with '(Preprint)' appended; W011 is the medRxiv version"),
+    ("BOOL", "10.23970/ahrqepcwhitepapermachine2", "W046",
+     "AHRQ report of the Adam et al. living rapid review and evidence map, same authors and project as the journal "
+     "article W046; the screening experiment merged the same pair (its W053)"),
+    ("OA", "10.1101/2025.06.09.25329285", "OA-N002",
+     "medRxiv preprint of the Trials to Publications full-text study published in Trials (OA-N002); "
+     "same abstract sentences"),
 ]
 # Considered and not merged: OA 10.22541/au.169028985.56828301/v1 ("... A Simulation Study Protocol and
 # Framework", 2023) and W003 (the 2025 Research Synthesis Methods simulation study): a protocol is a separate

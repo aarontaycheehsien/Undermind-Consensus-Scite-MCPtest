@@ -1,0 +1,14 @@
+{
+  "seq": 44,
+  "tool_use_id": "toolu_01FGqyCsFyoQqjk3uc5XN2Up",
+  "tool": "mcp__OpenAlex__get_work",
+  "called_at": "2026-12-11T12:41:20.173Z",
+  "returned_at": "2026-12-11T12:41:21.686Z",
+  "is_error": false,
+  "arguments": {
+    "id": "10.3743/kosim.2012.29.2.173"
+  },
+  "response_text": "{\"id\":\"W1974401247\",\"doi\":\"10.3743/kosim.2012.29.2.173\",\"title\":\"The Comparative Study of Public Library Valuation Using CVM: Case of the Payment Vehicles\",\"year\":2012,\"type\":\"article\",\"is_traditional\":true,\"venue\":\"Journal of the Korean Society for information Management\",\"venue_id\":\"S138541872\",\"cited_by_count\":14,\"reviewed_by_count\":0,\"fwci\":0.57,\"is_oa\":false,\"openalex_url\":\"https://openalex.org/W1974401247\",\"publication_date\":\"2012-06-30\",\"language\":\"en\",\"authors\":[{\"name\":\"Soon-Hee Pyo\",\"id\":\"A5078297714\",\"position\":\"first\",\"is_corresponding\":true}],\"abstract\":\"본 연구는 도서관의 가치측정에 일반적으로 사용하고 있는 CVM(Contingent Valuation Method) 설계 시 필요한 지불수단이 가치금액에 미치는 영향을 분석하기 위해 수행되었다. CVM은 가상의 상황, 질문 유형, 지불 수단 등 다양한 세부적인 설계에 따라 측정값의 편의가 발생하기 때문에 이에 대한 검증이 요구되는데 특히, 지불수단은 해당 재화의 가치를 표현하는 메카니즘으로 가치에 큰 영향을 미친다. 이에 세금, 기부금, 이용요금이라는 세 가지 유형의 지불수단으로 동일한 공공도서관의 이용가치를 측정하였다. 측정 결과, 기부금은 개인이 월 14,542.3원을 지불할 의향을 보여 가장 높은 가치를 나타냈고 세금은 8,577.5원 지불의향이 있는 것으로 나타났다. 이용요금은 1회 방문에 1,612.7원을 지불할 의향이 있어 가장 낮게 측정되었으나 이를 월 단위로 할 경우 세금과 유사한 수준으로 나타났다.\",\"primary_topic\":{\"id\":\"T10841\",\"name\":\"Economic and Environmental Valuation\",\"subfield\":\"Economics and Econometrics\",\"field\":\"Economics, Econometrics and Finance\",\"domain\":\"Social Sciences\"},\"topics\":[\"Economic and Environmental Valuation\",\"Library Science and Administration\",\"Information Science, Archives and Information Policy\"],\"keywords\":[\"contingent valuation\",\"payment vehicles\",\"willingness to pay\",\"library donations\",\"measurement bias\"],\"oa_status\":\"closed\",\"landing_page_url\":\"http://doi.org/10.3743/kosim.2012.29.2.173\",\"volume\":\"29\",\"issue\":\"2\",\"pages\":\"173-191\",\"referenced_works_count\":16,\"citation_percentile\":0.75214198,\"citations_by_year\":[{\"year\":2025,\"citations\":1},{\"year\":2022,\"citations\":1},{\"year\":2021,\"citations\":1},{\"year\":2020,\"citations\":2},{\"year\":2019,\"citations\":2},{\"year\":2018,\"citations\":1},{\"year\":2017,\"citations\":3},{\"year\":2016,\"citations\":2},{\"year\":2014,\"citations\":1}],\"related_works\":[\"W2490324626\",\"W2011635317\",\"W2035604029\",\"W2353126539\",\"W2059160947\"],\"updated_date\":\"2026-12-09\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

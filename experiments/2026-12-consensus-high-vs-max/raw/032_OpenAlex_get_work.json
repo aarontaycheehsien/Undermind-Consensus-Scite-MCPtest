@@ -1,0 +1,14 @@
+{
+  "seq": 32,
+  "tool_use_id": "toolu_01Vt28ZPMJp2MidodWZqtMLQ",
+  "tool": "mcp__OpenAlex__get_work",
+  "called_at": "2026-12-11T12:40:07.006Z",
+  "returned_at": "2026-12-11T12:40:08.570Z",
+  "is_error": false,
+  "arguments": {
+    "id": "10.1086/600961"
+  },
+  "response_text": "{\"id\":\"W2070018676\",\"doi\":\"10.1086/600961\",\"title\":\"Measuring Students' Preferences for Reference Service: A Conjoint Analysis\",\"year\":1980,\"type\":\"article\",\"is_traditional\":true,\"venue\":\"The Library Quarterly\",\"venue_id\":\"S205139718\",\"cited_by_count\":19,\"reviewed_by_count\":0,\"fwci\":5.03,\"is_oa\":false,\"openalex_url\":\"https://openalex.org/W2070018676\",\"publication_date\":\"1980-04-01\",\"language\":\"en\",\"authors\":[{\"name\":\"Michael Robert Halperin\",\"id\":\"A5056200576\",\"position\":\"first\",\"is_corresponding\":true}],\"abstract\":\"This paper gives an example of the application of a marketing technique, conjoint analysis, to the measurement of students' preferences for reference service in a university library. Numerical values for a number of levels of reference service are derived from students' rankings of sixteen possible combinations of service. The resulting utilities are then employed in a user-choice simulation to predict which service patterns would be preferred. The conjoint-analysis technique appears to be a potentially useful method for relating library services to user requirements.\",\"primary_topic\":{\"id\":\"T12863\",\"name\":\"Web and Library Services\",\"subfield\":\"Library and Information Sciences\",\"field\":\"Social Sciences\",\"domain\":\"Social Sciences\"},\"topics\":[\"Web and Library Services\",\"Library Science and Information Literacy\",\"Economic and Environmental Valuation\"],\"keywords\":[\"reference services\",\"student preferences\",\"academic libraries\",\"conjoint analysis\",\"utility measurement\",\"library services\",\"user requirements\"],\"oa_status\":\"closed\",\"landing_page_url\":\"https://doi.org/10.1086/600961\",\"volume\":\"50\",\"issue\":\"2\",\"pages\":\"208-224\",\"referenced_works_count\":7,\"citation_percentile\":0.93880795,\"related_works\":[\"W2015725373\",\"W778093048\",\"W2922149817\",\"W814853326\",\"W1992541923\"],\"updated_date\":\"2026-12-11\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

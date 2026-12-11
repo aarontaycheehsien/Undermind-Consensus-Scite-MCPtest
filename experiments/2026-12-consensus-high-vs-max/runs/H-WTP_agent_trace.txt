@@ -1,0 +1,66 @@
+- I’ll identify empirical studies and systematic evidence reviews, then rank the eligible papers and summarize their findings.
+- I'll search across valuation methods and fee surveys, alongside systematic evidence syntheses, to build a broad set of relevant studies.
+- Searched "academic university college library users willingness to pay willingness to accept compensation contingent valuation economic value"
+- Searched "academic library services resources students faculty researchers willingness to pay fees choice experiments conjoint analysis survey"
+- Searched "academic library willingness to pay contingent valuation systematic review scoping review meta-analysis"
+- I found core valuation studies, but fee surveys and review eligibility need closer checking. I'll broaden those searches and inspect key sources.
+- Searched "university academic libraries students users willingness to pay fee based services Nigeria Pakistan India Bangladesh"
+- Searched "university academic electronic library digital resources databases journals contingent valuation willingness to pay economic value"
+- Read 3 papers (abstracts and PDFs)
+- Forward citation search on 3 papers (50 papers)
+- I'll check which studies actually elicited payment preferences, extract their results, and search for less visible fee and compensation studies.
+- Read 4 papers (abstracts)
+- Read 4 papers (abstracts)
+- Searched "library university students "willingness to pay" "fees""
+- Searched "academic university library "willingness to accept" compensation"
+- Several apparent matches measure preferences rather than willingness to pay. I'll screen the remaining valuation papers and follow their references for stronger matches.
+- Read 3 papers (abstracts)
+- Read 4 papers (abstracts)
+- Backward citation search on 3 papers (50 papers)
+- Looked up "Measuring Students' Preferences for Reference Service: A Conjoint Analysis"
+- I'll look beyond the core valuation literature for direct payment surveys, while checking whether fee-service reports contain eligible user evidence.
+- Searched ""willingness to pay" "library services""
+- Searched "university college library contingent valuation economic valuation students willingness payment Iran China India Malaysia"
+- Read 5 papers (abstracts)
+- Read 4 papers (abstracts)
+- New Iranian papers and Portuguese companion reports may add eligible evidence. I'll inspect them and search the closest research neighborhoods.
+- Read 2 papers (abstracts)
+- Read 5 papers (abstracts)
+- Found papers sharing references (50 papers)
+- Searched "academic university medical library economic valuation willingness to pay Iran Kermanshah contingent valuation"
+- I'll deepen the strongest studies for amounts and identifiers, and check new candidates before deciding which papers meet the inclusion criteria.
+- Read 2 papers (full text)
+- Read 2 papers (full text)
+- Read 5 papers (abstracts and PDFs)
+- Forward citation search on 3 papers (50 papers)
+- I'll check digital-service experiments and historical valuation studies, where additional payment measures may be hidden behind broader titles.
+- Read 4 papers (abstracts)
+- Read 4 papers (abstracts)
+- Read 2 papers (full text)
+- Searched "academic library Lib-Value contingent valuation willingness pay Drexel Bryant Baruch Brooklyn Buffalo"
+- I'll fill the remaining numerical gaps and verify identifiers, while keeping overlapping reports and indirect cost estimates distinct from direct willingness to pay.
+- Read 3 papers (abstracts and PDFs)
+- Read 2 papers (abstracts and PDFs)
+- Read 4 papers (abstracts)
+- I'll make a final targeted search for user fee surveys and reviews, and verify borderline papers against the requirement for empirical payment evidence.
+- Searched "academic library users willingness pay charged priced information services survey willingness fees document delivery online searching"
+- Searched "academic university libraries monetary valuation willingness to pay systematic scoping review meta-analysis contingent valuation"
+- Read 10 papers (abstracts and PDFs)
+- Backward citation search on 2 papers (41 papers)
+- A direct interlibrary-loan payment study surfaced in the latest search. I'll verify it and look for related studies before closing the search.
+- Read 7 papers (abstracts)
+- Searched "academic university interlibrary loan document delivery users willingness to pay survey price sensitivity fees"
+- Forward citation search on "How Much Are Customers Willing to Pay for Interlibrary Loan Service?" (28 papers)
+- I'll verify the newly found document-delivery choice studies and check whether broader reviews actually include academic-library payment evidence.
+- Read 6 papers (abstracts)
+- Read 5 papers (abstracts and PDFs)
+- Backward citation search on 2 papers (15 papers)
+- I'll check the last historical fee experiments for actual user payment evidence, including findings that fees did not deter borrowing.
+- Read 5 papers (metadata)
+- Looked up "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students"
+- A related postgraduate survey has just surfaced. I'll check whether it adds direct evidence on willingness to pay higher library fees.
+- Read 1 paper (abstracts)
+- I'll hand back the evidence, clearly separating direct payment studies, overlapping reports, and papers whose eligibility remains uncertain.
+- The search found several directly relevant studies, but not 20 independently verified ones. I’ll distinguish overlapping samples and exclude studies that do not measure payment preferences.
+- Read 92 papers (abstracts)
+Papers: 27,631,301 retrieved, 466 eligible, 100 included in the analysis.

@@ -15,7 +15,8 @@
     30
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "SCR-N002": {
   "title": "Leveraging LLMs for semi-automatic corpus filtration in systematic literature reviews",
@@ -33,7 +34,8 @@
     33
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "SCR-N003": {
   "title": "Cal-X: Enhancing Systematic Review Screening with LLMs and Next-Token Likelihood Calibration",
@@ -41,7 +43,7 @@
   "year": null,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Automating the literature screening stage of systematic reviews can substantially reduce time and costs while maintaining the quality standards required for reliable evidence synthesis. Although Large Language Models (LLMs) have shown promise for this task, most existing approaches fail to consistently achieve sensitivity above 99%, the threshold required to replace human screening in high-quality reviews. This study introduces CAL-X, a screening algorithm that employs an LLM for initial binary classification of candidate studies, followed by next-token-likelihood (NTL)–based reclassification to optimize sensitivity. Integrated into the systematic review workflow as a pre-filtration system, it retains studies that cannot be confidently excluded for human screening, thereby minimizing the risk of missing relevant studies while still significantly reducing workload.CAL-X was calibrated using data from 13 published systematic reviews and evaluated on 17 additional reviews from diverse domains. Across all evaluation datasets, CAL-X achieved average sensitivity targets of 95%, 98%, and 99%. At 99% sensitivity, the algorithm reduced workload by 20.84% on average, while calibration to 95% sensitivity yielded a 43.70% reduction. Compared to the 5-tier baseline algorithm proposed previously, CAL-X demonstrated greater adaptability and, depending on the chosen threshold, achieved higher sensitivity, greater workload reduction, or both. Generalizability and reliability remain a challenge, as sensitivity targets were not met in some cases and workload reduction varied with dataset characteristics. The findings presented in this study show that calibration toward high sensitivity through NTL is feasible but not yet ready for real-world application.",
   "abstract_source": null,
   "found_by": {
    "B": [
@@ -51,7 +53,8 @@
     35
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "OpenAlex get_work, raw/027_OpenAlex_get_work.json"
  },
  "SCR-N004": {
   "title": "Overcoming high volume and complexity: Developing a large language model-assisted scoping review method for identifying long-term caesarean section outcomes",
@@ -66,7 +69,8 @@
     42
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "SCR-N005": {
   "title": "Assessing the performance of large language models in literature screening for pharmacovigilance: a comparative study",
@@ -74,14 +78,15 @@
   "year": 2024,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Pharmacovigilance plays a crucial role in ensuring the safety of pharmaceutical products. It involves the systematic monitoring of adverse events and the detection of potential safety concerns related to drugs. Manual literature screening for pharmacovigilance related articles is a labor-intensive and time-consuming task, requiring streamlined solutions to cope with the continuous growth of literature. The primary objective of this study is to assess the performance of Large Language Models (LLMs) in automating literature screening for pharmacovigilance, aiming to enhance the process by identifying relevant articles more effectively. This study represents a novel application of LLMs including OpenAI’s GPT-3.5, GPT-4, and Anthropic’s Claude2, in the field of pharmacovigilance, evaluating their ability to categorize medical publications as relevant or irrelevant for safety signal reviews. Our analysis encompassed N-shot learning, chain-of-thought reasoning, and evaluating metrics, with a focus on factors impacting accuracy. The findings highlight the promising potential of LLMs in literature screening, achieving a reproducibility of 93%, sensitivity of 97%, and specificity of 67% showcasing notable strengths in terms of reproducibility and sensitivity, although with moderate specificity. Notably, performance improved when models were provided examples consisting of abstracts, labels, and corresponding reasoning explanations. Moreover, our exploration identified several potential contributing factors influencing prediction outcomes. These factors encompassed the choice of key words and prompts, the balance of the examples, and variations in reasoning explanations. By configuring advanced LLMs for efficient screening of extensive literature databases, this study underscores the transformative potential of these models in drug safety monitoring. Furthermore, these insights gained from this study can inform the development of automated systems for pharmacovigilance, contributing to the ongoing efforts to ensure the safety and efficacy of pharmacovigilance products.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     51
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "SCR-N006": {
   "title": "LLMscreen: A Python Package for Systematic Review Screening of Scientific Texts Using Prompt Engineering",
@@ -89,14 +94,15 @@
   "year": 2024,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Abstract\n        Systematic reviews represent a cornerstone of evidence-based research, yet the process is labor-intensive and time-consuming, often requiring substantial human resources. The advent of Large Language Models (LLMs) offers a novel approach to streamlining systematic reviews, particularly in the title and abstract screening phase. This study introduces a new Python package built on LLMs to accelerate this process, evaluating its performance across three datasets using distinct prompt strategies: single-prompt, k-value setting, and zero-shot. The k-value setting approach emerged as the most effective, achieving a precision of 0.649 and reducing the average error rate to 0.4%, significantly lower than the 10.76% error rate typically observed among human reviewers. Moreover, this approach enabled the screening of 3,000 papers in under 8 minutes, at a cost of only $0.30—an over 250-fold improvement in time and 2,000-fold cost efficiency compared to traditional methods. These findings underscore the potential of LLMs to enhance the efficiency and accuracy of systematic reviews, though further research is needed to address challenges related to dataset variability and model transparency. Expanding the application of LLMs to other stages of systematic reviews, such as data extraction and synthesis, could further streamline the review process, making it more comprehensive and less burdensome for researchers.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     55
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "SCR-N007": {
   "title": "From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies",
@@ -104,14 +110,15 @@
   "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "The exponential expansion of venture capital (VC) research has amplified the need for scalable, reproducible evidence-synthesis methods. Large Language Models (LLMs) can automate title-and-abstract screening, yet their reliability compared with expert reviewers remains uncertain. Building upon our previous CINTI 2025 study, which explored prompt and model effects on LLM-assisted screening, this paper advances from automation toward validation by introducing a human-verified gold standard. Using 246 manually classified VC records, four deep-semantic model executions (ChatGPT and Claude via API and web) were evaluated against human inclusion decisions. The ensemble achieved 61 % overall accuracy, precision = 70.6 %, recall = 93.3 %, and Cohen’s κ = 0.72, indicating substantial agreement. Cases of full model unanimity (YYYY or NNNN) reached 88–98 % alignment with human judgments, while mixed outputs showed only ≈ 10 % reliability. These results confirm that LLMs can effectively support systematic screening when consensus and uncertainty are properly managed. The findings establish agreement strength as a quantitative reliability proxy and provide an empirical benchmark for hybrid human–AI review workflows in venture-capital evidence synthesis.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     57
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "OpenAlex get_work, raw/028_OpenAlex_get_work.json"
  },
  "SCR-N008": {
   "title": "Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?",
@@ -119,14 +126,15 @@
   "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Scoping reviews in software engineering require researchers to assess the relevance of thousands of papers, a task that is time consuming since accuracy is critical for the validity of the review. Therefore, many researchers rely on commercial LLMs or bibliography services APIs to automate large scale screening, but this raises significant concerns regarding data sovereignty, reproducibility, and long term cost. The main goal of this study is to benchmark open source large language models (LLMs) against GPT APIs to evaluate how reliable and accurate they are as local alternatives. This study assesses Mistral v2 (7B) and Llama 3.3(70B) alongside GPT 4.1 across three domains: verbalization methods (9,265 papers), program slicing (5,942 papers), and reactive programming (9,942 papers), to determine their applicability in software engineering scoping reviews. The models are employed in a screening pipeline that performs relevance screening based on paper titles only, to make large scale scoping review feasible. Their outputs are validated against expert reviewers using blind review (without seeing predictions) and informed review, focusing only on disagreements. Results show varying performance across domains and models. Mistral and Llama show different patterns than GPT, with more conservative screening. These findings suggest that properly engineered LLMs provide reproducible and cost effective performance, supporting their integration as reliable alternatives for large scale academic screening.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     58
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "OpenAlex get_work, raw/029_OpenAlex_get_work.json"
  },
  "SCR-N009": {
   "title": "Knowledge Synthesis Review Framework: Task-Level Benchmarking of LLM-Based Systems for Multi-Source Evidence Synthesis",
@@ -134,14 +142,15 @@
   "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Evidence in rapidly evolving fields is fragmented across academic studies, industry reports, policy documents, and media sources that differ in quality, structure, and purpose, making timely synthesis difficult. Large language models (LLMs) may accelerate this work, but their reliability across the distinct cognitive tasks of a review remains uncertain. We introduce the Knowledge Synthesis Review (KSR), a human-in-the-loop framework that decomposes evidence synthesis into screening, extraction, analysis, and synthesis, benchmarks LLM-based systems on each task against expert reference standards, and routes each task to the best-performing system under continuous expert validation. We evaluated GPT-5, Claude Sonnet 4, Gemini 2.5 Pro, and NotebookLM on a 244-document benchmark subset drawn from a 1,893-document corpus on AI and work spanning four source types, against a gold standard with high inter-rater reliability (92.2% agreement, 𝜅 = 0.80). No system led on all tasks. Claude Sonnet 4 achieved the highest screening accuracy (82.8%) and GPT-5 the highest recall (91.8%) at the expense of lower specificity. Extraction exceeded 90% agreement for titles and sources but degraded in author and reference fields. Performance declined most in interpretive analysis and cross-source synthesis, where expert judgment remained essential. A contamination check on post-cutoff documents showed no evidence that prior exposure inflated results. Applied to the full corpus, the routed workflow surfaced cross-source asymmetries and blind spots that single-source synthesis would miss, including worker well-being, small firms, and the Global South. KSR offers a transparent, auditable, model-agnostic framework for governing LLM assistance in research synthesis while preserving human accountability.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     60
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "SCR-N010": {
   "title": "Cost-Efficient Large Language Model-Assisted Title and Abstract Screening for Systematic Reviews: Method Evaluation and Validation",
@@ -149,14 +158,15 @@
   "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "",
+  "abstract": "Abstract\n                Background\n The yearly number of publications in many fields, including research on potential health effects of electromagnetic fields (EMF), has steadily risen, making systematic reviews (SRs) increasingly laborious. Automating the title and abstract screening phase using large language models (LLMs) is a promising solution. However, prior studies have underexplored structured LLM workflows, including explicit reasoning outputs, few-shot prompting, and task-decomposition.\nMethods\n We systematically devised and evaluated multiple LLM-based workflows using both open-source and proprietary models. The most promising workflows were validated on eight independent SR datasets, focusing on EMF and non-EMF research domains. Workflows were designed to elicit PECOS-wise decisions with explicit reasoning, and record-level verdicts were derived using deterministic decision rules.\nResults\n Three workflows, one based on an open-source (llama3.3:70b) and two based on proprietary LLMs, achieved high sensitivity while substantially reducing manual screening effort. The proprietary LLM gpt-4.1-mini embedded in a few-shot workflow with PECOS-wise reasoning, reached a pooled sensitivity of 96.4% (95% CI: 94.8%–97.6%) with a workload reduction of 80.4% (95% CI: 63.7%–90.5%) at an approximate batch API cost of $1.0 per 1,000 records. Overall, small “mini” models performed competitively, demonstrating cost-efficient and resource-friendly applicability.\nConclusions\n Carefully selected LLM workflows implementing few-shot prompting and explicit PECOS-wise reasoning can achieve near-human sensitivity while substantially reducing manual screening effort. These findings provide a transparent and versatile framework for AI-assisted literature screening in systematic reviews, although further optimisation is needed to improve specificity, with executable code for the best workflows available at https://github.com/openbfs/ai-sr-litscreen.",
   "abstract_source": null,
   "found_by": {
    "Bc": [
     62
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "SCR-N011": {
   "title": "Can generative AI reliably synthesise literature? exploring hallucination issues in ChatGPT",
@@ -171,7 +181,33 @@
     66
    ]
   },
-  "topic": "SCR"
+  "topic": "SCR",
+  "evidence": "abstract (Sol pool works.json)"
+ },
+ "SCR-N012": {
+  "title": "Human versus artificial intelligence: evaluating ChatGPT’s performance in conducting published systematic reviews with meta-analysis in chronic pain research",
+  "doi": "10.1136/rapm-2024-106358",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "IntroductionArtificial intelligence (AI), particularly large-language models like Chat Generative Pre-Trained Transformer (ChatGPT), has demonstrated potential in streamlining research methodologies. Systematic reviews and meta-analyses, often considered the pinnacle of evidence-based medicine, are inherently time-intensive and demand meticulous planning, rigorous data extraction, thorough analysis, and careful synthesis. Despite promising applications of AI, its utility in conducting systematic reviews with meta-analysis remains unclear. This study evaluated ChatGPT’s accuracy in conducting key tasks of a systematic review with meta-analysis.MethodsThis validation study used data from a published meta-analysis on emotional functioning after spinal cord stimulation. ChatGPT-4o performed title/abstract screening, full-text study selection, and data pooling for this systematic review with meta-analysis. Comparisons were made against human-executed steps, which were considered the gold standard. Outcomes of interest included accuracy, sensitivity, specificity, positive predictive value, and negative predictive value for screening and full-text review tasks. We also assessed for discrepancies in pooled effect estimates and forest plot generation.ResultsFor title and abstract screening, ChatGPT achieved an accuracy of 70.4%, sensitivity of 54.9%, and specificity of 80.1%. In the full-text screening phase, accuracy was 68.4%, sensitivity 75.6%, and specificity 66.8%. ChatGPT successfully pooled data for five forest plots, achieving 100% accuracy in calculating pooled mean differences, 95% CIs, and heterogeneity estimates (I2score and tau-squared values) for most outcomes, with minor discrepancies in tau-squared values (range 0.01–0.05). Forest plots showed no significant discrepancies.ConclusionChatGPT demonstrates modest to moderate accuracy in screening and study selection tasks, but performs well in data pooling and meta-analytic calculations. These findings underscore the potential of AI to augment systematic review methodologies, while also emphasizing the need for human oversight to ensure accuracy and integrity in research workflows.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    22
+   ],
+   "Hc": [
+    22
+   ],
+   "Hlit": [
+    27
+   ],
+   "Hlitc": [
+    27
+   ]
+  },
+  "topic": "SCR",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "BOOL-N001": {
   "title": "Leveraging prompt-driven generative AI for systematic reviews in digital psychiatry",
@@ -179,7 +215,7 @@
   "year": null,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "The scale and pace of evidence generation in digital psychiatry increasingly exceed the capacity of traditional systematic literature review (SLR) methods. Large language models (LLMs) are gaining traction in evidence synthesis, yet limited guidance exists for integrating generative AI into transpar...",
+  "abstract": "The scale and pace of evidence generation in digital psychiatry increasingly exceed the capacity of traditional systematic literature review (SLR) methods. Large language models (LLMs) are gaining traction in evidence synthesis, yet limited guidance exists for integrating generative AI into transparent, reproducible SLR workflows. To develop and evaluate a prompt-driven, modular decision-making framework for adaptable SLR workflows in digital psychiatry, and to compare stage-matched performance relative to a consensus-based human reference process. We conducted a mixed-methods, stage-matched comparative evaluation of three GPT-5 mode variants (Auto, Agent, and Deep Research) against a consensus-based human-led SLR workflow using a registered digital psychiatry review (PROSPERO CRD42025648122) as a case example. Nine SLR tasks were implemented within the ChatGPT interface using structured RISEN prompts: preliminary searches; research question, eligibility criteria, and search strategy development; article screening; data extraction; article summarization; critical appraisals; and descriptive results synthesis. Performance was evaluated using task-specific assessments of accuracy, sensitivity, specificity, inter-rater agreement, reporting compliance, hallucination monitoring, and workflow feasibility. All GPT-5 mode variants were feasible across SLR stages, although performance varied by task and mode. No fabricated study-level content was identified during structured hallucination auditing. Auto mode performed best for structured rule-based tasks requiring efficiency and implementation-ready outputs (e.g., eligibility criteria). Agent mode excelled in conceptual integration and interpretive tasks (e.g., research question generation, critical appraisals, descriptive synthesis). Deep Research mode most closely approximated human reasoning for higher-order synthesis tasks, performing best in full-text article screening, article summarization, and narrative synthesis. Prompt-driven LLM workflows are feasible and semi-efficacious for selected SLR tasks in digital psychiatry when deployed within a modular, human-in-the-loop decision-support framework. Findings support task-specific deployment of an adaptable modular framework, enabling healthcare researchers and clinicians to modify LLM workflows according to methodological appropriateness, confidence in performance, and institutional review practices.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "B": [
@@ -189,7 +225,9 @@
     29
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "sol_abstract_truncated": "The scale and pace of evidence generation in digital psychiatry increasingly exceed the capacity of traditional systematic literature review (SLR) methods. Large language models (LLMs) are gaining traction in evidence synthesis, yet limited guidance exists for integrating generative AI into transpar...",
+  "evidence": "OpenAlex get_work, raw/036_OpenAlex_get_work.json"
  },
  "BOOL-N002": {
   "title": "Automatic Boolean Query Refinement for Systematic Review Literature Search",
@@ -204,7 +242,8 @@
     34
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "BOOL-N003": {
   "title": "Automatic Boolean Query Formulation for Systematic Review Literature Search",
@@ -219,7 +258,8 @@
     35
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "BOOL-N004": {
   "title": "Refining Boolean queries to identify relevant studies for systematic review updates",
@@ -227,14 +267,16 @@
   "year": 2020,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Abstract Objective Systematic reviews are important in health care but are expensive to produce and maintain. The authors explore the use of automated transformations of Boolean queries to improve the identification of relevant studies for updates ...",
+  "abstract": "OBJECTIVE: Systematic reviews are important in health care but are expensive to produce and maintain. The authors explore the use of automated transformations of Boolean queries to improve the identification of relevant studies for updates to systematic reviews. MATERIALS AND METHODS: A set of query transformations, including operator substitution, query expansion, and query reduction, were used to iteratively modify the Boolean query used for the original systematic review. The most effective transformation at each stage is identified using information about the studies included and excluded from the original review. A dataset consisting of 22 systematic reviews was used for evaluation. Updated queries were evaluated using the included and excluded studies from the updated version of the review. Recall and precision were used as evaluation measures. RESULTS: The updated queries were more effective than the ones used for the original review, in terms of both precision and recall. The overall number of documents retrieved was reduced by more than half, while the number of relevant documents found increased by 10.3%. CONCLUSIONS: Identification of relevant studies for updates to systematic reviews can be carried out more effectively by using information about the included and excluded studies from the original review to produce improved Boolean queries. These updated queries reduce the overall number of documents retrieved while also increasing the number of relevant documents identified, thereby representing a considerable reduction in effort required by systematic reviewers.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     36
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "sol_abstract_truncated": "Abstract Objective Systematic reviews are important in health care but are expensive to produce and maintain. The authors explore the use of automated transformations of Boolean queries to improve the identification of relevant studies for updates ...",
+  "evidence": "OpenAlex get_work, raw/037_OpenAlex_get_work.json"
  },
  "BOOL-N005": {
   "title": "Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation",
@@ -249,7 +291,8 @@
     37
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "BOOL-N006": {
   "title": "Automated MeSH term suggestion for effective query formulation in systematic reviews literature search",
@@ -264,7 +307,8 @@
     38
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "BOOL-N007": {
   "title": "Adaptive search query generation and refinement in systematic literature review",
@@ -279,7 +323,8 @@
     39
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "BOOL-N008": {
   "title": "Streamlining evidence based clinical recommendations with large language models",
@@ -287,14 +332,16 @@
   "year": 2025,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Clinical evidence underpins informed healthcare decisions, yet integrating it into real-time practice remains challenging due to intensive workloads, complex procedures, and time constraints. This study presents Quicker, an LLM-powered system that automates evidence synthesis and generates clinical ...",
+  "abstract": "Clinical evidence underpins informed healthcare decisions, yet integrating it into real-time practice remains challenging due to intensive workloads, complex procedures, and time constraints. This study presents Quicker, an LLM-powered system that automates evidence synthesis and generates clinical recommendations following standard guideline development workflows. Quicker delivers an end-to-end pipeline from clinical questions to recommendations and supports customized decision-making through integrated tools and interactive interfaces. To evaluate how closely Quicker can reproduce guideline development processes, we constructed Q2CRBench-3, a benchmark derived from guideline development records for three diseases. Experiments show that Quicker produces precise question decomposition, expert-aligned retrieval, and near-comprehensive screening. Quicker assistance improved the accuracy of extracted study data, and its recommendations were more comprehensive and coherent than clinician-written ones. In system-level testing, Quicker working with one participant reduced recommendation development to 20-40 min. Overall, the findings demonstrate Quicker's potential to enhance the speed and reliability of evidence-based clinical decision-making.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     42
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "sol_abstract_truncated": "Clinical evidence underpins informed healthcare decisions, yet integrating it into real-time practice remains challenging due to intensive workloads, complex procedures, and time constraints. This study presents Quicker, an LLM-powered system that automates evidence synthesis and generates clinical ...",
+  "evidence": "OpenAlex get_work, raw/035_OpenAlex_get_work.json"
  },
  "BOOL-N009": {
   "title": "Uso do ChatGPT em Revisões Sistemáticas da Literatura: preenchimento do protocolo de pesquisa",
@@ -302,29 +349,35 @@
   "year": 2023,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Introdução: Desde seu lançamento o ChatGPT 3 (Generative Pretrained Transformer), uma Inteligência artificial generativa, do tipo texto para texto, passou a ser testado e aplicado em diversos contextos, inclusive no contexto científico. Objetivos: A presente pesquisa tem como objetivo verificar as...",
+  "abstract": "Introdução: Desde seu lançamento o ChatGPT 3 (Generative Pretrained Transformer), uma Inteligência artificial generativa, do tipo texto para texto, passou a ser testado e aplicado em diversos contextos, inclusive no contexto científico. Objetivos: A presente pesquisa tem como objetivo verificar as potenciais contribuições do ChatGPT para o preenchimento do protocolo de pesquisa de Revisões Sistemáticas da Literatura (RSL). Metodologia: Como método, foi realizada uma pesquisa empírica e comparativa, partindo da elaboração de três diferentes tipos de prompt: simples, detalhado e detalhado com exemplo. Resultados: Como resultados observou-se que foram gerados modelos diferentes de protocolos, inclusive quando uma segunda solicitação foi feita utilizando um mesmo prompt. Observou-se ainda oscilação entre os campos apresentados, principalmente os campos: objetivos, processo de seleção, estratégia de busca e formulário de extração. A presença ou ausência desses campos ocorre em diferentes respostas. Conclui-se que existem limitações ao uso do ChatGPT para o preenchimento de protocolos de pesquisa, entretanto, essas limitações podem ser minimizadas com a apresentação de um modelo de protocolo predefinido. Conclusão: Conclui-se ainda que a familiaridade do pesquisador tanto com o preenchimento de protocolos de pesquisa como com a temática que circunda a RSL também pode contribuir para minimizar essas limitações.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     43
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "sol_abstract_truncated": "Introdução: Desde seu lançamento o ChatGPT 3 (Generative Pretrained Transformer), uma Inteligência artificial generativa, do tipo texto para texto, passou a ser testado e aplicado em diversos contextos, inclusive no contexto científico. Objetivos: A presente pesquisa tem como objetivo verificar as...",
+  "evidence": "OpenAlex get_work, raw/038_OpenAlex_get_work.json"
  },
  "BOOL-N010": {
-  "title": "Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map",
-  "doi": "10.23970/ahrqepcwhitepapermachine2",
-  "year": 2025,
+  "title": "Large language models vs. conventional search in identifying delirium guidelines for a scoping review",
+  "doi": "10.1186/s12874-026-02941-x",
+  "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Introduction. Tools that leverage machine learning, a subset of artificial intelligence, are becoming increasingly important for conducting evidence synthesis as the volume and complexity of primary literature expands exponentially. In response, we have created a living rapid review and evidence map...",
-  "abstract_source": "Sol pool works.json",
+  "abstract": "Background\n     \n\n      A literature search of information sources is a key methodological step for evidence synthesis, including scoping reviews. This study compares the performance of large language models with conventional systematic literature search methods in identifying published delirium clinical practice guidelines.\n     \n\n\n\n      Methods\n     \n\n      Comparative study using parallel searches. Four large language models (ChatGPT, Google Gemini, Claude and Grok) were queried using structured prompts, with results assessed for precision, sensitivity, and efficiency, versus a conventional systematic literature search using established bibliographic databases and grey literature sources.\n     \n\n\n\n      Results\n     \n\n      Large language models sourced 17 of the 45 guidelines identified through a comparable conventional search, missing 28, but also identified two guidelines not found through the conventional search. The sensitivity of individual large language models ranged from 9% to 29%, using the conventional search as a reference standard. Of the 19 guidelines retrieved through large language models, 63% were deemed high quality, compared with 56% identified through the conventional search. Precision of individual large language models varied from 22% to 60%, far exceeding the precision of the conventional search (1.7%). Large language model-based searches required substantially less execution time compared to conventional methods.\n     \n\n\n\n      Conclusions\n     \n\n      While large language models have a significantly lower yield in retrieving clinical guidelines compared to the conventional search, their efficiency, along with their capacity to identify some unique articles, suggests a possible role in complementing conventional search methods in scoping reviews.\n     \n\n\n\n      Supplementary Information\n     \n\n      The online version contains supplementary material available at\n      \n       https://doi.org/10.1186/s12874-026-02941-x\n      \n      .",
+  "abstract_source": null,
   "found_by": {
-   "Bc": [
-    47
+   "H": [
+    25
+   ],
+   "Hc": [
+    25
    ]
   },
-  "topic": "BOOL"
+  "topic": "BOOL",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  },
  "WTP-N001": {
   "title": "Characteristics of Interlibrary Loan Usage in the Small College Library",
@@ -342,7 +395,8 @@
     16
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "WTP-N002": {
   "title": "Economics of Information Resource Utilization: Applied Research in the Academic Community.",
@@ -360,7 +414,8 @@
     18
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "WTP-N003": {
   "title": "Gauging Academic Unit Perceptions of Library Services During a Transition in University Budget Models",
@@ -368,7 +423,7 @@
   "year": 2024,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Objective – Beginning in Fiscal Year 2023, a university initiated a multi-year transition to an incentive-based budget model, under which the University Libraries budget would eventually be dependent upon yearly contributions from colleges. Such a change could result in the colleges having a more pr...",
+  "abstract": "Objective – Beginning in Fiscal Year 2023, a university initiated a multi-year transition to an incentive-based budget model, under which the University Libraries budget would eventually be dependent upon yearly contributions from colleges. Such a change could result in the colleges having a more profound interest in library services and resources. In anticipation of any changes in thoughts and perceptions on existing University Libraries services, researchers crafted a survey for administrators, faculty, and staff focused on academic units related to the health sciences. The collected information would inform library budget decisions with the goal of optimizing support for research and educational interests. Methods – An acquisitions and collection management librarian, electronic resources librarian, two health science liaisons, and a staff member reviewed and considered distributing validated surveys to health science faculty, staff, and administrators. Ultimately, researchers concluded that a local survey would allow the University Libraries to address health science community needs and gauge use of library services. In late October 2022, the researchers obtained Institutional Review Board approval and distributed the online survey from mid-November to mid-December 2022. Results – This survey collected 112 responses from health science administrators, faculty, and staff. Many faculty and staff members had used University Libraries services for more than 16 years. By contrast, most administrators started using the library within the past six years. Cost-share agreements intrigued participants as mechanisms for maintaining existing subscriptions or paying for new databases and e-journals. Most participants supported improving immediate access to full-text articles instead of relying on interlibrary loans. Participants desired to build upon existing knowledge of Open Access publishing. Results revealed inefficiencies in how the library communicates changes in collections (e.g., journals, books) and services. Conclusion – A report of the study findings sent to library administration fulfilled the research aim to inform budget decision making. With the possibility of reduced funds under the new internal budgeting model to both academic programs and the library, the study supports consideration of internal cost-sharing agreements. Findings exposed the lack of awareness of the library’s efforts at decision making transparency, which requires exploration of alternative communication methods. Research findings also revealed awareness of Open Educational Resources and Open Access publishing as areas that deserve heightened promotional efforts from librarians. Finally, this local survey and methodology provides a template for potential use at other institutions.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "B": [
@@ -378,7 +433,9 @@
     20
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "sol_abstract_truncated": "Objective – Beginning in Fiscal Year 2023, a university initiated a multi-year transition to an incentive-based budget model, under which the University Libraries budget would eventually be dependent upon yearly contributions from colleges. Such a change could result in the colleges having a more pr...",
+  "evidence": "OpenAlex get_work, raw/043_OpenAlex_get_work.json"
  },
  "WTP-N004": {
   "title": "Revenue generation in libraries: A systematized review",
@@ -386,7 +443,7 @@
   "year": 2022,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Many libraries are currently facing challenges in obtaining sufficient financial support to continue and develop their services. Libraries around the world employed new strategies for overcoming this issue by adopting various revenue generation and marketing activities. This study is a systematized ...",
+  "abstract": "Many libraries are currently facing challenges in obtaining sufficient financial support to continue and develop their services. Libraries around the world employed new strategies for overcoming this issue by adopting various revenue generation and marketing activities. This study is a systematized review conducted on revenue generation methods used in different types of libraries. To identify the relevant studies, two authors independently searched scholarly databases including Medline, Web of Science, Emerald, Science Direct, ERIC, ProQuest, Scopus, LISTA, PubMed Central, and Google Scholar search engine for published articles from 1995 to 2020. Articles were selected based on the inclusion and exclusion criteria. In total, 3461 articles were retrieved from which 56 were included for final analysis. This study identified 10 main categories with 75 sub-categories as different types of revenue generation methods suggested or used by various libraries around the world. Academic and public libraries were mostly reported in the reviewed articles as using different types of revenue generation. The most commonly used methods in libraries for revenue generation were public or governmental financial aid and receiving fees for providing services. The use of social networks, web space, and utilizing e-commerce principles were identified as the newest revenue-generating method, which were being implemented and developed in some public and academic libraries. Budget plays an important role in keeping library resources and services active and up to date. Therefore, discovering new opportunities for marketing and fundraising, as well as showing the value and return on investment of libraries is very important. Adopting and using methods introduced in this paper for revenue generation can help libraries to overcome some of their financial challenges well into the future.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "B": [
@@ -396,7 +453,9 @@
     24
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "sol_abstract_truncated": "Many libraries are currently facing challenges in obtaining sufficient financial support to continue and develop their services. Libraries around the world employed new strategies for overcoming this issue by adopting various revenue generation and marketing activities. This study is a systematized ...",
+  "evidence": "OpenAlex get_work, raw/042_OpenAlex_get_work.json"
  },
  "WTP-N005": {
   "title": "Assessing the economic value of academic libraries: a case study in the University of Lisbon",
@@ -414,7 +473,8 @@
     29
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "WTP-N006": {
   "title": "Evaluation ex-ante du service offert par le RFId à la bibliothèque",
@@ -429,7 +489,8 @@
     31
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "WTP-N007": {
   "title": "Valuing the benefits of public libraries",
@@ -444,7 +505,8 @@
     34
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "WTP-N008": {
   "title": "The Comparative Study of Public Library Valuation Using CVM: Case of the Payment Vehicles",
@@ -452,14 +514,16 @@
   "year": 2012,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "CVM (Contingent Valuation Method) has been most widely used for valuation of public libraries. However, there have been a debate on the validity of CVM in that many kind of biases could exist due to its hypothetical nature, the type of questions, payment vehicles and so on. To ensure the validity an...",
+  "abstract": "본 연구는 도서관의 가치측정에 일반적으로 사용하고 있는 CVM(Contingent Valuation Method) 설계 시 필요한 지불수단이 가치금액에 미치는 영향을 분석하기 위해 수행되었다. CVM은 가상의 상황, 질문 유형, 지불 수단 등 다양한 세부적인 설계에 따라 측정값의 편의가 발생하기 때문에 이에 대한 검증이 요구되는데 특히, 지불수단은 해당 재화의 가치를 표현하는 메카니즘으로 가치에 큰 영향을 미친다. 이에 세금, 기부금, 이용요금이라는 세 가지 유형의 지불수단으로 동일한 공공도서관의 이용가치를 측정하였다. 측정 결과, 기부금은 개인이 월 14,542.3원을 지불할 의향을 보여 가장 높은 가치를 나타냈고 세금은 8,577.5원 지불의향이 있는 것으로 나타났다. 이용요금은 1회 방문에 1,612.7원을 지불할 의향이 있어 가장 낮게 측정되었으나 이를 월 단위로 할 경우 세금과 유사한 수준으로 나타났다.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     36
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "sol_abstract_truncated": "CVM (Contingent Valuation Method) has been most widely used for valuation of public libraries. However, there have been a debate on the validity of CVM in that many kind of biases could exist due to its hypothetical nature, the type of questions, payment vehicles and so on. To ensure the validity an...",
+  "evidence": "OpenAlex get_work, raw/044_OpenAlex_get_work.json"
  },
  "WTP-N009": {
   "title": "The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence",
@@ -472,9 +536,99 @@
   "found_by": {
    "Bc": [
     38
+   ],
+   "Hc": [
+    25
    ]
   },
-  "topic": "WTP"
+  "topic": "WTP",
+  "evidence": "abstract (Sol pool works.json)"
+ },
+ "WTP-N010": {
+  "title": "Measuring Students' Preferences for Reference Service: A Conjoint Analysis",
+  "doi": "10.1086/600961",
+  "year": 1980,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This paper gives an example of the application of a marketing technique, conjoint analysis, to the measurement of students' preferences for reference service in a university library. Numerical values for a number of levels of reference service are derived from students' rankings of sixteen possible combinations of service. The resulting utilities are then employed in a user-choice simulation to predict which service patterns would be preferred. The conjoint-analysis technique appears to be a potentially useful method for relating library services to user requirements.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    12
+   ],
+   "Hc": [
+    12
+   ]
+  },
+  "topic": "WTP",
+  "evidence": "OpenAlex get_work, raw/032_OpenAlex_get_work.json"
+ },
+ "WTP-N011": {
+  "title": "The role of academic libraries in facilitating postgraduate students research",
+  "doi": null,
+  "year": 2010,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Passages quoted by Consensus: Data was collected from 375 randomly selected postgraduate students in four Malaysian public universities. | The findings show that the majority (90.1%) of respondents acknowledged the important role of library in facilitating research, and 72.5% of the respondents were satisfied with the current role being played by the libraries. | This study examines postgraduate students’ views on the role of the academic library services in facilitating their research and their satisfaction with the sources and services currently provided. | However, certain areas needed to be improved such as longer opening hours for physical visits, in spite of the facilities for remote access assistance for supporting students’ research.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
+   ]
+  },
+  "topic": "WTP",
+  "evidence": "Consensus quotations, raw/022_Consensus_get_thread.json"
+ },
+ "WTP-N012": {
+  "title": "Charging users for interlibrary loans in UK university libraries ‐ a new survey",
+  "doi": "10.1108/02641619910255838",
+  "year": 1999,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This survey is a follow-up to one undertaken in 1994. The aim was to discover latest library practice regarding charging and other related issues for interlibrary loans in UK university libraries. Of the 325 questionnaires sent, 170 (52 per cent) responded and of those, 120 libraries (70 per cent) provided an ILL service. A total of 117 libraries from 120 gave details on their ILL charging policy, with 76 libraries from the 117 (65 per cent) charging and a small number regulating ILLs on a quota system. Only a handful of libraries which currently do not charge have plans to or are considering doing so in the near future. The most popular charges made to groups of users were £1 per request to students and staff and £7-£10 to externals. Where a flat rate per request was in operation, the most common charges were £5, £1 and £2, respectively. The use of electronic sources is playing an increasingly important role in document delivery, with bibliographical databases encouraging demand for requests, full-text databases (especially in particular subject areas such as business information) allowing access to articles from journal titles to which the library does not subscribe and the use of electronic documents also for items not held locally.",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    22
+   ]
+  },
+  "topic": "WTP",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
+ },
+ "WTP-N013": {
+  "title": "The contingent valuation method in public libraries",
+  "doi": "10.1177/0961000608089343",
+  "year": 2008,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "This study aims to present a new model measuring the economic value of public libraries, combining the dissonance minimizing (DM) and information bias minimizing (IBM) format in the contingent valuation (CV) surveys. The possible biases which are tied to the conventional CV surveys are reviewed. An empirical study is presented to compare the model with the conventional CVM and DM +IBM format. A cost—benefit analysis is used as a tool to determine if the benefit of public libraries outweighs the cost incurred in providing the services. The study conducts a case study in a public library to demonstrate how public libraries could apply the approach to their local studies.",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    23
+   ]
+  },
+  "topic": "WTP",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
+ },
+ "WTP-N014": {
+  "title": "Methodological influences on ecosystem valuation: a systematic review of contingent valuation studies",
+  "doi": "10.1080/21606544.2024.2305964",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "The contingent valuation method (CVM) has long been criticised for its capability in predicting the value of public goods. Split-sample studies are conducted to assess the effects of research methodologies on economic value estimation. However, there is a lack of literature that comprehensively reviews the previous works. This study addresses this knowledge gap by identifying the effect of questionnaire design and survey methods on CVM outcomes, focusing on ecosystem valuation. The preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework is adopted, and 74 previous studies are included, gathering 100 observations. The findings reveal that questionnaire design elements such as providing more detailed information, using hypothetical payments, incorporating additional questions, applying a more extensive scope of the conservation programme, and utilising dichotomous choice questions positively influence the mean willingness to pay (WTP). Regarding survey methods, results show that active users of the ecosystem exhibit higher WTP than non-users, and direct interaction with the respondents yields higher WTP outcomes. This study signifies how research methodology choices influence economic values derived from CVM, highlighting the importance of considering survey bias and aiding the development of a more effective survey instrument.",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    24
+   ]
+  },
+  "topic": "WTP",
+  "evidence": "OpenAlex get_work, raw/031_OpenAlex_get_work.json"
  },
  "OA-N001": {
   "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
@@ -492,7 +646,8 @@
     7
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "OA-N002": {
   "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
@@ -507,10 +662,12 @@
     8
    ],
    "Bc": [
-    8
+    8,
+    15
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "OA-N003": {
   "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research",
@@ -518,14 +675,16 @@
   "year": 2021,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Background Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, wit...",
+  "abstract": "Background: Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, with adjunctive machine learning, could enable more efficient searching, selection and prioritisation workflows for updating (living) reviews and maps, though research is needed to establish this. Microsoft Academic Graph (MAG) is a potentially comprehensive single source which also contains metadata that can be used in machine learning to help efficiently identify eligible studies. This study sought to establish whether: (a) MAG was a sufficiently sensitive single source to maintain our living map of COVID-19 research; and (b) eligible records could be identified with an acceptably high level of specificity. Methods: We conducted an eight-arm cost-effectiveness analysis to assess the costs, recall and precision of semi-automated workflows, incorporating MAG with adjunctive machine learning, for continually updating our living map. Resource use data (time use) were collected from information specialists and other researchers involved in map production. Our systematic review software, EPPI-Reviewer, was adapted to incorporate MAG and associated machine learning workflows, and also used to collect data on recall, precision, and manual screening workload. Results: The semi-automated MAG-enabled workflow dominated conventional workflows in both the base case and sensitivity analyses. At one month our MAG-enabled workflow with machine learning, active learning and fixed screening targets identified 469 additional, eligible articles for inclusion in our living map, and cost £3,179 GBP per week less, compared with conventional methods relying on Boolean searches of Medline and Embase. Conclusions: We were able to increase recall and coverage of a large living map, whilst reducing its production costs. This finding is likely to be transferrable to OpenAlex, MAG's successor database platform.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     12
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "sol_abstract_truncated": "Background Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, wit...",
+  "evidence": "OpenAlex get_work, raw/045_OpenAlex_get_work.json"
  },
  "OA-N004": {
   "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework",
@@ -540,7 +699,8 @@
     13
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "abstract (Sol pool works.json), truncated"
  },
  "OA-N005": {
   "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
@@ -555,39 +715,27 @@
     14
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "abstract (Sol pool works.json)"
  },
  "OA-N006": {
-  "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text",
-  "doi": "10.1101/2025.06.09.25329285",
-  "year": 2025,
-  "origin": "new",
-  "grade_carried": null,
-  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
-  "abstract_source": "Sol pool works.json",
-  "found_by": {
-   "Bc": [
-    15
-   ]
-  },
-  "topic": "OA"
- },
- "OA-N007": {
   "title": "OpenAlex (product review)",
   "doi": "10.29173/jchla29885",
   "year": 2025,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliom...",
+  "abstract": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliometric data (JY). Overall, OpenAlex is a promising option for both evidence synthesis searches and bibliometric analyses, but a more systematic test and comparison - against widely used subscription citation indexes and other openly accessible sources such as Lens.org, and Google Scholar - would be beneficial.",
   "abstract_source": "Sol pool works.json",
   "found_by": {
    "Bc": [
     16
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "sol_abstract_truncated": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliom...",
+  "evidence": "OpenAlex get_work, raw/046_OpenAlex_get_work.json"
  },
- "OA-N008": {
+ "OA-N007": {
   "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
   "doi": "10.1016/j.joi.2026.101800",
   "year": 2026,
@@ -600,9 +748,10 @@
     18
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "title only"
  },
- "OA-N009": {
+ "OA-N008": {
   "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
   "doi": "10.48550/arxiv.2607.09409",
   "year": 2026,
@@ -615,6 +764,114 @@
     19
    ]
   },
-  "topic": "OA"
+  "topic": "OA",
+  "evidence": "abstract (Sol pool works.json)"
+ },
+ "OA-N009": {
+  "title": "An analysis of the suitability of OpenAlex for bibliometric analyses",
+  "doi": "10.48550/arxiv.2404.17663",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Scopus and the Web of Science have been the foundation for research in the science of science even though these traditional databases systematically underrepresent certain disciplines and world regions. In response, new inclusive databases, notably OpenAlex, have emerged. While many studies have begun using OpenAlex as a data source, few critically assess its limitations. This study, conducted in collaboration with the OpenAlex team, addresses this gap by comparing OpenAlex to Scopus across a number of dimensions. The analysis concludes that OpenAlex is a superset of Scopus and can be a reliable alternative for some analyses, particularly at the country level. Despite this, issues of metadata accuracy and completeness show that additional research is needed to fully comprehend and address OpenAlex's limitations. Doing so will be necessary to confidently use OpenAlex across a wider set of analyses, including those that are not at all possible with more constrained databases.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    8
+   ],
+   "Hc": [
+    8
+   ],
+   "Hlitc": [
+    11
+   ]
+  },
+  "topic": "OA",
+  "evidence": "OpenAlex get_work, raw/033_OpenAlex_get_work.json"
+ },
+ "OA-N010": {
+  "title": "Investigating Document Type, Language, Publication Year, and Author Count Discrepancies Between OpenAlex and Web of Science",
+  "doi": "10.48550/arxiv.2508.18620",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Bibliometrics, whether used for research or research evaluation, relies on large multidisciplinary databases of research outputs and citation indices. The Web of Science (WoS) was the main supporting infrastructure of the field for more than 30 years until several new competitors emerged. OpenAlex, a bibliographic database launched in 2022, has distinguished itself for its openness and extensive coverage. While OpenAlex may reduce or eliminate barriers to accessing bibliometric data, one of the concerns that hinders its broader adoption for research and research evaluation is the quality of its metadata. This study aims to assess metadata quality in OpenAlex and WoS, focusing on document type, publication year, language, and number of authors. By addressing discrepancies and misattributions in metadata, this research seeks to enhance awareness of data quality issues that could impact bibliometric research and evaluation outcomes.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
+   ],
+   "Hlitc": [
+    17
+   ]
+  },
+  "topic": "OA",
+  "evidence": "OpenAlex get_work, raw/034_OpenAlex_get_work.json"
+ },
+ "OA-N011": {
+  "title": "The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science",
+  "doi": "10.1007/s11192-024-05034-y",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "AbstractIn this study, the coverage and overlap of retracted publications, retraction notices and withdrawals are compared across seven significant scholarly databases, with the aim to check for discrepancies, pinpoint the causes of those discrepancies, and choose the best product to produce the most accurate picture of retracted literature. Seven scholarly databases were searched to obtain all the retracted publications, retraction notices and withdrawal from 2000. Only web search interfaces were used, excepting in OpenAlex and Scilit. The findings demonstrate that non-selective databases (Dimensions, OpenAlex, Scilit, and The Lens) index a greater amount of retracted literature than do databases that rely their indexation on venue selection (PubMed, Scopus, and WoS). The key factors explaining these discrepancies are the indexation of withdrawals and proceeding articles. Additionally, the high coverage of OpenAlex and Scilit could be explained by the inaccurate labeling of retracted documents in Scopus, Dimensions, and The Lens. 99% of the sample is jointly covered by OpenAlex, Scilit and WoS. The study suggests that research on retracted literature would require querying more than one source and that it should be advisable to accurately identify and label this literature in academic databases.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    18
+   ],
+   "Hc": [
+    18
+   ],
+   "Hlitc": [
+    12
+   ]
+  },
+  "topic": "OA",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
+ },
+ "OA-N012": {
+  "title": "A Comparison of OpenAlex With Scopus and Web of Science for Tracking Scholarly Nursing Literature",
+  "doi": "10.1177/23779608251361012",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Background\n            Researchers have traditionally used commercial databases such as Scopus and Web of Science to track scholarly literature and ascertain the impact of publications in terms of citations. In recent years, new open data sources, such as OpenAlex, have appeared, which broaden the array of tools accessible for exploring academic literature.\n          \n          \n            Objective\n            This study compares the coverage of scholarly nursing literature by OpenAlex, Scopus, and Web of Science in terms of journals, articles, and citations indexed.\n          \n          \n            Methods\n            A list of nursing journals indexed by OpenAlex, Scopus, and Web of Science was compiled to compare the titles covered in terms of country of publication, publisher, and open access availability. Citations of nursing articles published between 2000 and 2022 in the three sources were also analyzed.\n          \n          \n            Results\n            OpenAlex indexes nearly all the journals covered by Scopus and Web of Science, plus additional sources from countries outside the Western world. In terms of individual articles, OpenAlex indexes more citations than Scopus and Web of Science.\n          \n          \n            Conclusion\n            OpenAlex is a comprehensive source for tracking nursing literature. Currently, its main limitation lies in the lack of a user-friendly web interface, as the need to use an API for data retrieval can complicate the search process for end users.",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    20
+   ],
+   "Hc": [
+    20
+   ],
+   "Hlitc": [
+    21
+   ]
+  },
+  "topic": "OA",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
+ },
+ "OA-N013": {
+  "title": "BibliZap: An exploratory evaluation of an automated multi-level citation searching tool for systematic and rapid reviews",
+  "doi": "10.1017/rsm.2026.10079",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "Abstract\n                  The exponential growth of scientific literature poses increasing challenges for evidence synthesis. Systematic reviews (SRs) usually rely on keyword-based database searches, which are limited by inconsistent terminology and indexing delays. Citation searching—identifying studies that cite or are cited by known relevant articles—offers a complementary route to uncover additional evidence but remains poorly automated and integrated into screening workflows. We developed BibliZap, an open-source, fully automated citation-searching tool built on Lens.org data, performing multi-level forward and backward citation searches with relevance-based ranking. Its performance was evaluated across 66 published SRs, comparing five approaches: (1) PubMed-only searches; (2) PubMed followed by BibliZap restricted to the top 500 ranked results; (3) PubMed followed by full BibliZap screening; and (4–5) two exploratory early-stop strategies where BibliZap was initiated after identifying the first or the first three PubMed relevant records. The primary outcome was sensitivity, with secondary assessments of screening workload and precision. When used after PubMed screening, BibliZap increased mean sensitivity from 75% to 97%, achieving complete recall in over half of the reviews. Screening only the top 500 outputs still allowed over 90% of reviews to reach or exceed 80% recall. BibliZap recovered a median of three additional included articles per review, not retrieved by PubMed, while adding a median of 6,450 additional records. Citation searching via BibliZap enhances the completeness of evidence retrieval in SRs based on restricted database searches and supports transparent, scalable workflows adaptable to rapid and exploratory review contexts.",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    21
+   ],
+   "Hlitc": [
+    9
+   ]
+  },
+  "topic": "OA",
+  "evidence": "Scite search_literature, raw/025_Scite_search_literature.json"
  }
 }

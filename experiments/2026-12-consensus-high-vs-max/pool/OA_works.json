@@ -17,6 +17,18 @@
    ],
    "Bc": [
     2
+   ],
+   "H": [
+    1
+   ],
+   "Hc": [
+    1
+   ],
+   "Hlit": [
+    1
+   ],
+   "Hlitc": [
+    1
    ]
   }
  },
@@ -38,6 +50,18 @@
    ],
    "Bc": [
     1
+   ],
+   "H": [
+    2
+   ],
+   "Hc": [
+    2
+   ],
+   "Hlit": [
+    2
+   ],
+   "Hlitc": [
+    2
    ]
   }
  },
@@ -58,6 +82,18 @@
     3
    ],
    "Bc": [
+    3
+   ],
+   "H": [
+    3
+   ],
+   "Hc": [
+    3
+   ],
+   "Hlit": [
+    3
+   ],
+   "Hlitc": [
     3
    ]
   }
@@ -143,6 +179,18 @@
    ],
    "Bc": [
     9
+   ],
+   "H": [
+    5
+   ],
+   "Hc": [
+    5
+   ],
+   "Hlit": [
+    5
+   ],
+   "Hlitc": [
+    5
    ]
   }
  },
@@ -158,6 +206,15 @@
    ],
    "Ac": [
     11
+   ],
+   "H": [
+    6
+   ],
+   "Hc": [
+    6
+   ],
+   "Hlitc": [
+    6
    ]
   }
  },
@@ -173,6 +230,15 @@
    ],
    "Ac": [
     12
+   ],
+   "H": [
+    7
+   ],
+   "Hc": [
+    7
+   ],
+   "Hlitc": [
+    10
    ]
   }
  },
@@ -201,6 +267,18 @@
     4
    ],
    "Bc": [
+    4
+   ],
+   "H": [
+    4
+   ],
+   "Hc": [
+    4
+   ],
+   "Hlit": [
+    4
+   ],
+   "Hlitc": [
     4
    ]
   }
@@ -271,6 +349,15 @@
    ],
    "Ac": [
     14
+   ],
+   "H": [
+    12
+   ],
+   "Hc": [
+    12
+   ],
+   "Hlitc": [
+    8
    ]
   }
  },
@@ -286,6 +373,15 @@
    ],
    "Ac": [
     15
+   ],
+   "H": [
+    9
+   ],
+   "Hc": [
+    9
+   ],
+   "Hlitc": [
+    7
    ]
   }
  },
@@ -301,6 +397,15 @@
    ],
    "Ac": [
     16
+   ],
+   "H": [
+    11
+   ],
+   "Hc": [
+    11
+   ],
+   "Hlitc": [
+    19
    ]
   }
  },
@@ -316,6 +421,15 @@
    ],
    "Ac": [
     17
+   ],
+   "H": [
+    10
+   ],
+   "Hc": [
+    10
+   ],
+   "Hlitc": [
+    13
    ]
   }
  },
@@ -346,6 +460,15 @@
    ],
    "Ac": [
     19
+   ],
+   "H": [
+    19
+   ],
+   "Hc": [
+    19
+   ],
+   "Hlitc": [
+    16
    ]
   }
  },
@@ -424,6 +547,15 @@
   "found_by": {
    "Ac": [
     25
+   ],
+   "H": [
+    14
+   ],
+   "Hc": [
+    14
+   ],
+   "Hlitc": [
+    20
    ]
   }
  },
@@ -436,6 +568,15 @@
   "found_by": {
    "Ac": [
     26
+   ],
+   "H": [
+    16
+   ],
+   "Hc": [
+    16
+   ],
+   "Hlitc": [
+    14
    ]
   }
  },
@@ -448,6 +589,15 @@
   "found_by": {
    "Ac": [
     27
+   ],
+   "H": [
+    15
+   ],
+   "Hc": [
+    15
+   ],
+   "Hlitc": [
+    15
    ]
   }
  },
@@ -460,6 +610,15 @@
   "found_by": {
    "Ac": [
     28
+   ],
+   "H": [
+    17
+   ],
+   "Hc": [
+    17
+   ],
+   "Hlitc": [
+    18
    ]
   }
  },
@@ -505,7 +664,8 @@
     8
    ],
    "Bc": [
-    8
+    8,
+    15
    ]
   }
  },
@@ -552,20 +712,6 @@
   }
  },
  "OA-N006": {
-  "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text",
-  "doi": "10.1101/2025.06.09.25329285",
-  "year": 2025,
-  "origin": "new",
-  "grade_carried": null,
-  "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
-  "abstract_source": "Sol pool works.json",
-  "found_by": {
-   "Bc": [
-    15
-   ]
-  }
- },
- "OA-N007": {
   "title": "OpenAlex (product review)",
   "doi": "10.29173/jchla29885",
   "year": 2025,
@@ -579,7 +725,7 @@
    ]
   }
  },
- "OA-N008": {
+ "OA-N007": {
   "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
   "doi": "10.1016/j.joi.2026.101800",
   "year": 2026,
@@ -593,7 +739,7 @@
    ]
   }
  },
- "OA-N009": {
+ "OA-N008": {
   "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
   "doi": "10.48550/arxiv.2607.09409",
   "year": 2026,
@@ -604,6 +750,103 @@
   "found_by": {
    "Bc": [
     19
+   ]
+  }
+ },
+ "OA-N009": {
+  "title": "An analysis of the suitability of OpenAlex for bibliometric analyses",
+  "doi": "10.48550/arxiv.2404.17663",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    8
+   ],
+   "Hc": [
+    8
+   ],
+   "Hlitc": [
+    11
+   ]
+  }
+ },
+ "OA-N010": {
+  "title": "Investigating Document Type, Language, Publication Year, and Author Count Discrepancies Between OpenAlex and Web of Science",
+  "doi": "10.48550/arxiv.2508.18620",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
+   ],
+   "Hlitc": [
+    17
+   ]
+  }
+ },
+ "OA-N011": {
+  "title": "The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science",
+  "doi": "10.1007/s11192-024-05034-y",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    18
+   ],
+   "Hc": [
+    18
+   ],
+   "Hlitc": [
+    12
+   ]
+  }
+ },
+ "OA-N012": {
+  "title": "A Comparison of OpenAlex With Scopus and Web of Science for Tracking Scholarly Nursing Literature",
+  "doi": "10.1177/23779608251361012",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    20
+   ],
+   "Hc": [
+    20
+   ],
+   "Hlitc": [
+    21
+   ]
+  }
+ },
+ "OA-N013": {
+  "title": "BibliZap: An exploratory evaluation of an automated multi-level citation searching tool for systematic and rapid reviews",
+  "doi": "10.1017/rsm.2026.10079",
+  "year": 2026,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    21
+   ],
+   "Hlitc": [
+    9
    ]
   }
  }

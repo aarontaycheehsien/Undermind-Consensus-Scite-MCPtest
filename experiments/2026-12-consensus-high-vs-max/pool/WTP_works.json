@@ -17,6 +17,12 @@
    ],
    "Bc": [
     1
+   ],
+   "H": [
+    1
+   ],
+   "Hc": [
+    1
    ]
   }
  },
@@ -38,6 +44,12 @@
    ],
    "Bc": [
     2
+   ],
+   "H": [
+    5
+   ],
+   "Hc": [
+    5
    ]
   }
  },
@@ -84,6 +96,13 @@
    "Bc": [
     5,
     25
+   ],
+   "H": [
+    3
+   ],
+   "Hc": [
+    3,
+    19
    ]
   }
  },
@@ -105,6 +124,12 @@
    ],
    "Bc": [
     3
+   ],
+   "H": [
+    2
+   ],
+   "Hc": [
+    2
    ]
   }
  },
@@ -147,6 +172,12 @@
    ],
    "Bc": [
     4
+   ],
+   "H": [
+    4
+   ],
+   "Hc": [
+    4
    ]
   }
  },
@@ -167,6 +198,12 @@
     6
    ],
    "Bc": [
+    6
+   ],
+   "H": [
+    6
+   ],
+   "Hc": [
     6
    ]
   }
@@ -189,6 +226,12 @@
    ],
    "Bc": [
     11
+   ],
+   "H": [
+    7
+   ],
+   "Hc": [
+    7
    ]
   }
  },
@@ -246,6 +289,12 @@
    ],
    "Bc": [
     10
+   ],
+   "H": [
+    8
+   ],
+   "Hc": [
+    8
    ]
   }
  },
@@ -271,6 +320,12 @@
    "Bc": [
     14,
     15
+   ],
+   "H": [
+    9
+   ],
+   "Hc": [
+    9
    ]
   }
  },
@@ -315,6 +370,12 @@
    ],
    "Bc": [
     13
+   ],
+   "H": [
+    10
+   ],
+   "Hc": [
+    10
    ]
   }
  },
@@ -399,6 +460,9 @@
    "Bc": [
     27,
     28
+   ],
+   "Hc": [
+    20
    ]
   }
  },
@@ -507,6 +571,9 @@
    ],
    "Bc": [
     26
+   ],
+   "Hc": [
+    21
    ]
   }
  },
@@ -537,6 +604,12 @@
    ],
    "Ac": [
     25
+   ],
+   "H": [
+    11
+   ],
+   "Hc": [
+    11
    ]
   }
  },
@@ -558,6 +631,12 @@
    ],
    "Bc": [
     19
+   ],
+   "H": [
+    14
+   ],
+   "Hc": [
+    14
    ]
   }
  },
@@ -594,6 +673,12 @@
    ],
    "Bc": [
     21
+   ],
+   "H": [
+    16
+   ],
+   "Hc": [
+    16
    ]
   }
  },
@@ -612,6 +697,12 @@
    ],
    "Bc": [
     32
+   ],
+   "H": [
+    15
+   ],
+   "Hc": [
+    15
    ]
   }
  },
@@ -633,6 +724,12 @@
    ],
    "Bc": [
     23
+   ],
+   "H": [
+    18
+   ],
+   "Hc": [
+    18
    ]
   }
  },
@@ -654,6 +751,12 @@
    ],
    "Bc": [
     22
+   ],
+   "H": [
+    17
+   ],
+   "Hc": [
+    17
    ]
   }
  },
@@ -876,6 +979,85 @@
   "found_by": {
    "Bc": [
     38
+   ],
+   "Hc": [
+    25
+   ]
+  }
+ },
+ "WTP-N010": {
+  "title": "Measuring Students' Preferences for Reference Service: A Conjoint Analysis",
+  "doi": "10.1086/600961",
+  "year": 1980,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    12
+   ],
+   "Hc": [
+    12
+   ]
+  }
+ },
+ "WTP-N011": {
+  "title": "The role of academic libraries in facilitating postgraduate students research",
+  "doi": null,
+  "year": 2010,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
+   ]
+  }
+ },
+ "WTP-N012": {
+  "title": "Charging users for interlibrary loans in UK university libraries ‐ a new survey",
+  "doi": "10.1108/02641619910255838",
+  "year": 1999,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    22
+   ]
+  }
+ },
+ "WTP-N013": {
+  "title": "The contingent valuation method in public libraries",
+  "doi": "10.1177/0961000608089343",
+  "year": 2008,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    23
+   ]
+  }
+ },
+ "WTP-N014": {
+  "title": "Methodological influences on ecosystem valuation: a systematic review of contingent valuation studies",
+  "doi": "10.1080/21606544.2024.2305964",
+  "year": 2024,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "Hc": [
+    24
    ]
   }
  }

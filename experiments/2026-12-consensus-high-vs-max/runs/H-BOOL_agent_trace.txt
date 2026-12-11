@@ -1,0 +1,50 @@
+- I’ll identify empirical evaluations and relevant evidence syntheses, then rank the eligible papers and summarize their findings.
+- I'll search for empirical evaluations of Boolean strategy generation and for systematic or scoping reviews that bring these evaluations together.
+- Searched "large language models LLMs ChatGPT generating Boolean database search strategies systematic reviews empirical evaluation recall precision expert searchers"
+- Searched "large language models refining Boolean search strategies evidence synthesis scoping rapid reviews PRESS syntax controlled vocabulary sensitivity included studies"
+- Searched "large language models Boolean search strategy generation evidence synthesis systematic reviews scoping reviews meta-analyses evaluations"
+- I found direct evaluations alongside many screening-only papers. I'll check the strongest studies and reviews, and follow citations to find missed evaluations.
+- Read 4 papers (abstracts and PDFs)
+- Read 4 papers (abstracts and PDFs)
+- Forward citation search on 2 papers (50 papers)
+- Results vary sharply across models and study designs. I'll look for librarian-led and nonmedical evaluations, then examine newer generation and refinement methods.
+- Searched "ChatGPT Bard Bing Boolean search strategies systematic review Gosak librarians PRESS evaluation"
+- Searched "large language models Boolean search string generation evaluation systematic literature review software engineering systematic mapping"
+- Read 5 papers (abstracts and PDFs)
+- Read 4 papers (abstracts)
+- The targeted search found several more direct evaluations. I'll check their methods and results, distinguishing tested Boolean strategies from general AI search advice.
+- Read 4 papers (abstracts and PDFs)
+- Read 4 papers (abstracts)
+- Read 1 paper (full text)
+- Several studies now clearly meet the criteria. I'll check integrated workflows and smaller reports, and verify which reviews specifically cover Boolean strategy generation.
+- Read 5 papers (abstracts and PDFs)
+- Read 6 papers (abstracts and PDFs)
+- Read 4 papers (abstracts and PDFs)
+- Read 2 papers (full text)
+- I'll expand around the direct evaluations to catch missed studies, including search translation, and check the promising LEADS-based approach.
+- Found papers sharing references (50 papers)
+- Searched "LLM ChatGPT Boolean search strategy translation refinement systematic reviews database syntax empirical evaluation"
+- Read 2 papers (abstracts and PDFs)
+- Read 3 papers (abstracts and PDFs)
+- Related-paper searches uncovered more evaluations. I'll check their eligibility and distinguish retrieval gains from quality ratings or unsupported claims.
+- Read 5 papers (abstracts and PDFs)
+- Read 3 papers (abstracts)
+- Read 1 paper (abstracts and PDFs)
+- Read 1 paper (full text)
+- Coverage now exceeds 20 plausible studies. I'll verify identifiers and key results, especially where abstracts omit findings or use potentially misleading performance labels.
+- Read 2 papers (abstracts)
+- Some full texts remain unavailable. I'll check the remaining coverage gaps and validate borderline papers before finalizing the eligible set.
+- Searched "ChatGPT LLM Boolean search strategy generation empirical evaluation scoping reviews rapid evidence reviews"
+- Searched papers by Sanii
+- Read 9 papers (abstracts and PDFs)
+- Most borderline studies are now resolved. I'll check two newly found evaluations and make one targeted search for the unresolved ChatGPT–Perplexity comparison.
+- Searched "ChatGPT Perplexity systematic reviews literature search comparison five reviews sensitivity search strategies"
+- Read 5 papers (abstracts)
+- Backward citation search on 2 papers (46 papers)
+- I'll make final eligibility checks on the remaining reference-derived papers and confirm which broader reviews actually cover Boolean strategy evaluations.
+- Read 6 papers (abstracts)
+- Read 5 papers (abstracts)
+- I have enough evidence for a ranked synthesis covering both positive and negative findings. Some DOIs and full-text details could not be verified.
+- I’ll rank the qualifying studies and reviews, distinguish limited or indirect evaluations, and exclude irrelevant papers and duplicates.
+- Read 74 papers (abstracts)
+Papers: 2,697,270 retrieved, 261 eligible, 100 included in the analysis.

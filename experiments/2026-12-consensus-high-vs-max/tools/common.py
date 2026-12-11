@@ -54,42 +54,73 @@ def prefix_match(title, citations):
     return hits[0] if len(hits) == 1 else None
 
 
-def parse_interaction(it):
-    """Return (table items, table + cited-only items, how, meta) from one idle interaction."""
+RANK_HEAD_STRICT = r"^\|\s*Rank\s*\|.*$"
+# Extended after the high-effort reports were read (README, deviation 1): also a first column headed
+# "Ranked ..." whose cells read "1. Title", and later Rank tables whose numbering continues the list.
+RANK_HEAD_EXT = r"^\|\s*Rank(?:ed)?(?:\s+\w+)?\s*\|.*$"
+
+
+def _table_rows(resp, head, it, cites, by_title, by_n):
+    section = resp[head.start():]
+    end = re.search(r"^(?!\|).*\S.*$", section, re.M)
+    section_end = head.start() + (end.start() if end else len(section))
+    section = resp[head.start():section_end]
+    cols = [c.strip().lower() for c in head.group(0).strip().strip("|").split("|")]
+    rows = []
+    for ln in section.splitlines():
+        cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+        if not ln.startswith("|") or not cells:
+            continue
+        m = re.match(r"(\d+)\.?(?:\s+|$)", cells[0])
+        if not m:
+            continue
+        row = dict(zip(cols, cells))
+        title = next((row[c] for c in cols if "title" in c or "paper" in c or "study" in c), cells[1])
+        if title == cells[0]:
+            title = cells[0][m.end():]  # "1. Title" in a "Ranked Paper" column
+        row_text = title
+        title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)
+        ital = re.search(r"\*([^*]+)\*", title)
+        title = (ital.group(1) if ital else title).strip("*_ ")
+        doi_cell = next((row[c] for c in cols if "doi" in c), "")
+        doi_m = re.search(r"10\.\d{4,9}/[^\s|)\]]+", doi_cell)
+        doi = norm_doi(doi_m.group(0)) if doi_m else None
+        refs = [int(x) for x in re.findall(r"\[(\d+)(?:\.\d+)?\]", ln)]
+        c = cites.get(doi) or by_title.get(ntitle(title)) or prefix_match(title, it["citations"]) \
+            or (by_n.get(refs[0]) if refs else None)
+        rows.append({"rank": int(m.group(1)), "title": clean(c["title"] if c else title),
+                     "table_text": clean(row_text),
+                     "doi": doi or (norm_doi(c.get("doi")) if c else None),
+                     "year": c.get("year") if c else None,
+                     "vendor_id": c.get("paper_id") if c else None})
+    return rows, section_end
+
+
+def parse_interaction(it, strict=False):
+    """Return (table items, table + cited-only items, how, meta) from one idle interaction.
+    strict=True applies the frozen rule literally: the first table whose first column is exactly 'Rank'."""
     resp = it["response"]
     cites = {norm_doi(c.get("doi")): c for c in it["citations"] if c.get("doi")}
     by_title = {ntitle(c["title"]): c for c in it["citations"]}
     by_n = {c["n"]: c for c in it["citations"]}
-    head = re.search(r"^\|\s*Rank\s*\|.*$", resp, re.M | re.I)
+    pat = re.compile(RANK_HEAD_STRICT if strict else RANK_HEAD_EXT, re.M | re.I)
+    head = pat.search(resp)
     items, how = [], None
     if head:
-        section = resp[head.start():]
-        end = re.search(r"^(?!\|).*\S.*$", section, re.M)
-        section = section[:end.start()] if end else section
-        cols = [c.strip().lower() for c in head.group(0).strip().strip("|").split("|")]
         heading = [h for h in re.findall(r"^#+ (.*)$", resp[:head.start()], re.M)][-1:] or ["(none)"]
-        for ln in section.splitlines():
-            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
-            if not ln.startswith("|") or not cells or not re.fullmatch(r"\d+", cells[0]):
-                continue
-            row = dict(zip(cols, cells))
-            title = next((row[c] for c in cols if "title" in c or "paper" in c or "study" in c), cells[1])
-            row_text = title
-            title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)
-            ital = re.search(r"\*([^*]+)\*", title)
-            title = (ital.group(1) if ital else title).strip("*_ ")
-            doi_cell = next((row[c] for c in cols if "doi" in c), "")
-            doi_m = re.search(r"10\.\d{4,9}/[^\s|)\]]+", doi_cell)
-            doi = norm_doi(doi_m.group(0)) if doi_m else None
-            refs = [int(x) for x in re.findall(r"\[(\d+)(?:\.\d+)?\]", ln)]
-            c = cites.get(doi) or by_title.get(ntitle(title)) or prefix_match(title, it["citations"]) \
-                or (by_n.get(refs[0]) if refs else None)
-            items.append({"rank": int(cells[0]), "title": clean(c["title"] if c else title),
-                          "table_text": clean(row_text),
-                          "doi": doi or (norm_doi(c.get("doi")) if c else None),
-                          "year": c.get("year") if c else None,
-                          "vendor_id": c.get("paper_id") if c else None})
-        how = f"the explicit ranked table (first table with a Rank column, under the heading '{heading[0]}')"
+        items, pos = _table_rows(resp, head, it, cites, by_title, by_n)
+        n_tables = 1
+        while not strict and items:
+            nxt = pat.search(resp, pos)
+            if not nxt:
+                break
+            more, pos2 = _table_rows(resp, nxt, it, cites, by_title, by_n)
+            if not more or more[0]["rank"] != items[-1]["rank"] + 1:
+                break
+            items, pos, n_tables = items + more, pos2, n_tables + 1
+        how = (f"the explicit ranked table (first table with a Rank column, under the heading '{heading[0]}')"
+               + (f", continued in {n_tables - 1} further table(s) with consecutive ranks" if n_tables > 1 else "")
+               + ("" if strict else "; extended rule (deviation 1)"))
     if not items:
         for rank, c in enumerate(sorted(it["citations"], key=lambda x: x["n"]), 1):
             items.append({"rank": rank, "title": clean(c["title"]), "doi": norm_doi(c.get("doi")),

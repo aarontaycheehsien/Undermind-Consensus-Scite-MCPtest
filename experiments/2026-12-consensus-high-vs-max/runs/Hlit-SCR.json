@@ -1,0 +1,286 @@
+{
+  "run": "Hlit",
+  "topic": "SCR",
+  "source": "raw/018_Consensus_get_thread.json",
+  "ranking_used": "SENSITIVITY (deviation 1): order of first citation in the report (no explicit ranked table; protocol C5)",
+  "n_items": 44,
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 5974349,
+      "eligible": 362,
+      "included": 100
+    },
+    "step_count": 50,
+    "n_cited": 44,
+    "status": "idle",
+    "effort": "high",
+    "search_mode": "PRO_RESEARCH",
+    "created_at": "2026-12-11T12:30:24.962034Z"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Development of Prompt Templates for Large Language Model–Driven Screening in Systematic Reviews",
+      "doi": "10.7326/annals-24-02189",
+      "year": 2025
+    },
+    {
+      "rank": 2,
+      "title": "Large language models show promising performance for some systematic review tasks but call for cautious implementation: a systematic review",
+      "doi": "10.1016/j.jclinepi.2026.112221",
+      "year": 2026
+    },
+    {
+      "rank": 3,
+      "title": "Performance of Large Language Models in Automated Medical Literature Screening: A Systematic Review and Meta‐Analysis",
+      "doi": "10.1111/jebm.70166",
+      "year": 2026
+    },
+    {
+      "rank": 4,
+      "title": "Sensitivity, specificity and avoidable workload of using a large language models for title and abstract screening in systematic reviews and meta-analyses",
+      "doi": "10.1101/2023.12.15.23300018",
+      "year": 2023
+    },
+    {
+      "rank": 5,
+      "title": "Development and evaluation of prompts for a large language model to screen titles and abstracts in a living systematic review",
+      "doi": "10.1136/bmjment-2025-301762",
+      "year": 2025
+    },
+    {
+      "rank": 6,
+      "title": "Prompt engineering of large language models for paper screening in medical meta-analyses and systematic reviews: A prospective comparative study",
+      "doi": "10.1017/rsm.2026.10093",
+      "year": 2026
+    },
+    {
+      "rank": 7,
+      "title": "Compact large language models for title and abstract screening in systematic reviews: An assessment of feasibility, accuracy, and workload reduction",
+      "doi": "10.1017/rsm.2025.10044",
+      "year": 2025
+    },
+    {
+      "rank": 8,
+      "title": "Performance and Consistency of Large Language Models in Key Labor‐Intensive Tasks of Systematic Reviews",
+      "doi": "10.1111/jep.70596",
+      "year": 2026
+    },
+    {
+      "rank": 9,
+      "title": "Transforming literature screening: The emerging role of large language models in systematic reviews",
+      "doi": "10.1073/pnas.2411962122",
+      "year": 2025
+    },
+    {
+      "rank": 10,
+      "title": "Performance of a Large Language Model in Screening Citations",
+      "doi": "10.1001/jamanetworkopen.2024.20496",
+      "year": 2024
+    },
+    {
+      "rank": 11,
+      "title": "Sensitivity and Specificity of Using GPT-3.5 Turbo Models for Title and Abstract Screening in Systematic Reviews and Meta-analyses",
+      "doi": "10.7326/m23-3389",
+      "year": 2024
+    },
+    {
+      "rank": 12,
+      "title": "Evaluating the effectiveness of large language models in abstract screening: a comparative analysis",
+      "doi": "10.1186/s13643-024-02609-x",
+      "year": 2024
+    },
+    {
+      "rank": 13,
+      "title": "Human-Comparable Sensitivity of Large Language Models in Identifying Eligible Studies Through Title and Abstract Screening: 3-Layer Strategy Using GPT-3.5 and GPT-4 for Systematic Reviews",
+      "doi": "10.2196/52758",
+      "year": 2024
+    },
+    {
+      "rank": 14,
+      "title": "Accuracy of Large Language Models for Literature Screening in Thoracic Surgery: Diagnostic Study",
+      "doi": "10.2196/67488",
+      "year": 2025
+    },
+    {
+      "rank": 15,
+      "title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study",
+      "doi": "10.2196/48996",
+      "year": 2024
+    },
+    {
+      "rank": 16,
+      "title": "Title and abstract screening for literature reviews using large language models: an exploratory study in the biomedical domain",
+      "doi": "10.1186/s13643-024-02575-4",
+      "year": 2024
+    },
+    {
+      "rank": 17,
+      "title": "Validating Large Language Models for Title-Abstract Screening in Low-Prevalence Systematic Reviews: An Environmental Science Case Study",
+      "doi": "10.3390/info17050501",
+      "year": 2026
+    },
+    {
+      "rank": 18,
+      "title": "Validation of large language models (Llama 3 and ChatGPT-4o mini) for title and abstract screening in biomedical systematic reviews",
+      "doi": "10.1017/rsm.2025.15",
+      "year": 2025
+    },
+    {
+      "rank": 19,
+      "title": "Utilizing Large language models to select literature for meta-analysis shows workload reduction while maintaining a similar recall level as manual curation",
+      "doi": "10.1186/s12874-025-02569-3",
+      "year": 2025
+    },
+    {
+      "rank": 20,
+      "title": "Testing the utility of GPT for title and abstract screening in environmental systematic evidence synthesis",
+      "doi": "10.1186/s13750-025-00360-x",
+      "year": 2025
+    },
+    {
+      "rank": 21,
+      "title": "Large language models for abstract screening in systematic- and scoping reviews: A diagnostic test accuracy study",
+      "doi": "10.1101/2024.10.01.24314702",
+      "year": 2024
+    },
+    {
+      "rank": 22,
+      "title": "Collaborative large language models (LLMs) are all you need for screening in systematic reviews",
+      "doi": "10.64898/2026.02.07.26345640",
+      "year": 2026
+    },
+    {
+      "rank": 23,
+      "title": "Artificial intelligence-driven study selection in systematic reviews of randomized controlled trials, emulated trials and economic evaluation studies using large language models",
+      "doi": "10.1371/journal.pdig.0001668",
+      "year": 2026
+    },
+    {
+      "rank": 24,
+      "title": "Evaluating human and LLM screening workflows in a conceptually complex scoping review: Recall--workload trade-offs and run-to-run consistency",
+      "doi": "10.48550/arxiv.2608.26885",
+      "year": 2026
+    },
+    {
+      "rank": 25,
+      "title": "Validating Loon Lens 1.0 for Autonomous Abstract Screening and Confidence-Guided Human-in-the-Loop Workflows in Systematic Reviews",
+      "doi": "10.1016/j.jval.2025.09.008",
+      "year": 2025
+    },
+    {
+      "rank": 26,
+      "title": "Can large language models fully automate or partially assist paper selection in systematic reviews?",
+      "doi": "10.1136/bjo-2024-326254",
+      "year": 2025
+    },
+    {
+      "rank": 27,
+      "title": "Human versus artificial intelligence: evaluating ChatGPT’s performance in conducting published systematic reviews with meta-analysis in chronic pain research",
+      "doi": "10.1136/rapm-2024-106358",
+      "year": 2025
+    },
+    {
+      "rank": 28,
+      "title": "GPT-3.5 Turbo and GPT-4 Turbo in Title and Abstract Screening for Systematic Reviews",
+      "doi": "10.2196/64682",
+      "year": 2025
+    },
+    {
+      "rank": 29,
+      "title": "Optimal large language models to screen citations for systematic reviews",
+      "doi": "10.1017/rsm.2025.10014",
+      "year": 2025
+    },
+    {
+      "rank": 30,
+      "title": "Comparing supervised machine learning and large language models in title-abstract screening",
+      "doi": "10.1186/s13643-026-03199-6",
+      "year": 2026
+    },
+    {
+      "rank": 31,
+      "title": "Zero-Shot Generative Large Language Models for Systematic Review Screening Automation",
+      "doi": "10.1007/978-3-031-56027-9_25",
+      "year": 2024
+    },
+    {
+      "rank": 32,
+      "title": "Leveraging LLMs for Title and Abstract Screening for Systematic Review: A Cost-effective Dynamic Few-shot Learning Approach",
+      "doi": "10.1007/s41666-026-00246-8",
+      "year": 2026
+    },
+    {
+      "rank": 33,
+      "title": "Evaluating prompting strategies and large language models in systematic literature review screening: Relevance and task-stage classification",
+      "doi": "10.1017/rsm.2026.10110",
+      "year": 2026
+    },
+    {
+      "rank": 34,
+      "title": "Methodological insights into ChatGPT’s screening performance in systematic reviews",
+      "doi": "10.1186/s12874-024-02203-8",
+      "year": 2024
+    },
+    {
+      "rank": 35,
+      "title": "Can large language models replace humans in systematic reviews? Evaluating GPT ‐4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
+      "doi": "10.1002/jrsm.1715",
+      "year": 2024
+    },
+    {
+      "rank": 36,
+      "title": "Large language model-based multiagent collaboration for abstract screening toward automated systematic reviews",
+      "doi": "10.1093/biomethods/bpag006",
+      "year": 2026
+    },
+    {
+      "rank": 37,
+      "title": "Large language models for conducting systematic reviews: on the rise, but not yet ready for use—a scoping review",
+      "doi": "10.1016/j.jclinepi.2025.111746",
+      "year": 2025
+    },
+    {
+      "rank": 38,
+      "title": "Generative artificial intelligence use in evidence synthesis: A systematic review",
+      "doi": "10.1017/rsm.2025.16",
+      "year": 2025
+    },
+    {
+      "rank": 39,
+      "title": "SESR-Eval: Dataset for Evaluating LLMs in the Title-Abstract Screening of Systematic Reviews",
+      "doi": "10.1109/esem64174.2025.00053",
+      "year": 2025
+    },
+    {
+      "rank": 40,
+      "title": "Beyond Accuracy: LLM Variability in Evidence Screening for Software Engineering SLRs",
+      "doi": "10.48550/arxiv.2604.27006",
+      "year": 2026
+    },
+    {
+      "rank": 41,
+      "title": "Artificial intelligence tools for evidence synthesis in the biomedical field: A living rapid review and evidence map",
+      "doi": "10.1017/rsm.2026.10118",
+      "year": 2026
+    },
+    {
+      "rank": 42,
+      "title": "The Use of Generative Artificial Intelligence in Systematic Literature Reviews: A Rapid Review of the Literature",
+      "doi": "10.1016/j.jval.2026.06.012",
+      "year": 2026
+    },
+    {
+      "rank": 43,
+      "title": "Using full agreement across multiple large language models for title-and-abstract screening in systematic reviews: a proof-of-concept",
+      "doi": "10.1186/s13643-026-03228-4",
+      "year": 2026
+    },
+    {
+      "rank": 44,
+      "title": "Batch Size Effects on Mid‐2025 State‐of‐the‐Art Large Language Model Performance in Automated Title and Abstract Screening",
+      "doi": "10.1002/cesm.70082",
+      "year": 2026
+    }
+  ]
+}

@@ -7,6 +7,7 @@
       papers parsed from the original raw response with the same rule
   B   max run B (GPT-6.2 Sol, 11 Dec): the Sol folder's runs/D2.json
   Bc  its runs/D2c.json; for screening, built from its raw response as for Ac
+  Hlit, Hlitc  sensitivity for deviation 1: the frozen rule read literally, written only where it differs
 Also saves each high-effort report and agent trace. Run: python3 -I tools/parse_runs.py
 """
 import json
@@ -92,6 +93,12 @@ def main():
             (RUNS / f"H-{topic}_agent_trace.txt").write_text(
                 tr if isinstance(tr, str) else json.dumps(tr, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{topic} H: table {n}, with cited-only {nc}; {how}; {meta}")
+        # Sensitivity for deviation 1: the frozen rule read literally
+        lit, lit_c, how_lit, _ = parse_interaction(it, strict=True)
+        if [i["title"] for i in lit] != [i["title"] for i in items]:
+            write("Hlit", topic, lit, f"raw/{name}", "SENSITIVITY (deviation 1): " + how_lit, meta)
+            write("Hlitc", topic, lit_c, f"raw/{name}", "SENSITIVITY: literal table, then cited-only papers")
+            print(f"{topic} Hlit: table {len(lit)}, with cited-only {len(lit_c)}; {how_lit}")
 
 
 if __name__ == "__main__":

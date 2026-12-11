@@ -1,0 +1,166 @@
+{
+  "run": "Hc",
+  "topic": "WTP",
+  "source": "raw/022_Consensus_get_thread.json",
+  "ranking_used": "table, then cited-only papers in order of first citation",
+  "n_items": 25,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Using the Contingent Valuation Method to Measure Patron Benefits of Reference Desk Service in an Academic Library",
+      "doi": "10.5860/crl.60.1.56",
+      "year": 1999
+    },
+    {
+      "rank": 2,
+      "title": "Factors affecting users’ assessment of the economic value of university library services",
+      "doi": "10.1177/0961000614566338",
+      "year": 2016
+    },
+    {
+      "rank": 3,
+      "title": "Which factors influence the willingness to pay for electronic library services? A study of the Portuguese electronic scientific information consortium b-on",
+      "doi": "10.1177/0961000611408645",
+      "year": 2011
+    },
+    {
+      "rank": 4,
+      "title": "Measuring the economic value of the electronic scientific information services in Portuguese academic libraries",
+      "doi": "10.1177/0961000611411708",
+      "year": 2011
+    },
+    {
+      "rank": 5,
+      "title": "Lib-Value: Values, Outcomes, and Return on Investment of Academic Libraries, Phase III: ROI of the Syracuse University Library",
+      "doi": "10.5860/crl.76.1.63",
+      "year": 2015
+    },
+    {
+      "rank": 6,
+      "title": "Analysis of Factors that Influence Users’ Willingness to Pay for the Services of Iranian Academic Libraries by Using the Contingent Valuation Method",
+      "doi": null,
+      "year": 2018
+    },
+    {
+      "rank": 7,
+      "title": "A Study on the Effects of Users' Use Patterns and Their Recognition of Service Benefits on the Value Assessments of University Library Services",
+      "doi": "10.4275/kslis.2014.48.1.329",
+      "year": 2014
+    },
+    {
+      "rank": 8,
+      "title": "A Pilot Study of the Economic Valuation of Academic Libraries",
+      "doi": "10.4275/kslis.2012.46.4.061",
+      "year": 2012
+    },
+    {
+      "rank": 9,
+      "title": "Demand for document delivery and interlibrary loan in academic settings",
+      "doi": null,
+      "year": 1993
+    },
+    {
+      "rank": 10,
+      "title": "How Much Are Customers Willing to Pay for Interlibrary Loan Service?",
+      "doi": "10.1300/j111v23n01_08",
+      "year": 1997
+    },
+    {
+      "rank": 11,
+      "title": "Planning and Evaluation of New Academic Library Services by Means of Web-based Conjoint Analysis",
+      "doi": "10.1016/j.acalib.2006.06.016",
+      "year": 2006
+    },
+    {
+      "rank": 12,
+      "title": "Measuring Students' Preferences for Reference Service: A Conjoint Analysis",
+      "doi": "10.1086/600961",
+      "year": 1980
+    },
+    {
+      "rank": 13,
+      "title": "The role of academic libraries in facilitating postgraduate students research",
+      "doi": null,
+      "year": 2010
+    },
+    {
+      "rank": 14,
+      "title": "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students",
+      "doi": null,
+      "year": 2007
+    },
+    {
+      "rank": 15,
+      "title": "A Critical Review of Research on the Economic Valuation of Libraries",
+      "doi": "10.4275/kslis.2011.45.4.027",
+      "year": 2011
+    },
+    {
+      "rank": 16,
+      "title": "The perceived value of the academic library: a systematic review",
+      "doi": "10.47989/irpaper874",
+      "year": 2020
+    },
+    {
+      "rank": 17,
+      "title": "Libraries and return on investment (ROI): a meta‐analysis",
+      "doi": "10.1108/03074800910975142",
+      "year": 2009
+    },
+    {
+      "rank": 18,
+      "title": "An Exploratory Meta Analysis of Library Economic Valuation Studies",
+      "doi": "10.4275/kslis.2009.43.4.117",
+      "year": 2009
+    },
+    {
+      "rank": 19,
+      "title": "Electronic Academic Libraries Services Valuation: A Case Study of the Portuguese Electronic Scientific Information Consortium b-on",
+      "doi": "10.1142/9789814350303_0016",
+      "year": 2011,
+      "citation_n": 11
+    },
+    {
+      "rank": 20,
+      "title": "The Impact of Electronic Information Resources in Portuguese Academic Libraries",
+      "doi": null,
+      "year": 2012,
+      "citation_n": 13
+    },
+    {
+      "rank": 21,
+      "title": "O impacto das fontes electrónicas de informação no ensino superior em Portugal: uma contribuição para a sua análise no contexto das bibliotecas",
+      "doi": null,
+      "year": 2012,
+      "citation_n": 14
+    },
+    {
+      "rank": 22,
+      "title": "Charging users for interlibrary loans in UK university libraries ‐ a new survey",
+      "doi": "10.1108/02641619910255838",
+      "year": 1999,
+      "citation_n": 22
+    },
+    {
+      "rank": 23,
+      "title": "The contingent valuation method in public libraries",
+      "doi": "10.1177/0961000608089343",
+      "year": 2008,
+      "citation_n": 23
+    },
+    {
+      "rank": 24,
+      "title": "Methodological influences on ecosystem valuation: a systematic review of contingent valuation studies",
+      "doi": "10.1080/21606544.2024.2305964",
+      "year": 2024,
+      "citation_n": 24
+    },
+    {
+      "rank": 25,
+      "title": "The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence",
+      "doi": "10.1016/j.socscimed.2019.04.015",
+      "year": 2019,
+      "citation_n": 25
+    }
+  ]
+}

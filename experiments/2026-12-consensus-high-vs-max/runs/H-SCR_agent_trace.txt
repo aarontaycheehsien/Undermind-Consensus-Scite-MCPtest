@@ -1,0 +1,51 @@
+- I’ll identify empirical screening evaluations and eligible evidence syntheses, then rank the relevant papers and summarize their findings.
+- I'll search for screening evaluations and evidence syntheses in parallel, including studies reporting errors, agreement, and workload savings.
+- Searched "large language models title and abstract screening systematic reviews human reviewers sensitivity specificity empirical evaluation"
+- Searched "ChatGPT GPT-4 Claude title abstract screening evidence synthesis recall precision workload time agreement"
+- Searched "large language models title abstract screening performance systematic review scoping review meta-analysis"
+- I found many direct evaluations. I'll examine the screening-focused reviews and their references to check coverage and anchor the evidence summary.
+- Read 2 papers (full text)
+- Read 3 papers (abstracts)
+- Backward citation search on 4 papers (50 papers)
+- The reviews show substantial variability and methodological concerns. I'll check the primary evaluations, separating title–abstract results from full-text screening.
+- Read 10 papers (abstracts)
+- Read 10 papers (abstracts)
+- Read 11 papers (abstracts)
+- Several studies report low recall despite high accuracy. I'll seek contrasting and nonmedical evaluations and check the remaining candidates for eligibility.
+- Searched "large language models title abstract screening systematic review low sensitivity missed studies human superior false negatives"
+- Searched "large language models title abstract screening rapid review software engineering education social science systematic evidence synthesis"
+- Read 16 papers (abstracts)
+- Read 17 papers (abstracts)
+- The search uncovered software-engineering benchmarks and prospective deployment studies. I'll verify these and follow the core studies' citation links for omissions.
+- Read 16 papers (abstracts)
+- Forward citation search on 4 papers (50 papers)
+- Backward citation search on 4 papers (50 papers)
+- Read 2 papers (full text)
+- Citation links revealed additional evaluations missed by topical searches. I'll check their eligibility and examine the strongest comparative studies more closely.
+- Read 18 papers (abstracts)
+- Read 6 papers (abstracts)
+- Read 3 papers (abstracts)
+- Read 3 papers (abstracts and PDFs)
+- Coverage now spans many domains and workflows. I'll verify identifiers and study details, while checking borderline papers rather than including them on title alone.
+- Read 2 papers (full text)
+- Read 2 papers (full text)
+- Read 2 papers (full text)
+- Read 2 papers (abstracts and PDFs)
+- Read 6 papers (abstracts and PDFs)
+- I'll check an early evaluation cited by later studies and search specifically for rapid-review screening, then verify more publication identifiers.
+- Looked up "Harnessing the power of ChatGPT for automating systematic review process: Methodology, case study, limitations, and future directions"
+- Searched "large language models title abstract screening rapid reviews land management climate resilience"
+- Some additional full texts are unavailable to inspect. I'll verify the remaining eligibility questions and make one focused search for rapid-review evaluations.
+- Read 12 papers (abstracts and PDFs)
+- Searched "ChatGPT rapid review title abstract screening land management climate resilience evidence synthesis evaluation"
+- Forward citation search on "Harnessing the Power of ChatGPT for Automating Systematic Review Process: Methodology, Case Study, Limitations, and Future Directions" (50 papers)
+- The focused search found additional environmental and nursing evaluations. I'll check these final candidates and distinguish screening studies from broader automation claims.
+- Read 13 papers (abstracts and PDFs)
+- Backward citation search on 2 papers (50 papers)
+- I'll resolve the last borderline studies and verify the main cautions: missed studies, prompt sensitivity, and the difference between simulated savings and observed time saved.
+- Read 8 papers (abstracts)
+- Read 8 papers (abstracts)
+- I've gathered broad empirical coverage and checked both favorable and unfavorable findings. I'll hand back the evidence, flagging unresolved identifiers and borderline eligibility.
+- The search found well over 20 candidates. I’ll distinguish evaluations from reviews, exclude unrelated and narrative papers, and report only verified DOIs.
+- Read 92 papers (abstracts and PDFs)
+Papers: 5,974,349 retrieved, 362 eligible, 100 included in the analysis.

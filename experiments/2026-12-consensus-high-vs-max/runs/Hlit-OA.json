@@ -1,0 +1,52 @@
+{
+  "run": "Hlit",
+  "topic": "OA",
+  "source": "raw/017_Consensus_get_thread.json",
+  "ranking_used": "SENSITIVITY (deviation 1): the explicit ranked table (first table with a Rank column, under the heading 'Ranked Relevant Papers')",
+  "n_items": 5,
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 10843454,
+      "eligible": 311,
+      "included": 24
+    },
+    "step_count": 47,
+    "n_cited": 21,
+    "status": "idle",
+    "effort": "high",
+    "search_mode": "PRO_RESEARCH",
+    "created_at": "2026-12-11T12:30:39.937330Z"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "doi": "10.1002/cesm.70038",
+      "year": 2025
+    },
+    {
+      "rank": 2,
+      "title": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "doi": "10.1016/j.jclinepi.2025.111789",
+      "year": 2025
+    },
+    {
+      "rank": 3,
+      "title": "Automated citation searching in systematic review production: A simulation study",
+      "doi": "10.1017/rsm.2024.15",
+      "year": 2025
+    },
+    {
+      "rank": 4,
+      "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "doi": "10.1016/j.jclinepi.2026.112349",
+      "year": 2026
+    },
+    {
+      "rank": 5,
+      "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "doi": "10.64898/2026.05.26.26354093",
+      "year": 2026
+    }
+  ]
+}

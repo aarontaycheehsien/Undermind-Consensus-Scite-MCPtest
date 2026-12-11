@@ -1,0 +1,14 @@
+{
+  "seq": 30,
+  "tool_use_id": "toolu_014b8ZhMfCqZH4VkEj9d2YVY",
+  "tool": "mcp__OpenAlex__get_work",
+  "called_at": "2026-12-11T12:40:03.677Z",
+  "returned_at": "2026-12-11T12:40:04.890Z",
+  "is_error": false,
+  "arguments": {
+    "id": "10.1016/j.joi.2026.101800"
+  },
+  "response_text": "{\"id\":\"W7142398471\",\"doi\":\"10.1016/j.joi.2026.101800\",\"title\":\"The OpenAlex database in review: Evaluating its applications, capabilities, and limitations\",\"year\":2026,\"type\":\"article\",\"is_traditional\":true,\"venue\":\"Journal of Informetrics\",\"venue_id\":\"S205292342\",\"cited_by_count\":32,\"reviewed_by_count\":0,\"fwci\":89.48,\"is_oa\":true,\"oa_url\":\"https://hdl.handle.net/10481/107064\",\"openalex_url\":\"https://openalex.org/W7142398471\",\"publication_date\":\"2026-03-28\",\"language\":\"en\",\"authors\":[{\"name\":\"María Verónica Forchino\",\"id\":\"A5004036265\",\"orcid\":\"0009-0002-4874-7368\",\"position\":\"first\",\"is_corresponding\":true,\"institutions\":[\"National University of Austral Patagonia\"]},{\"name\":\"Daniel Torres‐Salinas\",\"id\":\"A5031294108\",\"orcid\":\"0000-0001-8790-3314\",\"position\":\"last\",\"institutions\":[\"Universidad de Granada\"]}],\"primary_topic\":{\"id\":\"T10102\",\"name\":\"scientometrics and bibliometrics research\",\"subfield\":\"Library and Information Sciences\",\"field\":\"Social Sciences\",\"domain\":\"Social Sciences\"},\"topics\":[\"scientometrics and bibliometrics research\",\"Library Services and Librarianship\",\"Web visibility and informetrics\"],\"keywords\":[\"OpenAlex\",\"access to scientific information\",\"metadata quality\"],\"oa_status\":\"green\",\"landing_page_url\":\"https://doi.org/10.1016/j.joi.2026.101800\",\"volume\":\"20\",\"issue\":\"2\",\"pages\":\"101800-101800\",\"referenced_works_count\":81,\"citation_percentile\":0.99935093,\"funders\":[\"Asociación Universitaria Iberoamericana de Postgrado\",\"Junta de Andalucía\"],\"citations_by_year\":[{\"year\":2026,\"citations\":31},{\"year\":2025,\"citations\":1}],\"related_works\":[\"W4417530352\",\"W7108606119\",\"W4396818879\",\"W7164366248\",\"W7108226606\"],\"updated_date\":\"2026-12-10\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

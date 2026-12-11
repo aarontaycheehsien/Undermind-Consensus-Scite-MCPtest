@@ -1,40 +1,50 @@
 topic,work_id,title,doi,year,has_abstract
-SCR,SCR-N004,Overcoming high volume and complexity: Developing a large language model-assisted scoping review method for identifying long-term caesarean section outcomes,10.1016/j.annepidem.2026.110319,2026,yes
-SCR,SCR-N008,Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?,10.1109/saner-c67878.2026.00047,2026,no
-SCR,SCR-N002,Leveraging LLMs for semi-automatic corpus filtration in systematic literature reviews,10.1016/j.cag.2026.104537,,yes
 SCR,SCR-N001,Exploring the use of LLMs for the selection phase in systematic literature studies,10.1016/j.infsof.2025.107757,2025,yes
+SCR,SCR-N008,Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?,10.1109/saner-c67878.2026.00047,2026,no
+SCR,SCR-N011,Can generative AI reliably synthesise literature? exploring hallucination issues in ChatGPT,10.1007/s00146-025-02406-7,2025,yes
+SCR,SCR-N004,Overcoming high volume and complexity: Developing a large language model-assisted scoping review method for identifying long-term caesarean section outcomes,10.1016/j.annepidem.2026.110319,2026,yes
 SCR,SCR-N006,LLMscreen: A Python Package for Systematic Review Screening of Scientific Texts Using Prompt Engineering,10.21203/rs.3.rs-5063165/v1,2024,no
+SCR,SCR-N002,Leveraging LLMs for semi-automatic corpus filtration in systematic literature reviews,10.1016/j.cag.2026.104537,,yes
+SCR,SCR-N012,Human versus artificial intelligence: evaluating ChatGPT’s performance in conducting published systematic reviews with meta-analysis in chronic pain research,10.1136/rapm-2024-106358,2025,no
 SCR,SCR-N003,Cal-X: Enhancing Systematic Review Screening with LLMs and Next-Token Likelihood Calibration,10.1109/fllm67465.2025.11391146,,no
 SCR,SCR-N005,Assessing the performance of large language models in literature screening for pharmacovigilance: a comparative study,10.3389/fdsfr.2024.1379260,2024,no
-SCR,SCR-N011,Can generative AI reliably synthesise literature? exploring hallucination issues in ChatGPT,10.1007/s00146-025-02406-7,2025,yes
 SCR,SCR-N009,Knowledge Synthesis Review Framework: Task-Level Benchmarking of LLM-Based Systems for Multi-Source Evidence Synthesis,10.48550/arxiv.2608.12741,2026,no
 SCR,SCR-N007,From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies,10.1109/sami68106.2026.11420449,2026,no
 SCR,SCR-N010,Cost-Efficient Large Language Model-Assisted Title and Abstract Screening for Systematic Reviews: Method Evaluation and Validation,10.21203/rs.3.rs-10909832/v1,2026,no
-BOOL,BOOL-N006,Automated MeSH term suggestion for effective query formulation in systematic reviews literature search,10.1016/j.iswa.2022.200141,2022,yes
+BOOL,BOOL-N008,Streamlining evidence based clinical recommendations with large language models,10.1038/s41746-025-02273-y,2025,yes
+BOOL,BOOL-N003,Automatic Boolean Query Formulation for Systematic Review Literature Search,10.1145/3366423.3380185,2020,yes
+BOOL,BOOL-N005,Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation,10.1007/978-3-031-07472-1_8,2022,yes
+BOOL,BOOL-N001,Leveraging prompt-driven generative AI for systematic reviews in digital psychiatry,10.1371/journal.pdig.0001666,,yes
 BOOL,BOOL-N004,Refining Boolean queries to identify relevant studies for systematic review updates,10.1093/jamia/ocaa148,2020,yes
+BOOL,BOOL-N006,Automated MeSH term suggestion for effective query formulation in systematic reviews literature search,10.1016/j.iswa.2022.200141,2022,yes
+BOOL,BOOL-N009,Uso do ChatGPT em Revisões Sistemáticas da Literatura: preenchimento do protocolo de pesquisa,10.22477/vi.widat.19,2023,yes
+BOOL,BOOL-N010,Large language models vs. conventional search in identifying delirium guidelines for a scoping review,10.1186/s12874-026-02941-x,2026,no
 BOOL,BOOL-N002,Automatic Boolean Query Refinement for Systematic Review Literature Search,10.1145/3308558.3313544,2019,yes
 BOOL,BOOL-N007,Adaptive search query generation and refinement in systematic literature review,10.1016/j.is.2023.102231,2023,yes
-BOOL,BOOL-N001,Leveraging prompt-driven generative AI for systematic reviews in digital psychiatry,10.1371/journal.pdig.0001666,,yes
-BOOL,BOOL-N005,Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation,10.1007/978-3-031-07472-1_8,2022,yes
-BOOL,BOOL-N009,Uso do ChatGPT em Revisões Sistemáticas da Literatura: preenchimento do protocolo de pesquisa,10.22477/vi.widat.19,2023,yes
-BOOL,BOOL-N003,Automatic Boolean Query Formulation for Systematic Review Literature Search,10.1145/3366423.3380185,2020,yes
-BOOL,BOOL-N010,Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map,10.23970/ahrqepcwhitepapermachine2,2025,yes
-BOOL,BOOL-N008,Streamlining evidence based clinical recommendations with large language models,10.1038/s41746-025-02273-y,2025,yes
-WTP,WTP-N001,Characteristics of Interlibrary Loan Usage in the Small College Library,10.1300/j472v01n02_08,1991,yes
-WTP,WTP-N002,Economics of Information Resource Utilization: Applied Research in the Academic Community.,,1995,yes
+WTP,WTP-N014,Methodological influences on ecosystem valuation: a systematic review of contingent valuation studies,10.1080/21606544.2024.2305964,2024,no
 WTP,WTP-N007,Valuing the benefits of public libraries,10.1016/j.infoecopol.2004.05.003,2004,yes
-WTP,WTP-N009,The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence,10.1016/j.socscimed.2019.04.015,2019,yes
+WTP,WTP-N002,Economics of Information Resource Utilization: Applied Research in the Academic Community.,,1995,yes
+WTP,WTP-N011,The role of academic libraries in facilitating postgraduate students research,,2010,no
+WTP,WTP-N012,Charging users for interlibrary loans in UK university libraries ‐ a new survey,10.1108/02641619910255838,1999,no
 WTP,WTP-N003,Gauging Academic Unit Perceptions of Library Services During a Transition in University Budget Models,10.18438/eblip30379,2024,yes
-WTP,WTP-N004,Revenue generation in libraries: A systematized review,10.1177/02666669221147249,2022,yes
+WTP,WTP-N013,The contingent valuation method in public libraries,10.1177/0961000608089343,2008,no
 WTP,WTP-N008,The Comparative Study of Public Library Valuation Using CVM: Case of the Payment Vehicles,10.3743/kosim.2012.29.2.173,2012,yes
+WTP,WTP-N001,Characteristics of Interlibrary Loan Usage in the Small College Library,10.1300/j472v01n02_08,1991,yes
+WTP,WTP-N010,Measuring Students' Preferences for Reference Service: A Conjoint Analysis,10.1086/600961,1980,no
 WTP,WTP-N006,Evaluation ex-ante du service offert par le RFId à la bibliothèque,,2009,yes
 WTP,WTP-N005,Assessing the economic value of academic libraries: a case study in the University of Lisbon,,2019,yes
-OA,OA-N009,"Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",10.48550/arxiv.2607.09409,2026,yes
-OA,OA-N002,Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text,10.1186/s13063-026-09747-8,2026,yes
-OA,OA-N005,An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex,10.26180/26785558,2024,yes
-OA,OA-N008,"The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",10.1016/j.joi.2026.101800,2026,no
-OA,OA-N004,Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework,10.22541/au.169028985.56828301/v1,2023,yes
-OA,OA-N007,OpenAlex (product review),10.29173/jchla29885,2025,yes
-OA,OA-N003,Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research,10.12688/wellcomeopenres.17141.2,2021,yes
-OA,OA-N006,Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text,10.1101/2025.06.09.25329285,2025,yes
+WTP,WTP-N004,Revenue generation in libraries: A systematized review,10.1177/02666669221147249,2022,yes
+WTP,WTP-N009,The criterion validity of willingness to pay methods: A systematic review and meta-analysis of the evidence,10.1016/j.socscimed.2019.04.015,2019,yes
+OA,OA-N009,An analysis of the suitability of OpenAlex for bibliometric analyses,10.48550/arxiv.2404.17663,2024,no
+OA,OA-N011,"The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science",10.1007/s11192-024-05034-y,2024,no
+OA,OA-N008,"Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",10.48550/arxiv.2607.09409,2026,yes
 OA,OA-N001,A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses,10.1017/rsm.2026.10101,2026,yes
+OA,OA-N003,Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research,10.12688/wellcomeopenres.17141.2,2021,yes
+OA,OA-N006,OpenAlex (product review),10.29173/jchla29885,2025,yes
+OA,OA-N007,"The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",10.1016/j.joi.2026.101800,2026,no
+OA,OA-N012,A Comparison of OpenAlex With Scopus and Web of Science for Tracking Scholarly Nursing Literature,10.1177/23779608251361012,2025,no
+OA,OA-N002,Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text,10.1186/s13063-026-09747-8,2026,yes
+OA,OA-N013,BibliZap: An exploratory evaluation of an automated multi-level citation searching tool for systematic and rapid reviews,10.1017/rsm.2026.10079,2026,no
+OA,OA-N004,Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework,10.22541/au.169028985.56828301/v1,2023,yes
+OA,OA-N005,An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex,10.26180/26785558,2024,yes
+OA,OA-N010,"Investigating Document Type, Language, Publication Year, and Author Count Discrepancies Between OpenAlex and Web of Science",10.48550/arxiv.2508.18620,2025,no

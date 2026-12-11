@@ -1,0 +1,14 @@
+{
+  "seq": 41,
+  "tool_use_id": "toolu_01Eqzyta5g2EHwpj5NB4USeX",
+  "tool": "mcp__OpenAlex__get_work",
+  "called_at": "2026-12-11T12:41:16.848Z",
+  "returned_at": "2026-12-11T12:41:17.993Z",
+  "is_error": false,
+  "arguments": {
+    "id": "10.1007/978-3-031-07472-1_8"
+  },
+  "response_text": "{\"id\":\"W4285132273\",\"doi\":\"10.1007/978-3-031-07472-1_8\",\"title\":\"Systematic Literature Review Search Query Refinement Pipeline: Incremental Enrichment and Adaptation\",\"year\":2022,\"type\":\"conference-paper\",\"is_traditional\":true,\"parent_works\":[{\"id\":\"W4285226834\",\"title\":\"Advanced Information Systems Engineering: 34th International Conference, CAiSE 2022, Leuven, Belgium, June 6–10, 2022, Proceedings\",\"link_type\":\"subwork\"}],\"venue\":\"Lecture notes in computer science\",\"venue_id\":\"S106296714\",\"cited_by_count\":4,\"reviewed_by_count\":0,\"fwci\":0.28,\"is_oa\":false,\"openalex_url\":\"https://openalex.org/W4285132273\",\"publication_date\":\"2022-06-03\",\"language\":\"en\",\"authors\":[{\"name\":\"Maisie Badami\",\"id\":\"A5025207695\",\"position\":\"first\",\"is_corresponding\":true,\"institutions\":[\"UNSW Sydney\"]},{\"name\":\"Boualem Benatallah\",\"id\":\"A5042705320\",\"orcid\":\"0000-0002-8805-1130\",\"position\":\"middle\",\"institutions\":[\"UNSW Sydney\"]},{\"name\":\"Marcos Báez\",\"id\":\"A5026694449\",\"orcid\":\"0000-0003-1666-2474\",\"position\":\"last\",\"institutions\":[\"Lyon 1 Université\",\"Laboratoire d'Informatique en Images et Systèmes d'Information\"]}],\"primary_topic\":{\"id\":\"T10286\",\"name\":\"Information Retrieval and Search Behavior\",\"subfield\":\"Information Systems\",\"field\":\"Computer Science\",\"domain\":\"Physical Sciences\"},\"topics\":[\"Information Retrieval and Search Behavior\",\"Meta-analysis and systematic reviews\",\"Recommender Systems and Techniques\"],\"keywords\":[\"systematic reviews\",\"query refinement\",\"query generation\",\"reinforcement learning\",\"search coverage\",\"literature searching\"],\"oa_status\":\"closed\",\"landing_page_url\":\"https://doi.org/10.1007/978-3-031-07472-1_8\",\"pages\":\"129-146\",\"referenced_works_count\":34,\"citation_percentile\":0.42975139,\"citations_by_year\":[{\"year\":2026,\"citations\":2},{\"year\":2023,\"citations\":2}],\"related_works\":[\"W4379382984\",\"W4293248820\",\"W4399039386\",\"W7160388443\",\"W2914188192\"],\"updated_date\":\"2026-12-09\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

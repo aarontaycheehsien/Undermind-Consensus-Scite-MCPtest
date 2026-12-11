@@ -1,0 +1,15 @@
+{
+  "seq": 8,
+  "tool_use_id": "toolu_01AxTKoYbEDGxbrQE7JyPhWU",
+  "tool": "mcp__Consensus__get_thread",
+  "called_at": "2026-12-11T12:31:04.422Z",
+  "returned_at": "2026-12-11T12:31:05.072Z",
+  "is_error": true,
+  "arguments": {
+    "thread_id": "Rf1U13XSQe6-7bs9Miuw6Q",
+    "interaction_id": "WJrWool1R2edxqtdJ5GqTg"
+  },
+  "response_text": "You're sending requests too quickly. Please wait a moment and try again. Retry after 1 seconds.",
+  "response_restored_from": null,
+  "redactions": null
+}

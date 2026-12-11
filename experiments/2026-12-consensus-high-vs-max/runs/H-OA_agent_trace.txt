@@ -1,0 +1,48 @@
+- I’ll identify empirical evaluations and eligible reviews, then assess what their findings imply for using OpenAlex alone.
+- I'll search for direct search-performance evaluations, record-completeness studies, and systematic syntheses of these evaluations.
+- Searched "OpenAlex systematic reviews scoping reviews rapid reviews meta-analyses included studies coverage retrieval PubMed MEDLINE Embase Scopus Web of Science"
+- Searched "OpenAlex evidence synthesis searching abstract reference indexing metadata completeness empirical evaluation"
+- Searched "OpenAlex bibliographic database search evaluation evidence synthesis"
+- I found several direct evaluations. I'll check their methods and results, then follow their references and subsequent studies for additional candidates.
+- Read 4 papers (abstracts and PDFs)
+- Forward citation search on 2 papers (31 papers)
+- Backward citation search on 2 papers (43 papers)
+- The strongest studies distinguish high coverage from lower search recall. I'll verify additional candidates and check which reviews actually evaluate OpenAlex.
+- Read 6 papers (abstracts and PDFs)
+- Read 4 papers (abstracts and PDFs)
+- Searched "OpenAlex systematic review included studies benchmark recall sensitivity coverage search evaluation"
+- I'll check whether metadata studies inform searching rather than research assessment, and look for evaluations outside clinical reviews.
+- Read 8 papers (abstracts)
+- Searched "OpenAlex search evaluation systematic maps scoping reviews rapid reviews meta-analysis environmental education social sciences recall"
+- Found papers sharing references (50 papers)
+- Citation-network expansion found additional search-tool evaluations. I'll check their relevance and read the central studies more closely.
+- Read 7 papers (abstracts)
+- Read 2 papers (abstracts and PDFs)
+- Read 2 papers (full text)
+- I'll verify the new benchmarks and tools, separating actual search tests from software descriptions and indirect metadata evidence.
+- Read 5 papers (abstracts and PDFs)
+- Read 5 papers (abstracts and PDFs)
+- Read 3 papers (abstracts and PDFs)
+- A software-engineering comparison found important retrieval failures. I'll follow that evidence and check for overlooked coverage and metadata evaluations.
+- Forward citation search on 3 papers (50 papers)
+- Searched "OpenAlex alone single source systematic review included studies coverage validation"
+- Read 6 papers (abstracts and PDFs)
+- I found a review devoted to OpenAlex's capabilities and limitations. I'll check its methods and whether it synthesizes eligible search evaluations.
+- Read 2 papers (metadata)
+- Read 4 papers (abstracts)
+- Read 2 papers (full text)
+- Some candidates lack enough text to establish eligibility. I'll check the OpenAlex-focused review and verify the strongest citation-search evidence.
+- Looked up "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations"
+- Backward citation search (50 papers)
+- Read 2 papers (abstracts and PDFs)
+- I'll finish checking the review's references and verify OpenAlex-specific results, keeping indirect metadata findings separate from retrieval tests.
+- Backward citation search (34 papers)
+- Read 2 papers (abstracts)
+- Read 2 papers (abstracts and PDFs)
+- The comparative report describes a selective literature review, so it should not count as a systematic synthesis. I'll make a final targeted search for eligible syntheses and coverage tests.
+- Searched "OpenAlex systematic scoping review evaluations bibliographic search performance metadata quality evidence synthesis"
+- Searched "OpenAlex Cochrane reviews included references coverage sensitivity study identification"
+- Read 3 papers (abstracts and PDFs)
+- The search returned direct evaluations alongside unrelated papers. I’ll focus the answer on empirical retrieval and search-relevant metadata studies, without padding the list.
+- Read 10 papers (abstracts and PDFs)
+Papers: 10,843,454 retrieved, 311 eligible, 24 included in the analysis.

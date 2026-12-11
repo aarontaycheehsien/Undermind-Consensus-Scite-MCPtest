@@ -38,6 +38,15 @@
    ],
    "Bc": [
     1
+   ],
+   "Hc": [
+    32
+   ],
+   "Hlit": [
+    3
+   ],
+   "Hlitc": [
+    3
    ]
   }
  },
@@ -74,6 +83,15 @@
    ],
    "Bc": [
     6
+   ],
+   "Hc": [
+    31
+   ],
+   "Hlit": [
+    2
+   ],
+   "Hlitc": [
+    2
    ]
   }
  },
@@ -108,6 +126,18 @@
    ],
    "Bc": [
     3
+   ],
+   "H": [
+    2
+   ],
+   "Hc": [
+    2
+   ],
+   "Hlit": [
+    1
+   ],
+   "Hlitc": [
+    1
    ]
   }
  },
@@ -130,6 +160,21 @@
    ],
    "Bc": [
     12
+   ],
+   "H": [
+    3
+   ],
+   "Hc": [
+    3,
+    33
+   ],
+   "Hlit": [
+    4,
+    11
+   ],
+   "Hlitc": [
+    4,
+    11
    ]
   }
  },
@@ -151,6 +196,15 @@
    ],
    "Bc": [
     7
+   ],
+   "Hc": [
+    38
+   ],
+   "Hlit": [
+    38
+   ],
+   "Hlitc": [
+    38
    ]
   }
  },
@@ -172,6 +226,18 @@
    ],
    "Bc": [
     10
+   ],
+   "H": [
+    5
+   ],
+   "Hc": [
+    5
+   ],
+   "Hlit": [
+    12
+   ],
+   "Hlitc": [
+    12
    ]
   }
  },
@@ -181,7 +247,20 @@
   "year": 2023,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    9
+   ],
+   "Hc": [
+    9
+   ],
+   "Hlit": [
+    15
+   ],
+   "Hlitc": [
+    15
+   ]
+  }
  },
  "W011": {
   "title": "Title and abstract screening for literature reviews using large language models: an exploratory study in the biomedical domain",
@@ -195,6 +274,18 @@
    ],
    "Bc": [
     9
+   ],
+   "H": [
+    10
+   ],
+   "Hc": [
+    10
+   ],
+   "Hlit": [
+    16
+   ],
+   "Hlitc": [
+    16
    ]
   }
  },
@@ -204,7 +295,20 @@
   "year": 2025,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    6
+   ],
+   "Hc": [
+    6
+   ],
+   "Hlit": [
+    5
+   ],
+   "Hlitc": [
+    5
+   ]
+  }
  },
  "W013": {
   "title": "Transforming literature screening: The emerging role of large language models in systematic reviews",
@@ -224,6 +328,18 @@
    ],
    "Bc": [
     21
+   ],
+   "H": [
+    1
+   ],
+   "Hc": [
+    1
+   ],
+   "Hlit": [
+    9
+   ],
+   "Hlitc": [
+    9
    ]
   }
  },
@@ -245,6 +361,18 @@
    ],
    "Bc": [
     13
+   ],
+   "H": [
+    8
+   ],
+   "Hc": [
+    8
+   ],
+   "Hlit": [
+    14
+   ],
+   "Hlitc": [
+    14
    ]
   }
  },
@@ -281,6 +409,15 @@
    ],
    "Bc": [
     29
+   ],
+   "Hc": [
+    39
+   ],
+   "Hlit": [
+    39
+   ],
+   "Hlitc": [
+    39
    ]
   }
  },
@@ -299,6 +436,15 @@
    ],
    "Bc": [
     8
+   ],
+   "Hc": [
+    42
+   ],
+   "Hlit": [
+    42
+   ],
+   "Hlitc": [
+    42
    ]
   }
  },
@@ -320,6 +466,15 @@
    ],
    "Bc": [
     11
+   ],
+   "Hc": [
+    35
+   ],
+   "Hlit": [
+    35
+   ],
+   "Hlitc": [
+    35
    ]
   }
  },
@@ -349,6 +504,18 @@
    ],
    "Bc": [
     26
+   ],
+   "H": [
+    28
+   ],
+   "Hc": [
+    28
+   ],
+   "Hlit": [
+    31
+   ],
+   "Hlitc": [
+    31
    ]
   }
  },
@@ -358,7 +525,20 @@
   "year": 2025,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    14
+   ],
+   "Hc": [
+    14
+   ],
+   "Hlit": [
+    20
+   ],
+   "Hlitc": [
+    20
+   ]
+  }
  },
  "W022": {
   "title": "Generative pretrained transformer models can function as highly reliable second screeners of titles and abstracts in systematic reviews: A proof of concept and common guidelines.",
@@ -374,7 +554,20 @@
   "year": 2026,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    17
+   ],
+   "Hc": [
+    17
+   ],
+   "Hlit": [
+    23
+   ],
+   "Hlitc": [
+    23
+   ]
+  }
  },
  "W024": {
   "title": "Human-Comparable Sensitivity of Large Language Models in Identifying Eligible Studies Through Title and Abstract Screening: 3-Layer Strategy Using GPT-3.5 and GPT-4 for Systematic Reviews",
@@ -388,6 +581,18 @@
    ],
    "Bc": [
     15
+   ],
+   "H": [
+    7
+   ],
+   "Hc": [
+    7
+   ],
+   "Hlit": [
+    13
+   ],
+   "Hlitc": [
+    13
    ]
   }
  },
@@ -400,6 +605,18 @@
   "found_by": {
    "Bc": [
     44
+   ],
+   "H": [
+    16
+   ],
+   "Hc": [
+    16
+   ],
+   "Hlit": [
+    22
+   ],
+   "Hlitc": [
+    22
    ]
   }
  },
@@ -421,6 +638,18 @@
    ],
    "Bc": [
     32
+   ],
+   "H": [
+    15
+   ],
+   "Hc": [
+    15
+   ],
+   "Hlit": [
+    21
+   ],
+   "Hlitc": [
+    21
    ]
   }
  },
@@ -436,6 +665,15 @@
    ],
    "Ac": [
     14
+   ],
+   "Hc": [
+    34
+   ],
+   "Hlit": [
+    34
+   ],
+   "Hlitc": [
+    34
    ]
   }
  },
@@ -451,6 +689,15 @@
    ],
    "Bc": [
     20
+   ],
+   "Hc": [
+    37
+   ],
+   "Hlit": [
+    37
+   ],
+   "Hlitc": [
+    37
    ]
   }
  },
@@ -460,7 +707,20 @@
   "year": 2025,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    20
+   ],
+   "Hc": [
+    20
+   ],
+   "Hlit": [
+    25
+   ],
+   "Hlitc": [
+    25
+   ]
+  }
  },
  "W030": {
   "title": "Compact large language models for title and abstract screening in systematic reviews: An assessment of feasibility, accuracy, and workload reduction",
@@ -480,6 +740,18 @@
    ],
    "Bc": [
     22
+   ],
+   "H": [
+    24
+   ],
+   "Hc": [
+    24
+   ],
+   "Hlit": [
+    7
+   ],
+   "Hlitc": [
+    7
    ]
   }
  },
@@ -492,6 +764,18 @@
   "found_by": {
    "Bc": [
     41
+   ],
+   "H": [
+    23
+   ],
+   "Hc": [
+    23
+   ],
+   "Hlit": [
+    6
+   ],
+   "Hlitc": [
+    6
    ]
   }
  },
@@ -545,6 +829,15 @@
   "found_by": {
    "Bc": [
     48
+   ],
+   "Hc": [
+    36
+   ],
+   "Hlit": [
+    36
+   ],
+   "Hlitc": [
+    36
    ]
   }
  },
@@ -605,6 +898,18 @@
    ],
    "Ac": [
     4
+   ],
+   "H": [
+    4
+   ],
+   "Hc": [
+    4
+   ],
+   "Hlit": [
+    10
+   ],
+   "Hlitc": [
+    10
    ]
   }
  },
@@ -616,6 +921,15 @@
   "grade_carried": 2,
   "found_by": {
    "Bc": [
+    43
+   ],
+   "Hc": [
+    43
+   ],
+   "Hlit": [
+    43
+   ],
+   "Hlitc": [
     43
    ]
   }
@@ -643,6 +957,18 @@
    ],
    "Bc": [
     28
+   ],
+   "H": [
+    18
+   ],
+   "Hc": [
+    18
+   ],
+   "Hlit": [
+    24
+   ],
+   "Hlitc": [
+    24
    ]
   }
  },
@@ -685,6 +1011,18 @@
    ],
    "Bc": [
     16
+   ],
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
+   ],
+   "Hlit": [
+    19
+   ],
+   "Hlitc": [
+    19
    ]
   }
  },
@@ -700,6 +1038,18 @@
    ],
    "Bc": [
     39
+   ],
+   "H": [
+    27
+   ],
+   "Hc": [
+    27
+   ],
+   "Hlit": [
+    30
+   ],
+   "Hlitc": [
+    30
    ]
   }
  },
@@ -715,6 +1065,18 @@
    ],
    "Bc": [
     18
+   ],
+   "H": [
+    26
+   ],
+   "Hc": [
+    26
+   ],
+   "Hlit": [
+    29
+   ],
+   "Hlitc": [
+    29
    ]
   }
  },
@@ -789,6 +1151,15 @@
    ],
    "Bc": [
     65
+   ],
+   "Hc": [
+    41
+   ],
+   "Hlit": [
+    41
+   ],
+   "Hlitc": [
+    41
    ]
   }
  },
@@ -810,6 +1181,18 @@
    ],
    "Bc": [
     23
+   ],
+   "H": [
+    12
+   ],
+   "Hc": [
+    12
+   ],
+   "Hlit": [
+    18
+   ],
+   "Hlitc": [
+    18
    ]
   }
  },
@@ -819,7 +1202,20 @@
   "year": 2025,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "H": [
+    29
+   ],
+   "Hc": [
+    29
+   ],
+   "Hlit": [
+    32
+   ],
+   "Hlitc": [
+    32
+   ]
+  }
  },
  "W056": {
   "title": "A question-answering framework for automated abstract screening using large language models",
@@ -972,6 +1368,15 @@
    ],
    "Bc": [
     34
+   ],
+   "Hc": [
+    44
+   ],
+   "Hlit": [
+    44
+   ],
+   "Hlitc": [
+    44
    ]
   }
  },
@@ -1102,6 +1507,18 @@
    ],
    "Bc": [
     38
+   ],
+   "H": [
+    11
+   ],
+   "Hc": [
+    11
+   ],
+   "Hlit": [
+    17
+   ],
+   "Hlitc": [
+    17
    ]
   }
  },
@@ -1202,6 +1619,18 @@
   "found_by": {
    "Bc": [
     53
+   ],
+   "H": [
+    21
+   ],
+   "Hc": [
+    21
+   ],
+   "Hlit": [
+    26
+   ],
+   "Hlitc": [
+    26
    ]
   }
  },
@@ -1372,6 +1801,18 @@
    ],
    "Bc": [
     40
+   ],
+   "H": [
+    30
+   ],
+   "Hc": [
+    30
+   ],
+   "Hlit": [
+    33
+   ],
+   "Hlitc": [
+    33
    ]
   }
  },
@@ -1442,6 +1883,18 @@
    ],
    "Bc": [
     17
+   ],
+   "H": [
+    25
+   ],
+   "Hc": [
+    25
+   ],
+   "Hlit": [
+    28
+   ],
+   "Hlitc": [
+    28
    ]
   }
  },
@@ -1482,6 +1935,18 @@
   "found_by": {
    "Bc": [
     46
+   ],
+   "H": [
+    19
+   ],
+   "Hc": [
+    19
+   ],
+   "Hlit": [
+    8
+   ],
+   "Hlitc": [
+    8
    ]
   }
  },
@@ -1894,6 +2359,15 @@
   "found_by": {
    "Ac": [
     39
+   ],
+   "Hc": [
+    40
+   ],
+   "Hlit": [
+    40
+   ],
+   "Hlitc": [
+    40
    ]
   }
  },
@@ -2057,6 +2531,29 @@
   "found_by": {
    "Bc": [
     66
+   ]
+  }
+ },
+ "SCR-N012": {
+  "title": "Human versus artificial intelligence: evaluating ChatGPT’s performance in conducting published systematic reviews with meta-analysis in chronic pain research",
+  "doi": "10.1136/rapm-2024-106358",
+  "year": 2025,
+  "origin": "new",
+  "grade_carried": null,
+  "abstract": "",
+  "abstract_source": null,
+  "found_by": {
+   "H": [
+    22
+   ],
+   "Hc": [
+    22
+   ],
+   "Hlit": [
+    27
+   ],
+   "Hlitc": [
+    27
    ]
   }
  }

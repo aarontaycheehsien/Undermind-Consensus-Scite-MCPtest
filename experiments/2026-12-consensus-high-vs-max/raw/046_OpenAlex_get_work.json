@@ -1,0 +1,14 @@
+{
+  "seq": 46,
+  "tool_use_id": "toolu_015Nw3ebecjP4MKkJipZuwfd",
+  "tool": "mcp__OpenAlex__get_work",
+  "called_at": "2026-12-11T12:41:20.873Z",
+  "returned_at": "2026-12-11T12:41:21.719Z",
+  "is_error": false,
+  "arguments": {
+    "id": "10.29173/jchla29885"
+  },
+  "response_text": "{\"id\":\"W7108225041\",\"doi\":\"10.29173/jchla29885\",\"title\":\"OpenAlex (product review)\",\"year\":2025,\"type\":\"article\",\"is_traditional\":true,\"venue\":\"Journal of the Canadian Health Libraries Association / Journal de l Association de bilbiothèques de la santé du Canada\",\"venue_id\":\"S4210216250\",\"cited_by_count\":2,\"reviewed_by_count\":0,\"fwci\":1.45,\"is_oa\":true,\"oa_url\":\"https://journals.library.ualberta.ca/jchla/index.php/jchla/article/download/29885/22263\",\"openalex_url\":\"https://openalex.org/W7108225041\",\"publication_date\":\"2025-12-01\",\"language\":\"en\",\"authors\":[{\"name\":\"Jack Young\",\"orcid\":\"0000-0003-4626-0409\",\"position\":\"first\",\"institutions\":[\"McMaster University\"]},{\"name\":\"Zahra Premji\",\"id\":\"A5076690276\",\"orcid\":\"0000-0002-6899-0528\",\"position\":\"last\",\"institutions\":[\"University of Victoria\"]}],\"abstract\":\"This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliometric data (JY). Overall, OpenAlex is a promising option for both evidence synthesis searches and bibliometric analyses, but a more systematic test and comparison - against widely used subscription citation indexes and other openly accessible sources such as Lens.org, and Google Scholar - would be beneficial.\",\"primary_topic\":{\"id\":\"T10102\",\"name\":\"scientometrics and bibliometrics research\",\"subfield\":\"Library and Information Sciences\",\"field\":\"Social Sciences\",\"domain\":\"Social Sciences\"},\"topics\":[\"scientometrics and bibliometrics research\",\"Library Services and Librarianship\",\"Meta-analysis and systematic reviews\"],\"keywords\":[\"OpenAlex\",\"Linked Open Data\",\"bibliometric data\",\"evidence synthesis\",\"citation indexes\",\"Google Scholar\",\"open access\"],\"oa_status\":\"diamond\",\"license\":\"cc-by\",\"landing_page_url\":\"https://doi.org/10.29173/jchla29885\",\"pdf_url\":\"https://journals.library.ualberta.ca/jchla/index.php/jchla/article/download/29885/22263\",\"volume\":\"46\",\"issue\":\"3\",\"referenced_works_count\":4,\"citation_percentile\":0.81043663,\"citations_by_year\":[{\"year\":2026,\"citations\":2}],\"related_works\":[\"W7128536519\",\"W7142398471\",\"W4417530352\",\"W4412635022\",\"W7164366248\"],\"pmcid\":\"13157964\",\"has_fulltext\":true,\"updated_date\":\"2026-12-01\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

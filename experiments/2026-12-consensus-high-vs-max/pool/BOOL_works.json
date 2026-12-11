@@ -17,6 +17,12 @@
    ],
    "Bc": [
     1
+   ],
+   "H": [
+    1
+   ],
+   "Hc": [
+    1
    ]
   }
  },
@@ -37,6 +43,12 @@
     2
    ],
    "Bc": [
+    2
+   ],
+   "H": [
+    2
+   ],
+   "Hc": [
     2
    ]
   }
@@ -59,6 +71,12 @@
    ],
    "Bc": [
     3
+   ],
+   "H": [
+    4
+   ],
+   "Hc": [
+    4
    ]
   }
  },
@@ -101,6 +119,12 @@
    ],
    "Bc": [
     13
+   ],
+   "H": [
+    6
+   ],
+   "Hc": [
+    6
    ]
   }
  },
@@ -122,6 +146,12 @@
    ],
    "Bc": [
     4
+   ],
+   "H": [
+    3
+   ],
+   "Hc": [
+    3
    ]
   }
  },
@@ -146,6 +176,12 @@
    "Bc": [
     5,
     31
+   ],
+   "H": [
+    14
+   ],
+   "Hc": [
+    14
    ]
   }
  },
@@ -166,6 +202,12 @@
     16
    ],
    "Bc": [
+    16
+   ],
+   "H": [
+    16
+   ],
+   "Hc": [
     16
    ]
   }
@@ -231,6 +273,12 @@
    "Bc": [
     8,
     41
+   ],
+   "H": [
+    15
+   ],
+   "Hc": [
+    15
    ]
   }
  },
@@ -252,6 +300,12 @@
    ],
    "Bc": [
     17
+   ],
+   "H": [
+    7
+   ],
+   "Hc": [
+    7
    ]
   }
  },
@@ -273,6 +327,12 @@
    ],
    "Bc": [
     15
+   ],
+   "H": [
+    8
+   ],
+   "Hc": [
+    8
    ]
   }
  },
@@ -315,6 +375,12 @@
    ],
    "Bc": [
     9
+   ],
+   "H": [
+    11
+   ],
+   "Hc": [
+    11
    ]
   }
  },
@@ -372,6 +438,12 @@
    ],
    "Bc": [
     33
+   ],
+   "H": [
+    19
+   ],
+   "Hc": [
+    19
    ]
   }
  },
@@ -393,6 +465,12 @@
    ],
    "Bc": [
     19
+   ],
+   "H": [
+    10
+   ],
+   "Hc": [
+    10
    ]
   }
  },
@@ -408,6 +486,12 @@
    ],
    "Ac": [
     24
+   ],
+   "H": [
+    17
+   ],
+   "Hc": [
+    17
    ]
   }
  },
@@ -429,6 +513,12 @@
    ],
    "Bc": [
     27
+   ],
+   "H": [
+    18
+   ],
+   "Hc": [
+    18
    ]
   }
  },
@@ -479,6 +569,12 @@
    ],
    "Bc": [
     26
+   ],
+   "H": [
+    9
+   ],
+   "Hc": [
+    9
    ]
   }
  },
@@ -523,6 +619,12 @@
    ],
    "Bc": [
     32
+   ],
+   "H": [
+    22
+   ],
+   "Hc": [
+    22
    ]
   }
  },
@@ -538,6 +640,12 @@
    ],
    "Ac": [
     32
+   ],
+   "H": [
+    23
+   ],
+   "Hc": [
+    23
    ]
   }
  },
@@ -608,7 +716,11 @@
   "year": 2025,
   "origin": "original",
   "grade_carried": 2,
-  "found_by": {}
+  "found_by": {
+   "Hc": [
+    26
+   ]
+  }
  },
  "W035": {
   "title": "AI‐Augmented Search for Systematic Reviews: A Comparative Analysis",
@@ -683,6 +795,12 @@
    ],
    "Bc": [
     12
+   ],
+   "H": [
+    5
+   ],
+   "Hc": [
+    5
    ]
   }
  },
@@ -766,6 +884,12 @@
    ],
    "Bc": [
     44
+   ],
+   "H": [
+    20
+   ],
+   "Hc": [
+    20
    ]
   }
  },
@@ -784,6 +908,12 @@
    ],
    "Bc": [
     45
+   ],
+   "H": [
+    21
+   ],
+   "Hc": [
+    21
    ]
   }
  },
@@ -801,7 +931,14 @@
     34
    ],
    "Bc": [
-    46
+    46,
+    47
+   ],
+   "H": [
+    24
+   ],
+   "Hc": [
+    24
    ]
   }
  },
@@ -832,6 +969,12 @@
    ],
    "Bc": [
     7
+   ],
+   "H": [
+    12
+   ],
+   "Hc": [
+    12
    ]
   }
  },
@@ -844,6 +987,12 @@
   "found_by": {
    "Ac": [
     40
+   ],
+   "H": [
+    13
+   ],
+   "Hc": [
+    13
    ]
   }
  },
@@ -992,16 +1141,19 @@
   }
  },
  "BOOL-N010": {
-  "title": "Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map",
-  "doi": "10.23970/ahrqepcwhitepapermachine2",
-  "year": 2025,
+  "title": "Large language models vs. conventional search in identifying delirium guidelines for a scoping review",
+  "doi": "10.1186/s12874-026-02941-x",
+  "year": 2026,
   "origin": "new",
   "grade_carried": null,
-  "abstract": "Introduction. Tools that leverage machine learning, a subset of artificial intelligence, are becoming increasingly important for conducting evidence synthesis as the volume and complexity of primary literature expands exponentially. In response, we have created a living rapid review and evidence map...",
-  "abstract_source": "Sol pool works.json",
+  "abstract": "",
+  "abstract_source": null,
   "found_by": {
-   "Bc": [
-    47
+   "H": [
+    25
+   ],
+   "Hc": [
+    25
    ]
   }
  }
