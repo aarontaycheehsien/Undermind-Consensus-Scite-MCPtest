@@ -1,7 +1,9 @@
 # Protocol (draft): deep research agents against published reviews' included studies, Arm B
 
-Status: **DRAFT, revision 2, not frozen.** Revision 1 written 2026-12-11; revision 2 the same
-day, after an external review (changes in section 17). Nothing in sections 3 to 13 has been run.
+Status: **FROZEN FOR SELECTION** (revision 3, 2026-12-11). The investigator confirmed the
+defaults Q1, Q2, Q4, Q6, Q8 and Q9 and approved the budget (Q7) on 2026-12-11. No candidate had
+been screened and no search run when this revision was pushed. Revisions 1 and 2 (drafts) were
+written the same day; changes from revision 1 are in section 17.
 Host: Claude Code cloud session. Tools are called directly with the parameters below.
 
 This protocol keeps the services, settings and safeguards of the four December 2026 deep research
@@ -25,9 +27,9 @@ The investigator asked Claude to settle these three. The reasons are given.
 | Q5 | Human adjudication | **The investigator judges every non-gold item in the top 10 of every run**, blind to service and run (about 200 to 350 items). Ranks 11 to 20 are judged by Claude, with a 50-item random sample also judged by the investigator to report agreement. Reason: precision at 10 then rests on human judgement throughout, at about half the workload of a full top-20 check. |
 | Q10 | Storage of answer files | **A private GitHub repository** in the investigator's account, created at the start of gold extraction. It holds the gold standards and every raw response that contains them until all runs finish. Only their SHA-256 hashes go to the public repository before the runs. Reason: durable, versioned and reachable from cloud sessions, unlike this temporary container. The public repository is public (checked 2026-12-11). |
 
-### To confirm at the first freeze
+### Confirmed at the first freeze
 
-These defaults stand unless the investigator changes them.
+Confirmed by the investigator on 2026-12-11, with the budget (Q7) approved.
 
 | ID | Decision | Default |
 |---|---|---|
@@ -35,7 +37,7 @@ These defaults stand unless the investigator changes them.
 | Q2 | Sampling frame | OpenAlex, Library and Information Sciences subfield, open access (section 3) |
 | Q4 | Checks by the investigator | Every brief against its review's criteria, before any gold list is read; then every gold list against its review |
 | Q6 | Undermind workspaces | A new workspace for every run (36 workspaces in the investigator's account) |
-| Q7 | Consensus budget | Approve about 48 `max` runs from the organisation's additional usage (section 12) |
+| Q7 | Consensus budget | Approved: about 48 `max` runs from the organisation's additional usage (section 12) |
 | Q8 | Conflicts | Exclude reviews the investigator wrote or knows well |
 | Q9 | Full texts | Open-access reviews only; paywalled ones only if the investigator supplies the PDF |
 

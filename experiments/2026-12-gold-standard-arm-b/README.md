@@ -1,7 +1,7 @@
 # Arm B: deep research agents against published reviews' included studies (draft)
 
-**Status: protocol draft, revision 2. No candidate has been screened and no search has been
-run.**
+**Status: protocol frozen for selection (revision 3, 2026-12-11). Selection in progress; no
+search has been run.**
 
 This arm replaces the pooled LLM judge of the four December 2026 deep research experiments
 with an external reference set: the included studies of 12 published reviews in library and
