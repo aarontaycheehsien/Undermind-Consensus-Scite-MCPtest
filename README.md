@@ -26,6 +26,7 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-llm-boolean-search-deep-research/`](experiments/2026-12-llm-boolean-search-deep-research/) | Same design on LLM-generated Boolean search strategies, with Consensus's cited-only papers pre-registered as a secondary list | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-library-wtp-deep-research/`](experiments/2026-12-library-wtp-deep-research/) | Same design on users' willingness to pay for academic library services, a library-science topic outside AI | Claude Code, Claude Opus 5.5 |
 | [`experiments/2026-12-openalex-sr-deep-research/`](experiments/2026-12-openalex-sr-deep-research/) | Same design on whether OpenAlex alone can serve systematic-review searching | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-cross-experiment-comparison/`](experiments/2026-12-cross-experiment-comparison/) | Post hoc: precision, relative recall and nDCG at 5, 10, 20, 30, 50 and full length across the four deep research experiments | |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
 Each folder's README explains its files and how to rebuild its figures. The scripts need only
