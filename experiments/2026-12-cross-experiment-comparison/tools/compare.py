@@ -81,6 +81,7 @@ def metrics(seq, grades, k):
 def main():
     OUT.mkdir(exist_ok=True)
     rows = []
+    matched = {}
     for topic, folder in EXPS:
         d = ROOT / "experiments" / folder
         works, grades, lists = load(d)
@@ -88,14 +89,18 @@ def main():
         if "D2c" not in lists:
             lists["D2c"], g2 = screening_d2c(d, works, grades)
             sets["D2c"] = g2
+        match_t = min(len(lists["D1"]), len(lists["D2"]))   # shorter of Undermind and the Consensus table
+        match_c = min(len(lists["D1"]), len(lists["D2c"]))  # shorter of Undermind and table + cited-only
+        matched[topic] = (match_t, match_c)
         for run in ("D1", "D2", "D2c"):
             g = sets.get(run, grades)
             seq = lists[run]
             R = sum(1 for v in g.values() if v == 2)
-            for k in sorted(set(CUTS + [len(seq)])):
+            for k in sorted(set(CUTS + [len(seq), match_t, match_c])):
                 p, r, n, rel = metrics(seq, g, k)
                 rows.append({"topic": topic, "run": run, "service": RUNLABEL[run], "list_length": len(seq),
                              "relevant_in_pool": R, "k": k, "k_label": "full" if k == len(seq) else str(k),
+                             "matched_depth": ("table" if k == match_t else "") + ("+cited" if k == match_c else ""),
                              "P": round(p, 4), "R": round(r, 4), "nDCG": round(n, 4), "relevant_in_top_k": rel})
     with open(OUT / "metrics.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
@@ -125,6 +130,19 @@ def main():
                 cells = [f"{get[(topic, run, k)][key]:.2f}" for k in CUTS]
                 md.append(f"| {topic} | {RUNLABEL[run]} | {f['list_length']} | " + " | ".join(cells) + f" | {f[key]:.2f} |")
         md.append("")
+    md += ["## Matched depth", "",
+           "Each topic is also cut at the length of the shorter list, so both services are scored on the same",
+           "number of positions and neither is penalised for empty places. *Undermind vs table*: k = the shorter",
+           "of Undermind's list and Consensus's ranked table. *Undermind vs table + cited-only*: k = the shorter",
+           "of Undermind's list and the Consensus table plus cited-only papers.", "",
+           "| Topic | Comparison | k | Run | P@k | R@k | nDCG@k | Relevant in top k |", "|---|---|---|---|---|---|---|---|"]
+    for topic, _ in EXPS:
+        mt, mc = matched[topic]
+        for label, k, runs in (("Undermind vs table", mt, ("D1", "D2")), ("Undermind vs table + cited-only", mc, ("D1", "D2c"))):
+            for run in runs:
+                r = get[(topic, run, k)]
+                md.append(f"| {topic} | {label} | {k} | {RUNLABEL[run]} | {r['P']:.2f} | {r['R']:.2f} | {r['nDCG']:.3f} | {r['relevant_in_top_k']} |")
+    md.append("")
     md += ["## Summary", "", "| Topic | Relevant in pool | Undermind found | Consensus table found | Table + cited-only found |",
            "|---|---|---|---|---|"]
     for topic, _ in EXPS:

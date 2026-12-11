@@ -68,6 +68,32 @@ not across topics.
 | OpenAlex for SRs | Consensus table | 20 | 1.00 | 1.00 | 1.00 | 0.88 | 0.88 | 1.00 |
 | OpenAlex for SRs | Consensus table + cited-only | 29 | 1.00 | 1.00 | 1.00 | 0.99 | 0.99 | 1.00 |
 
+## Matched depth
+
+Each topic is also cut at the length of the shorter list, so both services are scored on the same
+number of positions and neither is penalised for empty places. *Undermind vs table*: k = the shorter
+of Undermind's list and Consensus's ranked table. *Undermind vs table + cited-only*: k = the shorter
+of Undermind's list and the Consensus table plus cited-only papers.
+
+| Topic | Comparison | k | Run | P@k | R@k | nDCG@k | Relevant in top k |
+|---|---|---|---|---|---|---|---|
+| Screening | Undermind vs table | 30 | Undermind | 1.00 | 0.19 | 1.000 | 30 |
+| Screening | Undermind vs table | 30 | Consensus table | 1.00 | 0.19 | 1.000 | 30 |
+| Screening | Undermind vs table + cited-only | 45 | Undermind | 1.00 | 0.29 | 1.000 | 45 |
+| Screening | Undermind vs table + cited-only | 45 | Consensus table + cited-only | 0.93 | 0.27 | 0.958 | 42 |
+| Boolean search | Undermind vs table | 35 | Undermind | 0.89 | 0.69 | 0.939 | 31 |
+| Boolean search | Undermind vs table | 35 | Consensus table | 0.91 | 0.71 | 0.941 | 32 |
+| Boolean search | Undermind vs table + cited-only | 40 | Undermind | 0.88 | 0.78 | 0.933 | 35 |
+| Boolean search | Undermind vs table + cited-only | 40 | Consensus table + cited-only | 0.93 | 0.82 | 0.946 | 37 |
+| Library WTP | Undermind vs table | 29 | Undermind | 0.83 | 0.86 | 0.910 | 24 |
+| Library WTP | Undermind vs table | 29 | Consensus table | 0.76 | 0.79 | 0.864 | 22 |
+| Library WTP | Undermind vs table + cited-only | 29 | Undermind | 0.83 | 0.86 | 0.910 | 24 |
+| Library WTP | Undermind vs table + cited-only | 29 | Consensus table + cited-only | 0.76 | 0.79 | 0.864 | 22 |
+| OpenAlex for SRs | Undermind vs table | 10 | Undermind | 0.70 | 0.78 | 0.905 | 7 |
+| OpenAlex for SRs | Undermind vs table | 10 | Consensus table | 0.90 | 1.00 | 0.998 | 9 |
+| OpenAlex for SRs | Undermind vs table + cited-only | 10 | Undermind | 0.70 | 0.78 | 0.905 | 7 |
+| OpenAlex for SRs | Undermind vs table + cited-only | 10 | Consensus table + cited-only | 0.90 | 1.00 | 0.998 | 9 |
+
 ## Summary
 
 | Topic | Relevant in pool | Undermind found | Consensus table found | Table + cited-only found |
