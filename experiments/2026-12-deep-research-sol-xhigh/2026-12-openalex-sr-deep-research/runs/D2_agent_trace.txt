@@ -1,0 +1,135 @@
+- I’ll look for empirical evaluations and qualifying reviews, then rank the relevant papers and summarize what they imply for using OpenAlex alone.
+- I'll search broadly for retrieval benchmarks, database comparisons, record-quality evaluations, and systematic syntheses about OpenAlex.
+- Searched "OpenAlex systematic reviews search study identification empirical evaluation"
+- Searched "OpenAlex coverage included studies published systematic reviews recall"
+- Searched "OpenAlex systematic review retrieval sensitivity benchmark"
+- Searched "OpenAlex scoping review search evaluation coverage"
+- Searched "OpenAlex rapid reviews evidence synthesis literature searching"
+- Searched "OpenAlex meta-analysis included studies retrieval coverage"
+- Searched "OpenAlex PubMed MEDLINE systematic review search comparison"
+- Searched "OpenAlex Embase evidence synthesis retrieval comparison"
+- Searched "OpenAlex Scopus Web of Science systematic reviews database comparison"
+- Searched "OpenAlex abstract completeness systematic review searching"
+- Searched "OpenAlex reference completeness citation searching evidence synthesis"
+- Searched "OpenAlex metadata indexing completeness evidence synthesis search"
+- Searched "OpenAlex systematic review of bibliographic database evaluations"
+- Searched "OpenAlex scoping review bibliographic search evaluation"
+- Searched "OpenAlex evidence synthesis searching database evaluation recall precision"
+- Searched "OpenAlex sole bibliographic source systematic literature reviews"
+- I'll screen the search results broadly before choosing the most informative studies to read.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Several direct benchmarks emerged. I'll read accessible evaluations and check borderline studies rather than counting general bibliometric audits.
+- Read 5 papers (full text)
+- Read 1 paper (full text)
+- Backward citation search on 3 papers (50 papers)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The studies distinguish database coverage from actual search recall. I'll follow their citation networks and search for overlooked evaluations and reviews.
+- Forward citation search on 5 papers (50 papers)
+- Searched "OpenAlex automated citation searching systematic review recall evaluation"
+- Searched "OpenAlex living guideline surveillance coverage included trials"
+- Searched "OpenAlex systematic map Boolean search recall validation"
+- Searched "OpenAlex abstract availability evidence synthesis empirical"
+- Searched "OpenAlex indexing metadata systematic review search completeness evaluation"
+- Searched "OpenAlex systematic scoping review search systems empirical evaluations"
+- Searched "OpenAlex evidence synthesis database evaluations systematic review meta-analysis"
+- Searched "OpenAlex semantic search systematic reviews benchmark"
+- Graded 20 papers
+- I'll examine the expanded results, prioritizing studies linked to the direct evaluations and checking whether any systematic synthesis qualifies.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- New studies concern guideline surveillance and trial-publication linking. I'll verify their results and look deeper for direct search benchmarks.
+- Read 4 papers (full text)
+- Searched "OpenAlex coverage included studies published systematic reviews recall" (page 2)
+- Searched "OpenAlex systematic reviews search study identification empirical evaluation" (page 2)
+- Searched "OpenAlex automated citation searching systematic review recall evaluation" (page 2)
+- Found papers sharing references (50 papers)
+- The surveillance results are promising but not exhaustive. I'll screen deeper results and verify whether broader database reviews meet the requested scope.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 1 paper (full text)
+- I'll check additional citation-search evaluations and inspect record-quality studies for an explicit evidence-synthesis application.
+- Read 5 papers (full text)
+- Graded 7 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Most general metadata audits fall outside the requested scope. I'll focus on trial linking, forward snowballing, and reviews of search evaluations.
+- Searched "OpenAlex clinical trial registry NCT publication identification evaluation"
+- Searched "OpenAlex forward snowballing systematic literature review comparative study"
+- Searched "OpenAlex citation expansion literature landscaping retrieval benchmark"
+- Searched "OpenAlex bibliographic source evidence synthesis systematic review evaluations review"
+- Searched "OpenAlex database applications capabilities limitations systematic review search evaluation"
+- Searched "OpenAlex systematic reviews search filters metadata abstracts completeness validation"
+- Looked up "Enhancing forward snowballing in systematic reviews using open tools"
+- Forward citation search on 4 papers (6 papers)
+- Graded 20 papers
+- Graded 20 papers
+- I'll screen the focused searches and verify tool papers and methodological reviews that might contain otherwise hidden OpenAlex evaluations.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 4 papers (full text)
+- The focused searches mostly repeat known studies or find ineligible papers. I'll finish screening candidates and check nearby work for missed evaluations.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 1 paper (full text)
+- Found co-cited papers (50 papers)
+- The eligible evidence remains a small set. I'll screen the remaining candidates and citation neighbours before judging whether more studies are available.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Recent screening found no new eligible studies. I'll finish the remaining records and check nonclinical and rapid-review applications specifically.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Searched "OpenAlex environmental systematic map coverage search recall"
+- Searched "OpenAlex education social sciences systematic review database retrieval evaluation"
+- Searched "OpenAlex rapid review scoping review search sensitivity empirical"
+- Searched "OpenAlex study identification systematic review abstracts references search limitations benchmark"
+- The final context-specific searches add few new candidates. I'll screen them and the remaining records to check for overlooked eligible papers.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll finish screening and check contextual papers for citations and details of the central studies whose full texts were unavailable.
+- Read 2 papers (full text)
+- I'll verify the remaining plausible review and tool-comparison papers before finalizing the eligible set.
+- Read 3 papers (full text)
+- Full-text checking uncovered a qualifying preprint-search comparison missed by abstract screening. I'll check the last plausible hidden evaluations.
+- Read 2 papers (full text)
+- I'll hand back the evaluated papers, distinguishing direct benchmarks from narrower workflows and flagging duplicate reports and access limitations.
+- I’ll report the qualifying studies without padding the list, distinguish different measures of retrieval, and treat the trial-linkage preprint and journal article as one study.
+- Read 11 papers (abstracts)
+Papers: 234,373,275 retrieved, 1,257 eligible, 11 included in the analysis.

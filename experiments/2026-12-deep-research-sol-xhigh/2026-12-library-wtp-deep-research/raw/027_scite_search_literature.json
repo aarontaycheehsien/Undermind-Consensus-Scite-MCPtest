@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-11T06:02:01.774Z",
+  "completed_at": "2026-12-11T06:02:03.357Z",
+  "tool": "scite_search_literature",
+  "arguments": {
+    "titles": [
+      "Economics of Information Resource Utilization: Applied Research in the Academic Community.",
+      "The Role of the Academic Library in Facilitating Research: Perceptions of Postgraduate Students",
+      "O impacto das fontes electrónicas de informação no ensino superior em Portugal: uma contribuição para a sua análise no contexto das bibliotecas",
+      "Assessing the economic value of academic libraries: a case study in the University of Lisbon",
+      "Evaluation ex-ante du service offert par le RFId à la bibliothèque"
+    ],
+    "limit": 5
+  },
+  "response_text": "{\"partial\":false,\"count\":0,\"query\":\"\",\"limit\":5,\"offset\":0,\"hint\":\"To get full details for a paper, call this tool again with its DOI in the `dois` parameter. Use `term` to search within the paper.\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"partial\": false,\n  \"count\": 0,\n  \"query\": \"\",\n  \"limit\": 5,\n  \"offset\": 0,\n  \"hint\": \"To get full details for a paper, call this tool again with its DOI in the `dois` parameter. Use `term` to search within the paper.\"\n}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

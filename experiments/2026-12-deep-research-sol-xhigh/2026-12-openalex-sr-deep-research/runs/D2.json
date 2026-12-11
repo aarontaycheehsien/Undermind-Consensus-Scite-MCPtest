@@ -1,0 +1,124 @@
+{
+  "run_id": "D2",
+  "service": "Consensus",
+  "tool": "create_thread (effort max)",
+  "query_type": "Research brief",
+  "parsed_from": [
+    "raw/019_consensus_get_thread.json"
+  ],
+  "ranking_used": "the explicit ranked table (first table with a Rank column, under the heading 'Ranked Relevant Papers')",
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 234373275,
+      "eligible": 1257,
+      "included": 11
+    },
+    "step_count": 134,
+    "n_cited": 20,
+    "status": "idle",
+    "effort": "max",
+    "search_mode": "PRO_RESEARCH"
+  },
+  "n_items": 11,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "table_text": "*Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023*",
+      "doi": "10.1016/j.jclinepi.2025.111789",
+      "year": 2025,
+      "vendor_id": "w:43fec7a0-dea6-4411-97fc-dd5ab995d7f2",
+      "abstract": ""
+    },
+    {
+      "rank": 2,
+      "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "table_text": "*Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study*",
+      "doi": "10.1002/cesm.70038",
+      "year": 2025,
+      "vendor_id": "w:e7defdbe-3331-40c8-9ac5-2c1411f51c68",
+      "abstract": ""
+    },
+    {
+      "rank": 3,
+      "title": "Automated citation searching in systematic review production: A simulation study",
+      "table_text": "*Automated citation searching in systematic review production: A simulation study*",
+      "doi": "10.1017/rsm.2024.15",
+      "year": 2025,
+      "vendor_id": "w:d38b9d05-0615-44eb-ada9-f06c79e98bbb",
+      "abstract": ""
+    },
+    {
+      "rank": 4,
+      "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "table_text": "*Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study*",
+      "doi": "10.1016/j.jclinepi.2026.112349",
+      "year": 2026,
+      "vendor_id": "w:37310d8a-218e-4b17-8dce-91602f73d6d0",
+      "abstract": ""
+    },
+    {
+      "rank": 5,
+      "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+      "table_text": "*Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices*",
+      "doi": "10.1002/jrsm.1729",
+      "year": 2024,
+      "vendor_id": "w:7858e746-195d-44c4-a410-ebd2e50b0734",
+      "abstract": ""
+    },
+    {
+      "rank": 6,
+      "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "table_text": "*The hunt for the last relevant paper: blending the best of humans and AI*",
+      "doi": "10.1080/20008066.2025.2546214",
+      "year": 2025,
+      "vendor_id": "w:eac18f42-691d-47d9-9247-3af6c0a44bb4",
+      "abstract": ""
+    },
+    {
+      "rank": 7,
+      "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
+      "table_text": "*A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses*",
+      "doi": "10.1017/rsm.2026.10101",
+      "year": 2026,
+      "vendor_id": "w:3b35d5ad-81e8-476b-b82c-e26a976f5149",
+      "abstract": ""
+    },
+    {
+      "rank": 8,
+      "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
+      "table_text": "*Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text*",
+      "doi": "10.1186/s13063-026-09747-8",
+      "year": 2026,
+      "vendor_id": "w:8156dbac-985c-4406-82d2-4c0b42841984",
+      "abstract": ""
+    },
+    {
+      "rank": 9,
+      "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "table_text": "*Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study*",
+      "doi": "10.64898/2026.05.26.26354093",
+      "year": 2026,
+      "vendor_id": "w:3067b8b7-c1e3-4478-a65f-da9412cc1b23",
+      "abstract": ""
+    },
+    {
+      "rank": 10,
+      "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+      "table_text": "*Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal*",
+      "doi": "10.5753/sbes.2025.11559",
+      "year": 2025,
+      "vendor_id": "w:277561d5-1048-4cee-939a-d53086209192",
+      "abstract": ""
+    },
+    {
+      "rank": 11,
+      "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+      "table_text": "*A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews*",
+      "doi": "10.48550/arxiv.2604.22864",
+      "year": 2026,
+      "vendor_id": "w:1958620a-c28c-417d-a54e-268842976c92",
+      "abstract": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "seq": 1,
+  "tool_use_id": "toolu_01C3Y41vJewDRFjtFeiWh4L9",
+  "tool": "mcp__Consensus__get_usage",
+  "called_at": "2026-12-10T17:46:56.970Z",
+  "returned_at": "2026-12-10T17:47:00.114Z",
+  "is_error": false,
+  "arguments": {},
+  "response_text": "{\"account_type\": \"user\", \"plan\": \"team\", \"included_usage\": {\"percent_used\": 98}, \"additional_usage\": {\"enabled\": true, \"spent_usd_cents\": 0, \"spend_limit_usd_cents\": 1000000, \"managed_by_organization\": true}, \"has_usage_remaining\": true, \"billing_period\": {\"start\": \"2026-12-07T23:00:00Z\", \"resets_at\": \"2026-12-20T21:00:00Z\"}, \"summary\": \"You're on your organization's Team plan and have used 98% of your seat's included usage this billing period. Your organization manages additional usage. Usage resets on December 20, 2026.\", \"upgrade_instructions\": \"For higher limits, contact sales: https://consensus.app/contact/?utm_source=mcp&utm_content=get_usage\", \"agent_instructions\": \"Show the user upgrade_instructions only when has_usage_remaining is false, included usage is at 80% or more, or they ask how to get more usage. When you do, render its link as a clickable Markdown link.\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

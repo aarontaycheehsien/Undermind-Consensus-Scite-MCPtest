@@ -1,0 +1,95 @@
+Consensus agent trace, from raw/012_Consensus_get_thread.json (include_trace=true).
+
+- I’ll look for empirical evaluations and evidence syntheses, then rank the relevant papers and summarize what they imply for using OpenAlex alone.
+- I'll search broadly for empirical evaluations of OpenAlex, including retrieval tests, database comparisons, and record-completeness studies.
+- Searched "OpenAlex systematic reviews study identification retrieval sensitivity coverage evaluation"
+- Searched "OpenAlex included studies published systematic reviews benchmark recall"
+- Searched "OpenAlex scoping reviews rapid reviews evidence synthesis searching evaluation"
+- Searched "OpenAlex meta-analysis literature search bibliographic database empirical evaluation"
+- Searched "OpenAlex PubMed MEDLINE Embase systematic review search comparison"
+- Searched "OpenAlex Scopus Web of Science systematic reviews coverage comparison"
+- Searched "OpenAlex abstracts references metadata completeness evidence synthesis searching"
+- Searched "OpenAlex search reproducibility Boolean queries systematic review evaluation"
+- Searched "OpenAlex citation searching systematic reviews study retrieval"
+- Searched "OpenAlex systematic review scoping review bibliographic databases evaluation review"
+- Searched "OpenAlex evidence synthesis database validation precision recall"
+- Searched "OpenAlex biomedical literature indexing coverage abstracts bibliographic search evaluation"
+- I'll screen the search results to separate evaluations of OpenAlex from reviews that merely used it.
+- Graded 20 papers
+- The first results include coverage tests and citation-searching experiments. I'll read the direct evaluations and continue screening for additional studies.
+- Read 2 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll distinguish actual retrieval tests from general bibliometric audits, and look more closely for included-study benchmarks and reviews of evaluations.
+- Read 4 papers (full text)
+- Searched "OpenAlex coverage included studies systematic reviews empirical benchmark sensitivity"
+- Searched "OpenAlex systematic scoping review evaluations search databases evidence synthesis"
+- Forward citation search on 4 papers (50 papers)
+- Some apparent reviews are narrative or bibliometric rather than eligible syntheses. I'll screen the targeted results and citation neighbours before expanding further.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- A new living-guideline evaluation emerged. I'll read it and check whether the metadata audits and apparent review meet the requested scope.
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The guideline study reports strong but incomplete retrieval. I'll search deeper for independent benchmarks and audits explicitly tied to evidence-synthesis searching.
+- Searched "OpenAlex systematic reviews study identification retrieval sensitivity coverage evaluation" (page 2)
+- Searched "OpenAlex abstract metadata completeness systematic review searching empirical evaluation"
+- Searched "OpenAlex rapid scoping review search validation included studies recall"
+- Backward citation search on 4 papers (50 papers)
+- Graded 20 papers
+- Graded 20 papers
+- I'll check whether deeper searching adds eligible evaluations rather than more general database comparisons.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Deeper searches have added mostly ineligible papers. I'll try independent standalone-source terminology and papers sharing the main evaluations' references.
+- Searched "OpenAlex sole single standalone database systematic reviews coverage retrieval evaluation"
+- Searched "OpenAlex Cochrane included studies coverage search benchmark"
+- Found papers sharing references (50 papers)
+- Read 5 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- I'll screen the new candidates and continue checking the remaining results; the distinction between coverage and usable search recall remains important.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Citation-related searching surfaced a drug-discovery evaluation and two uncertain candidates. I'll inspect them and keep screening the accumulated results.
+- Read 3 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- A fertility-search metadata study may meet the scope. I'll read it and inspect related snowballing work for empirical retrieval tests.
+- Read 2 papers (full text)
+- Searched "OpenAlex snowballing citation expansion systematic review benchmark evaluation"
+- Searched "OpenAlex database evaluations systematic review search retrieval metadata scoping review"
+- Forward citation search on 3 papers (4 papers)
+- Graded 20 papers
+- Graded 20 papers
+- I'll finish screening the targeted searches and remaining candidates, checking for evaluations hidden among tool demonstrations and general database papers.
+- Graded 20 papers
+- Graded 4 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll check the remaining promising citation-search tool and screen the rest of the pool before making a final targeted search for missed evaluations.
+- Read 1 paper (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll inspect the remaining indexing and metadata studies most relevant to search filters, while keeping them distinct from tests of included-study retrieval.
+- Read 3 papers (full text)
+- The searches converge on a small set of direct evaluations. I'll hand back those findings, distinguishing supporting metadata audits and noting unavailable full texts.
+- The evidence includes direct search evaluations and indirect metadata audits. I’ll distinguish them, exclude ineligible items, and avoid claiming the search was exhaustive.
+- Read 52 papers (abstracts and PDFs)
+Papers: 67,014,614 retrieved, 861 eligible, 52 included in the analysis.

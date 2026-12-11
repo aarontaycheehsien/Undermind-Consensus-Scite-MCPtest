@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T06:16:33.376Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.26180/26785558?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W6927092646",
+    "doi": "10.26180/26785558",
+    "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
+    "year": 2024,
+    "abstract": "Citation searching involves looking through the reference section of an article (Backward citation) and also all papers that have cited the starting article (Forward citation) as a means to obtain potentially relevant articles for a given research question or evidence synthesis task. This is also known as snowballing. This app aims to facilitate that to a non-technical audience. Under the hood we are querying the Semantic Scholar Application Programming Interface, which holds a database of over 200 million papers, from a range of sources, including PubMed, Preprint servers, and Microsoft Academic Graph. We recently added support for OpenAlex as well which has comparable coverage. This is part of a doctoral project investigating how to incorporate AI and automation into evidence synthesis, and work is underway in empirically investigating best practice in utilising automated citation searching during evidence retrieval."
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}

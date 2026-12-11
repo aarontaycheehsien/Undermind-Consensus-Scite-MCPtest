@@ -1,0 +1,475 @@
+{
+  "W001": {
+    "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+    "year": 2025,
+    "doi": "10.1002/cesm.70038",
+    "member_records": [
+      {
+        "key": "10.1002/cesm.70038",
+        "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study"
+      }
+    ],
+    "abstract": "Open access scholarly resources have potential to simplify the literature search process, support more equitable access to research knowledge, and reduce biases from lack of access to relevant literature. OpenAlex is the world's largest open access database of academic research. However, it is not known whether OpenAlex is suitable for comprehensively identifying research for systematic reviews. We present an approach to measure the utility of OpenAlex as part of undertaking a systematic review, and present findings in the context of undertaking a systematic map on the implementation of diabetic eye screening. Procedures were developed to investigate OpenAlex's content coverage and capture, focusing on: (1) availability of relevant research records; (2) retrieval of relevant records from a Boolean search of OpenAlex (3) retrieval of relevant records from combining a PubMed Boolean search with a citations and related‐items search of OpenAlex, and (4) efficient estimation of relevant records not identified elsewhere. The searches were conducted in July 2024 and repeated in March 2025 following removal of certain closed access abstracts from the OpenAlex data set. The original systematic review searches yielded 131 relevant records and 128 (98%) of these are present in OpenAlex. OpenAlex Boolean searches retrieved 126 (96%) of the 131 records, and partial screening yielded two relevant records not previously known to the review team. Retrieval was reduced to 123 (94%) when the searches were repeated in March 2025. However, the volume of records from the OpenAlex Boolean search was considerably greater than assessed for the original systematic map. Combining a Boolean search from PubMed and OpenAlex network graph searches yielded 93% recall. It is feasible and useful to investigate the use of OpenAlex as a key information resource for health topics. This approach can be modified to investigate OpenAlex for other systematic reviews. However, the volume of records obtained from searches is larger than that obtained from conventional sources, something that could be reduced using machine learning. Further investigations are needed, and our approach replicated in other reviews.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        1
+      ],
+      "D2": [
+        2
+      ],
+      "D2c": [
+        2
+      ]
+    }
+  },
+  "W002": {
+    "title": "Assessing the Coverage of PubMed, Embase, OpenAlex and Semantic Scholar for Automated Single Database Searches in Living Guideline Evidence Surveillance: A Case Study of the International PCOS Guidelines 2023.",
+    "year": 2025,
+    "doi": "10.1016/j.jclinepi.2025.111789",
+    "member_records": [
+      {
+        "key": "10.1016/j.jclinepi.2025.111789",
+        "title": "Assessing the Coverage of PubMed, Embase, OpenAlex and Semantic Scholar for Automated Single Database Searches in Living Guideline Evidence Surveillance: A Case Study of the International PCOS Guidelines 2023."
+      }
+    ],
+    "abstract": "BACKGROUND Living guideline maintenance is underpinned by manual approaches towards evidence retrieval, limiting long term sustainability. Our study aimed to evaluate the feasibility of using only PubMed, Embase, OpenAlex or Semantic Scholar in automatically retrieving articles that were included in a high-quality international guideline - the 2023 International Polycystic Ovary Syndrome (PCOS) Guidelines. METHODS The digital object identifiers (DOIs) and PubMed ID (PMIDs) of articles included after full text screening in the 2023 International PCOS Guidelines were extracted. These IDs were used to automatically retrieve article metadata from all tested databases. A title only search was then conducted on articles that were not initially retrievable. The extent of coverage, and overlap of coverage, was determined for each database. An exploratory analysis of the risk of bias of articles that were unretrievable was then conducted for each database. RESULTS OpenAlex had the best coverage (98.6%), followed by Semantic Scholar (98.3%), Embase (96.8%) and PubMed (93.0%). However, 90.5% of all articles were retrievable from all four databases. All articles that were not retrievable from OpenAlex and Semantic Scholar were either assessed as medium or high risk of bias. In contrast, both Embase and PubMed missed articles that were of high quality (low risk of bias). CONCLUSION OpenAlex should be considered as a single source for automated evidence retrieval in living guideline development, due to high coverage, and low risk of missing high-quality articles. These insights are being leveraged as part of transitioning the 2023 International PCOS Guidelines towards a living format.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        2
+      ],
+      "D2": [
+        1
+      ],
+      "D2c": [
+        1
+      ]
+    }
+  },
+  "W003": {
+    "title": "Automated evidence surveillance with AI-enabled pre-ranking with cutoff in living guideline maintenance: a simulation study.",
+    "year": 2026,
+    "doi": "10.1016/j.jclinepi.2026.112349",
+    "member_records": [
+      {
+        "key": "10.1016/j.jclinepi.2026.112349",
+        "title": "Automated evidence surveillance with AI-enabled pre-ranking with cutoff in living guideline maintenance: a simulation study."
+      }
+    ],
+    "abstract": "OBJECTIVES Living guidelines are an emerging approach to ensure timely synthesis of the research evidence. However, pragmatic methods for maintenance are needed to ensure sustainability. Our study aimed to simulate and evaluate the performance and efficiency of various single database evidence retrieval workflows augmented by AI-enabled pre-ranking with cutoff for living guideline development and maintenance. METHODS A retrospective simulation study was conducted using data from the 2023 International Polycystic Ovary Syndrome Guidelines. Simulations were run across four databases (Medline, Embase, PubMed and OpenAlex) to identify the peer-reviewed articles included in the guidelines. Workflows were evaluated at the guideline (all articles) and topic level. Single database topic-specific searches were compared against single database overarching searches. The performance of overarching searches with AI-enabled pre-ranking with cutoff at guideline and topic level was also evaluated. Metrics included recall, precision, F score, number of articles needed to screen per relevant study (NNR) and overall screening workload. RESULTS Across 38 eligible topics (854 articles), overarching searches outperformed topic-specific searches at guideline level for both recall (92% to 96% versus 76% to 89%) and efficiency, reducing overall screening workload by 63% to 70%, and requiring teams to screen 28 to 48 articles per relevant study versus 76 to 160 between comparable databases (Embase, Medline). At individual topic level, topic-specific searches were more efficient than overarching searches integrated with topic-specific rankings. However, topic-specific searches had significantly lower recall (p<0.01) in comparison. AI-enabled ranking provided only marginal efficiency gains at guideline level (3% to 21% NNR reduction) compared to topic level (85% to 95% NNR reduction). Lastly, performance of automated article retrieval via PubMed API was equivalent to manual retrieval via Ovid Medline. CONCLUSION Single database overarching searches outperform single database topic-specific searches and should be considered during guideline maintenance when most of the guideline needs updating. While topic-specific searches may be more efficient in instances where only a few areas need to be updated, using a single database approach may result in lower recall. single database overarching searches integrated with topic-specific rankings can be considered in such cases.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        3
+      ],
+      "D2": [
+        4
+      ],
+      "D2c": [
+        4
+      ]
+    }
+  },
+  "W004": {
+    "title": "Automated citation searching in systematic review production: A simulation study",
+    "year": 2025,
+    "doi": "10.1017/rsm.2024.15",
+    "member_records": [
+      {
+        "key": "10.1017/rsm.2024.15",
+        "title": "Automated citation searching in systematic review production: A simulation study"
+      }
+    ],
+    "abstract": "Bibliographic aggregators like OpenAlex and Semantic Scholar offer scope for automated citation searching within systematic review production, promising increased efficiency. This study aimed to evaluate the performance of automated citation searching compared to standard search strategies and examine factors that influence performance. Automated citation searching was simulated on 27 systematic reviews across the OpenAlex and Semantic Scholar databases, across three study areas (health, environmental management and social policy). Performance, measured by recall (proportion of relevant articles identified), precision (proportion of relevant articles identified from all articles identified), and F1–F3 scores (weighted average of recall and precision), was compared to the performance of search strategies originally employed by each systematic review. The associations between systematic review study area, number of included articles, number of seed articles, seed article type, study type inclusion criteria, API choice, and performance was analyzed. Automated citation searching outperformed the reference standard in terms of precision (p < 0.05) and F1 score (p < 0.05) but failed to outperform in terms of recall (p < 0.05) and F3 score (p < 0.05). Study area influenced the performance of automated citation searching, with performance being higher within the field of environmental management compared to social policy. Automated citation searching is best used as a supplementary search strategy in systematic review production where recall is more important that precision, due to inferior recall and F3 score. However, observed outperformance in terms of F1 score and precision suggests that automated citation searching could be helpful in contexts where precision is as important as recall.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        4
+      ],
+      "D2": [
+        3
+      ],
+      "D2c": [
+        3
+      ]
+    }
+  },
+  "W005": {
+    "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+    "year": 2024,
+    "doi": "10.1002/jrsm.1729",
+    "member_records": [
+      {
+        "key": "10.1002/jrsm.1729",
+        "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices"
+      }
+    ],
+    "abstract": "Citation indices providing information on backward citation (BWC) and forward citation (FWC) links are essential for literature discovery, bibliographic analysis, and knowledge synthesis, especially when language barriers impede document identification. However, the suitability of citation indices varies. While some have been analyzed, the majority, whether new or established, lack comprehensive evaluation. Therefore, this study evaluates the citation coverage of the citation indices of 59 databases, encompassing the widely used Google Scholar, Scopus, and Web of Science alongside many others never previously analyzed, such as the emerging Lens, Scite, Dimensions, and OpenAlex or the subject‐specific PubMed and JSTOR. Through a comprehensive analysis using 259 journal articles from across disciplines, this research aims to guide scholars in selecting indices with broader document coverage and more accurate and comprehensive backward and forward citation links. Key findings highlight Google Scholar, ResearchGate, Semantic Scholar, and Lens as leading options for FWC searching, with Lens providing superior download capabilities. For BWC searching, the Web of Science Core Collection can be recommended over Scopus for accuracy. BWC information from publisher databases such as IEEE Xplore or ScienceDirect was generally found to be the most accurate, yet only available for a limited number of articles. The findings will help scholars conducting systematic reviews, meta‐analyses, and bibliometric analyses to select the most suitable databases for citation searching.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        5
+      ],
+      "D2": [
+        5
+      ],
+      "D2c": [
+        5
+      ]
+    }
+  },
+  "W006": {
+    "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+    "year": 2026,
+    "doi": "10.48550/arxiv.2604.22864",
+    "member_records": [
+      {
+        "key": "10.48550/arxiv.2604.22864",
+        "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews"
+      }
+    ],
+    "abstract": "Existing benchmarks for systematic reviewing remain limited either in scale or in disciplinary coverage, with some collections comprising only a modest number of topics and others focusing primarily on biomedical research. We present Webis-SR4ALL-26, a large-scale, cross-disciplinary corpus of 301,871 systematic reviews spanning all scientific fields as covered by OpenAlex. Using a multi-stage pre-processing pipeline, we link reviews to resolved OpenAlex metadata and reference lists and extract, when explicitly reported, structured method artifacts relevant to retrieval and screening. These artifacts include reported search strategies (Boolean queries or keyword lists) that we normalize into executable approximations, as well as reported inclusion and exclusion criteria. Together, these layers support cross-domain benchmarking of retrieval and screening components against review reference lists, training and evaluation of extraction methods for review artifacts, and comparative meta-science analyses of systematic review practices across disciplines and time. To demonstrate one concrete use case, we report large-scale baseline retrieval signals by executing normalized search strategies in OpenAlex and comparing retrieved sets to resolved reference lists. We release the corpus and the pre-processing pipeline, along with code used for extraction validation and the retrieval demonstration.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        6
+      ],
+      "D2": [
+        11
+      ],
+      "D2c": [
+        11
+      ]
+    }
+  },
+  "W007": {
+    "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+    "year": 2026,
+    "doi": "10.64898/2026.05.26.26354093",
+    "member_records": [
+      {
+        "key": "10.64898/2026.05.26.26354093",
+        "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study"
+      }
+    ],
+    "abstract": "Systematic Review (SR) is a prosperous study type in modern medicine and beyond. Many SR authors complement their primary database searches by supplementary techniques. Among these, citation-based techniques known as citation searching (CS) are widespread. Unranked Direct CS (UDCS) to identify directly cited and citing literature of seed references is currently most prevalent. Ranked (In)direct CS (RICS) additionally collects co-cited and co-citing literature combined with a ranking and cut-off procedure. However, RICS workflows remain non-standardized and tedious, and associated benefits unclear. This work aims to create a framework for the prospective international comparison of supplementary UDCS and RICS. To prime RICS research, we developed the open-source Co*Citation Network application and assessed parallel supplementary UDCS and RICS retrospectively in three completed SRs and prospectively in one case study. Automated RICS collected and ranked cited, citing, co-cited, and co-citing literature of seed references from OpenAlex database and applied an empirical rank cut-off to approximate the volume of UDCS results. In RICS compared to UDCS, we consistently noted higher overlap with primary database search results. Title/abstract screening in the case study showed a precision (number needed to read) of 1.8% (57) for UDCS and 2.1% (48) for RICS results. After full text screening, two additional articles were included for review, one of which was identified by UDCS and RICS, and one exclusively by UDCS. The present study indicates potential benefits of RICS for SR authors and will enable the formation of a research consortium to compare supplementary UDCS and RICS on larger scale.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        7
+      ],
+      "D2": [
+        9
+      ],
+      "D2c": [
+        9
+      ]
+    }
+  },
+  "W008": {
+    "title": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus",
+    "year": 2024,
+    "doi": "10.1007/s11192-025-05293-3",
+    "member_records": [
+      {
+        "key": "10.1007/s11192-025-05293-3",
+        "title": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus"
+      }
+    ],
+    "abstract": "OpenAlex is a promising open source of scholarly metadata, and competitor to established proprietary sources, such as the Web of Science and Scopus. As OpenAlex provides its data freely and openly, it permits researchers to perform bibliometric studies that can be reproduced in the community without licensing barriers. However, as OpenAlex is a rapidly evolving source and the data contained within is expanding and also quickly changing, the question naturally arises as to the trustworthiness of its data. In this report, we will study the reference coverage and selected metadata within each database and compare them with each other to help address this open question in bibliometrics. In our large-scale study, we demonstrate that, when restricted to a cleaned dataset of 16.8 million recent publications shared by all three databases, OpenAlex has average source reference numbers and internal coverage rates comparable to both Web of Science and Scopus. We further analyse the metadata in OpenAlex, the Web of Science and Scopus by journal, finding a similarity in the distribution of source reference counts in the Web of Science and Scopus as compared to OpenAlex. We also demonstrate that the comparison of other core metadata covered by OpenAlex shows mixed results when broken down by journal, where OpenAlex captures more ORCID identifiers, fewer abstracts and a similar number of Open Access status indicators per article when compared to both the Web of Science and Scopus.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        8
+      ]
+    }
+  },
+  "W009": {
+    "title": "Completeness degree of publication metadata in eight free-access scholarly databases",
+    "year": 2024,
+    "doi": "10.1162/qss_a_00286",
+    "member_records": [
+      {
+        "key": "10.1162/qss_a_00286",
+        "title": "Completeness degree of publication metadata in eight free-access scholarly databases"
+      }
+    ],
+    "abstract": "Abstract The main objective of this study is to compare the amount of metadata and the completeness degree of research publications in new academic databases. Using a quantitative approach, we selected a random Crossref sample of more than 115,000 records, which was then searched in seven databases (Dimensions, Google Scholar, Microsoft Academic, OpenAlex, Scilit, Semantic Scholar, and The Lens). Seven characteristics were analyzed (abstract, access, bibliographic info, document type, publication date, language, and identifiers), to observe fields that describe this information, the completeness rate of these fields, and the agreement among databases. The results show that academic search engines (Google Scholar, Microsoft Academic, and Semantic Scholar) gather less information and have a low degree of completeness. Conversely, third-party databases (Dimensions, OpenAlex, Scilit, and The Lens) have more metadata quality and a higher completeness rate. We conclude that academic search engines lack the ability to retrieve reliable descriptive data by crawling the web, and the main problem of third-party databases is the loss of information derived from integrating different sources.",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        9
+      ]
+    }
+  },
+  "W010": {
+    "title": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis",
+    "year": 2024,
+    "doi": "10.1162/qss.a.396",
+    "member_records": [
+      {
+        "key": "10.1162/qss.a.396",
+        "title": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis"
+      }
+    ],
+    "abstract": "Unlike traditional proprietary data sources such as Scopus and the Web of Science (WoS), OpenAlex emphasizes its comprehensiveness. This study analyzes OpenAlex’s coverage and metadata completeness and accuracy of African research publications. To achieve this, OpenAlex is compared with Scopus, WoS, and African Journals Online (AJOL). First, we examine the coverage of African research publications in OpenAlex relative to Scopus, WoS, and AJOL. Then, we assess and compare the availability and accuracy of metadata in OpenAlex, Scopus, and WoS. The findings indicate that OpenAlex offers the most extensive publication coverage. In terms of metadata, OpenAlex provides high coverage for publication and author information, though its coverage of affiliations, references, and funder information is comparatively lower. Metadata accuracy is similarly high for publication and author fields, while affiliation, reference, and funding information show higher rates of missing or incomplete data. Notably, the results demonstrate that both metadata availability and accuracy in OpenAlex improve significantly for publications also indexed in Scopus and WoS. These findings suggest that OpenAlex has the potential to replace proprietary data sources for certain types of analyses. However, for some metadata fields, there remains a trade-off between extensiveness and accuracy. https://www.webofscience.com/api/gateway/wos/peer-review/10.1162/QSS.a.396",
+    "evidence": "abstract",
+    "found_by": {
+      "D1": [
+        10
+      ]
+    }
+  },
+  "W011": {
+    "title": "Citation counts and inclusion of references in seven free-access scholarly databases: A comparative analysis",
+    "year": 2025,
+    "doi": "10.1016/j.joi.2024.101618",
+    "member_records": [
+      {
+        "key": "10.1016/j.joi.2024.101618",
+        "title": "Citation counts and inclusion of references in seven free-access scholarly databases: A comparative analysis"
+      }
+    ],
+    "abstract": "",
+    "evidence": "title only: no abstract returned by any service or by the supplementary lookups",
+    "found_by": {
+      "D1": [
+        11
+      ]
+    }
+  },
+  "W012": {
+    "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+    "year": 2025,
+    "doi": "10.1080/20008066.2025.2546214",
+    "member_records": [
+      {
+        "key": "10.1080/20008066.2025.2546214",
+        "title": "The hunt for the last relevant paper: blending the best of humans and AI"
+      }
+    ],
+    "abstract": "Background: The exponential growth of research literature makes it increasingly difficult to identify all relevant studies for systematic reviews and meta-analyses. While traditional search methods are labour-intensive, modern AI-aided approaches have the potential to act as a powerful 'super-assistant' during both the searching and screening phases. Objective: This paper evaluates how a combined, open-source approach - merging traditional and AI-aided search and screening methods - can help identify all relevant literature up to the 'last relevant paper' for a systematic review on post-traumatic stress symptom (PTSS) trajectories after traumatic events. Method: We applied eight search strategies, including database searches, snowballing, full-text retrieval, and semantic search via OpenAlex. All records were screened using a combination of human reviewers, active learning, and large language models (LLMs) for quality control. Results: On top of replicating the original 6,701 search results, we identified an additional 3,822 records using AI-aided methods. The combination of AI tools and human screening led to 126 relevant studies, with each method uncovering papers the others missed. Notably, machine-aided techniques helped find studies with missing keywords, unusual phrasing, or limited indexing. Across all AI-assisted strategies, 10 additional studies were identified, and while the overall yield was modest, these papers were unique and relevant and would likely have been missed using traditional methods. Conclusions: Our findings demonstrate that even when returns are low, AI-aided approaches can meaningfully enhance coverage and offer a scalable path forward when combined with screening prioritisation. A transparent, hybrid workflow where AI serves as a 'super-assistant' can meaningfully extend the reach of systematic reviews and increase the quality of the findings, but is not ready to replace humans fully.",
+    "evidence": "supplementary: OpenAlex exact Work DOI lookup",
+    "found_by": {
+      "D2": [
+        6
+      ],
+      "D2c": [
+        6
+      ]
+    }
+  },
+  "W013": {
+    "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses",
+    "year": 2026,
+    "doi": "10.1017/rsm.2026.10101",
+    "member_records": [
+      {
+        "key": "10.1017/rsm.2026.10101",
+        "title": "A comparison of preprint search aggregators: comprehensive identification of preprints in the information retrieval stage of evidence syntheses"
+      }
+    ],
+    "abstract": "Abstract This study investigated information retrieval of preprint records in the context of evidence synthesis work and compared 12 sources used to discover preprints. Identification of grey literature is often required or recommended in evidence synthesis guidance, and preprints ...\nOpenAlex had the highest coverage of preprints among the sources we tested.\nAs of October 31, 2024, it contained 6,398,000 preprint records.\nIn medRxiv coverage tests, OpenAlex had 94.44% and 92.4% of the total and 2022 coverage compared to the original server counts.\nFor desirable features, it provides the ability to limit to specific servers and publication dates, proximity searching, and wildcards, but lacks multi-line searches, controlled vocabulary, links to the final publication, and the ability to exclude published preprints.\nFor this reason, we recommend Europe PMC, Lens.org, and OpenAlex.",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up with matching inline Consensus report quotations 18.1, 18.2, 18.3, 18.4, 18.5",
+    "found_by": {
+      "D2": [
+        7
+      ],
+      "D2c": [
+        7
+      ]
+    }
+  },
+  "W014": {
+    "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text",
+    "year": 2026,
+    "doi": "10.1186/s13063-026-09747-8",
+    "member_records": [
+      {
+        "key": "10.1186/s13063-026-09747-8",
+        "title": "Enhancing the scope of the Trials to Publications tool by identifying ClinicalTrial.gov registry mentions in full-text"
+      },
+      {
+        "key": "10.1101/2025.06.09.25329285",
+        "title": "Linking Trials to Publications: Enhancing Recall by Identifying Trial Registry Mentions in Full-Text"
+      }
+    ],
+    "abstract": "We have previously described a free, public web-based tool, Trials to Publications, https://arrowsmith.psych.uic.edu/cgi-bin/arrowsmith_uic/TrialPubLinking/trial_pub_link_start.cgi , which employs a machine-learning model based on title, abstract, and other metadata features t...\nThus, OpenAlex would not suffice as a single comprehensive source of information for extracting NCT numbers.\nIncluding the three additional sources (i.e., EuroPMC full-text, Trial Background articles and OpenAlex) increased the number of unique articles to 12,404, which is 66.1% over baseline.\nThe set of publications identified via querying OpenAlex included some linked results publications arising from PubMed and PubMed Central, as well as from clinical journals that are not indexed in PubMed, e.g., regional and foreign-language journals, including review articles and other diverse types of publications as well (e.g., book chapters) that discuss the trials.\nInterestingly, as shown in Additional file 1, despite its wide scope, OpenAlex does not appear to have full coverage of PubMed or PubMed Central article texts, since only 43% and 46% of NCT mentions retrieved from PubMed and EuroPMC, respectively, were also retrieved from queries to OpenAlex.org with full-text search.",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up with matching inline Consensus report quotations 6.1, 6.2, 6.3, 6.4",
+    "found_by": {
+      "D2": [
+        8
+      ],
+      "D2c": [
+        8,
+        15
+      ]
+    }
+  },
+  "W015": {
+    "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+    "year": 2025,
+    "doi": "10.5753/sbes.2025.11559",
+    "member_records": [
+      {
+        "key": "10.5753/sbes.2025.11559",
+        "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal"
+      }
+    ],
+    "abstract": "Systematic Literature Reviews (SLRs) play a vital role in the software engineering field by synthesizing existing knowledge, identifying research gaps, and guiding future investigations with methodological rigor. Given the rapid growth of published research, techniques such as snowballing are essent...\nFor Semantic Scholar and OpenAlex, data collection was performed using their publicly available APIs.\nThis data collection approach ensured consistent handling of the seed article in all state-of-the-art tools, enabling a fair and reliable comparison of metadata richness, the quality of retrieved scientific databases, and the accuracy in retrieving relevant articles.\nThe absence of results from OpenAlex, ResearchRabbit, and Litmaps, combined with the limited coverage of Semantic Scholar, highlights significant inconsistencies across platforms.\nThese findings suggest that relying on a single tool may not be sufficient for comprehensive and consistent literature identification, reinforcing the need to combine multiple sources to support robust and reproducible SLR processes.",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up with matching inline Consensus report quotations 12.1, 12.2, 12.3, 12.4",
+    "found_by": {
+      "D2": [
+        10
+      ],
+      "D2c": [
+        10
+      ]
+    }
+  },
+  "W016": {
+    "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research",
+    "year": 2021,
+    "doi": "10.12688/wellcomeopenres.17141.2",
+    "member_records": [
+      {
+        "key": "10.12688/wellcomeopenres.17141.2",
+        "title": "Cost-effectiveness of Microsoft Academic Graph with machine learning for automated study identification in a living map of coronavirus disease 2019 (COVID-19) research"
+      }
+    ],
+    "abstract": "Background Identifying new, eligible studies for integration into living systematic reviews and maps usually relies on conventional Boolean updating searches of multiple databases and manual processing of the updated results. Automated searches of one, comprehensive, continuously updated source, wit...",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up",
+    "found_by": {
+      "D2c": [
+        12
+      ]
+    }
+  },
+  "W017": {
+    "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework",
+    "year": 2023,
+    "doi": "10.22541/au.169028985.56828301/v1",
+    "member_records": [
+      {
+        "key": "10.22541/au.169028985.56828301/v1",
+        "title": "Automated Citation Searching in Systematic Review Production: A Simulation Study Protocol and Framework"
+      }
+    ],
+    "abstract": "Citation mining, citation searching or snowball searches have been recommended as a supplementary search method in the conduct of systematic searches for evidence retrieval as part of systematic review production. However, manual methods are extremely costly and time-consuming, with limited empirica...",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up",
+    "found_by": {
+      "D2c": [
+        13
+      ]
+    }
+  },
+  "W018": {
+    "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex",
+    "year": 2024,
+    "doi": "10.26180/26785558",
+    "member_records": [
+      {
+        "key": "10.26180/26785558",
+        "title": "An Open Source Web Application for Automated Citation Searching via Semantic Scholar and OpenAlex"
+      }
+    ],
+    "abstract": "Citation searching involves looking through the reference section of an article (Backward citation) and also all papers that have cited the starting article (Forward citation) as a means to obtain potentially relevant articles for a given research question or evidence synthesis task. This is also known as snowballing. This app aims to facilitate that to a non-technical audience. Under the hood we are querying the Semantic Scholar Application Programming Interface, which holds a database of over 200 million papers, from a range of sources, including PubMed, Preprint servers, and Microsoft Academic Graph. We recently added support for OpenAlex as well which has comparable coverage. This is part of a doctoral project investigating how to incorporate AI and automation into evidence synthesis, and work is underway in empirically investigating best practice in utilising automated citation searching during evidence retrieval.",
+    "evidence": "supplementary: OpenAlex exact Work DOI lookup",
+    "found_by": {
+      "D2c": [
+        14
+      ]
+    }
+  },
+  "W019": {
+    "title": "OpenAlex (product review)",
+    "year": 2025,
+    "doi": "10.29173/jchla29885",
+    "member_records": [
+      {
+        "key": "10.29173/jchla29885",
+        "title": "OpenAlex (product review)"
+      }
+    ],
+    "abstract": "This review describes the utility of the open bibliographic database OpenAlex. In addition to providing a collaborative overview of the product, the individual authors explore OpenAlex’s use for systematic literature searching/evidence synthesis (ZP) and its value as a source of open linked bibliom...",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up",
+    "found_by": {
+      "D2c": [
+        16
+      ]
+    }
+  },
+  "W020": {
+    "title": "Alternative mechanisms of discovering and accessing the economics literature",
+    "year": 2025,
+    "doi": "10.1177/02663821251413486",
+    "member_records": [
+      {
+        "key": "10.1177/02663821251413486",
+        "title": "Alternative mechanisms of discovering and accessing the economics literature"
+      }
+    ],
+    "abstract": "This paper evaluates the bibliographic and full-text coverage of 15 resources that can be used to discover and access the economics literature. It compares the coverage of conventional library databases such as Scopus and EconLit with that of 10 free, alternative discovery/access mechanisms: a schol...",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up",
+    "found_by": {
+      "D2c": [
+        17
+      ]
+    }
+  },
+  "W021": {
+    "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations",
+    "year": 2026,
+    "doi": "10.1016/j.joi.2026.101800",
+    "member_records": [
+      {
+        "key": "10.1016/j.joi.2026.101800",
+        "title": "The OpenAlex database in review: Evaluating its applications, capabilities, and limitations"
+      }
+    ],
+    "abstract": "",
+    "evidence": "title only: no abstract returned by any service or by the supplementary lookups",
+    "found_by": {
+      "D2c": [
+        18
+      ]
+    }
+  },
+  "W022": {
+    "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline",
+    "year": 2026,
+    "doi": "10.48550/arxiv.2607.09409",
+    "member_records": [
+      {
+        "key": "10.48550/arxiv.2607.09409",
+        "title": "Two Vocabularies, One Phenomenon: Metadata Bias in AI Evidence Synthesis on Fertility Decline"
+      }
+    ],
+    "abstract": "Declining fertility is one of the defining policy questions of the next decade, and increasingly, what policymakers know about it is shaped by AI-synthesising the evidence base. But ask such a tool about reproduction and the answer depends on the word you use. The same phenomenon, framed clinically (e.g, infertility, IVF) or socially (e.g., childlessness, fertility intentions), is catalogued with radically different completeness. And the catalogue as much, if not more than the underlying scholarship, is what AI synthesis begins with (Bolaños et al., 2024). That databases under-index the social sciences, books, and grey literature is well established (Visser et al., 2021). What is new here is holding the topic fixed and asking whether metadata gaps act as a hidden policy filter on a single contested issue: the determinants of (in)fertility. We use two OpenAlex queries on the same phenomenon: a clinical basket (infertility, subfertility, ART, IVF, fecundity; n=101,645) and a social basket (childlessness, social infertility, fertility intentions, reproductive decision-making; n=3,646). We compare them on metadata completeness, open access, output type, and institutional provenance. The social framing is consistently less machine-legible: output skewed to books and dissertations, authorship university -- rather than healthcare-based. Open access rates are essentially equal (43.1% vs 41.3%), so the gap is in indexing depth, not paywalls, suggesting simple OA mandates will not fix it. On this same mixed literature, even before any coverage bias enters the picture, LLM tools already miss more than they catch when asked to extract hypotheses and claims (Uprety et al., 2025); the bias documented here compounds an already-imperfect extraction stage.",
+    "evidence": "supplementary: OpenAlex exact Work DOI lookup",
+    "found_by": {
+      "D2c": [
+        19
+      ]
+    }
+  },
+  "W023": {
+    "title": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models",
+    "year": 2026,
+    "doi": "10.26434/chemrxiv.15011880/v1",
+    "member_records": [
+      {
+        "key": "10.26434/chemrxiv.15011880/v1",
+        "title": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models"
+      }
+    ],
+    "abstract": "Systematic literature reviews guide decisions in drug discovery, yet keyword-based retrieval misses relevant work hidden behind synonyms, compound codes and cross-disciplinary vocabulary. Manual screening of large literature pools is slow and costly. Large language models (LLMs) could relieve this b...",
+    "evidence": "supplementary: Scite search_literature exact DOI look-up",
+    "found_by": {
+      "D2c": [
+        20
+      ]
+    }
+  }
+}

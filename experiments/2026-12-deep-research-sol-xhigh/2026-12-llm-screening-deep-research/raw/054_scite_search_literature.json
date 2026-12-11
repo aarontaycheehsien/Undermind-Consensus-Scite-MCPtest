@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-11T05:27:20.846Z",
+  "completed_at": "2026-12-11T05:27:22.620Z",
+  "tool": "scite_search_literature",
+  "arguments": {
+    "titles": [
+      "Integrating Large Language Models into Systematic Review Screening"
+    ],
+    "limit": 1
+  },
+  "response_text": "{\"partial\":false,\"count\":1,\"query\":\"\",\"limit\":1,\"offset\":0,\"fulltextCoverage\":{\"not_searched\":1},\"hits\":[{\"doi\":\"10.20944/preprints202503.0981.v1\",\"title\":\"Integrating Large Language Models into Systematic Review Screening\",\"authors\":[{\"authorName\":\"Carlo Galli\",\"authorSlug\":\"carlo-galli-1Zakbe\"},{\"authorName\":\"Anna Viktorovna Gavrilova\",\"authorSlug\":\"anna-viktorovna-gavrilova-D1ePXRZ\"},{\"authorName\":\"Elena Calciolari\",\"authorSlug\":\"elena-calciolari-Qy6Krz\"}],\"publisher\":\"MDPI AG\",\"abstract\":\"Large Language Models (LLMs) have recently emerged as a powerful option for partially automating the labor-intensive process of screening articles in systematic reviews. Unlike traditional semi-automated platforms that rely on iterative human feedback, LLM-based pipelines can operate in a zero-shot ...\",\"year\":2025,\"date\":\"2025-03-14\",\"isOa\":true,\"contentDenied\":false,\"fulltextStatus\":\"not_searched\",\"access\":{\"url\":\"https://doi.org/10.20944/preprints202503.0981.v1\",\"source\":\"proxy\",\"accessType\":\"institutional\",\"contentType\":\"redirect\",\"description\":\"Get full text\"},\"url\":\"https://doi.org/10.20944/preprints202503.0981.v1\"}],\"hint\":\"To get full details for a paper, call this tool again with its DOI in the `dois` parameter. Use `term` to search within the paper.\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"partial\": false,\n  \"count\": 1,\n  \"query\": \"\",\n  \"limit\": 1,\n  \"offset\": 0,\n  \"fulltextCoverage\": {\n    \"not_searched\": 1\n  },\n  \"hits\": [\n    {\n      \"doi\": \"10.20944/preprints202503.0981.v1\",\n      \"title\": \"Integrating Large Language Models into Systematic Review Screening\",\n      \"authors\": [\n        {\n          \"authorName\": \"Carlo Galli\",\n          \"authorSlug\": \"carlo-galli-1Zakbe\"\n        },\n        {\n          \"authorName\": \"Anna Viktorovna Gavrilova\",\n          \"authorSlug\": \"anna-viktorovna-gavrilova-D1ePXRZ\"\n        },\n        {\n          \"authorName\": \"Elena Calciolari\",\n          \"authorSlug\": \"elena-calciolari-Qy6Krz\"\n        }\n      ],\n      \"publisher\": \"MDPI AG\",\n      \"abstract\": \"Large Language Models (LLMs) have recently emerged as a powerful option for partially automating the labor-intensive process of screening articles in systematic reviews. Unlike traditional semi-automated platforms that rely on iterative human feedback, LLM-based pipelines can operate in a zero-shot ...\",\n      \"year\": 2025,\n      \"date\": \"2025-03-14\",\n      \"isOa\": true,\n      \"contentDenied\": false,\n      \"fulltextStatus\": \"not_searched\",\n      \"access\": {\n        \"url\": \"https://doi.org/10.20944/preprints202503.0981.v1\",\n        \"source\": \"proxy\",\n        \"accessType\": \"institutional\",\n        \"contentType\": \"redirect\",\n        \"description\": \"Get full text\"\n      },\n      \"url\": \"https://doi.org/10.20944/preprints202503.0981.v1\"\n    }\n  ],\n  \"hint\": \"To get full details for a paper, call this tool again with its DOI in the `dois` parameter. Use `term` to search within the paper.\"\n}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

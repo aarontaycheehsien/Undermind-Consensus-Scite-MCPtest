@@ -1,0 +1,74 @@
+[
+  {
+    "work_id": "P001",
+    "title": "Assessing the performance of large language models in literature screening for pharmacovigilance: a comparative study",
+    "doi": "10.3389/fdsfr.2024.1379260",
+    "quotes": [
+      "The findings highlight the promising potential of LLMs in literature screening, achieving a reproducibility of 93%, sensitivity of 97%, and specificity of 67% showcasing notable strengths in terms of reproducibility and sensitivity, although with moderate specificity."
+    ]
+  },
+  {
+    "work_id": "P002",
+    "title": "Accelerating clinical evidence synthesis with large language models",
+    "doi": "10.1038/s41746-025-01840-7",
+    "quotes": [
+      "In a pilot study, human-AI collaboration with TrialMind improved recall by 71.4% and reduced screening time by 44.2%, while in data extraction, accuracy increased by 23.5% with a 63.4% time reduction."
+    ]
+  },
+  {
+    "work_id": "P003",
+    "title": "LLMscreen: A Python Package for Systematic Review Screening of Scientific Texts Using Prompt Engineering",
+    "doi": "10.21203/rs.3.rs-5063165/v1",
+    "quotes": [
+      "The k-value setting approach emerged as the most effective, achieving a precision of 0.649 and reducing the average error rate to 0.4%, significantly lower than the 10.76% error rate typically observed among human reviewers."
+    ]
+  },
+  {
+    "work_id": "P004",
+    "title": "From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies",
+    "doi": "10.1109/sami68106.2026.11420449",
+    "quotes": [
+      "The ensemble achieved 61 % overall accuracy, precision = 70.6 %, recall = 93.3 %, and Cohen’s κ = 0.72, indicating substantial agreement."
+    ]
+  },
+  {
+    "work_id": "P005",
+    "title": "Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?",
+    "doi": "10.1109/saner-c67878.2026.00047",
+    "quotes": [
+      "Results show varying performance across domains and models."
+    ]
+  },
+  {
+    "work_id": "P006",
+    "title": "Knowledge Synthesis Review Framework: Task-Level Benchmarking of LLM-Based Systems for Multi-Source Evidence Synthesis",
+    "doi": "10.48550/arxiv.2608.12741",
+    "quotes": [
+      "Claude Sonnet 4 achieved the highest screening accuracy (82.8%) and GPT-5 the highest recall (91.8%) at the expense of lower specificity."
+    ]
+  },
+  {
+    "work_id": "P007",
+    "title": "A Hybrid Delphi-Inspired Expert–LLM Workflow for Efficient Evidence Screening in Systematic Reviews",
+    "doi": "10.3233/shti260255",
+    "quotes": [
+      "The workflow achieved 96% concordance (κ = 0.91) with human reviewers, with only one false exclusion, and reduced manual screening time by approximately 70%."
+    ]
+  },
+  {
+    "work_id": "P008",
+    "title": "Cost-Efficient Large Language Model-Assisted Title and Abstract Screening for Systematic Reviews: Method Evaluation and Validation",
+    "doi": "10.21203/rs.3.rs-10909832/v1",
+    "quotes": [
+      "The proprietary LLM gpt-4.1-mini embedded in a few-shot workflow with PECOS-wise reasoning, reached a pooled sensitivity of 96.4% (95% CI: 94.8%–97.6%) with a workload reduction of 80.4% (95% CI: 63.7%–90.5%) at an approximate batch API cost of $1.0 per 1,000 records."
+    ]
+  },
+  {
+    "work_id": "P009",
+    "title": "Understanding LLMs in Title-Abstract Screening: From Disagreements to Recommendations",
+    "doi": "10.1007/978-3-032-36587-3_16",
+    "quotes": [
+      "For each SR, papers were screened independently by human experts and LLMs in zero-shot mode, resulting in Kappa values ranging from 0.52 to 0.77."
+    ]
+  }
+]

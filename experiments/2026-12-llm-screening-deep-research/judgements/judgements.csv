@@ -1,0 +1,165 @@
+work_id,grade,rule,note,evidence,title
+W001,2,,Six LLMs and ensembles across 23 Cochrane reviews,abstract,High-performance automated abstract screening with large language model ensembles
+W002,2,S5,Systematic review and meta-analysis of LLM screening (short abstract),abstract,Performance of Large Language Models in Automated Medical Literature Screening: A Systematic Review and Meta‐Analysis
+W003,2,S5,"Systematic review and meta-analysis of LLM title/abstract screening, plus a new tool",abstract,Evaluating large language models for title/abstract screening: a systematic review and meta-analysis & development of new tool
+W004,2,S5,Systematic review: 78 title/abstract screening assessments,abstract,Large language models show promising performance for some systematic review tasks but call for cautious implementation : a systematic review.
+W005,2,S5,Systematic review of LLM screening: sensitivity and workload,abstract,Evaluating Large Language Models for Literature Screening: A Systematic Review of Sensitivity and Workload Reduction
+W006,2,,Abstract and full-text screening across 10 reviews,abstract,Development of Prompt Templates for Large Language Model–Driven Screening in Systematic Reviews
+W007,2,,"GPT-3.5 Turbo, five Cochrane reviews",abstract,Sensitivity and Specificity of Using GPT-3.5 Turbo Models for Title and Abstract Screening in Systematic Reviews and Meta-analyses
+W008,2,S5,Systematic review of generative AI in evidence synthesis; screening error rates,abstract,Generative artificial intelligence use in evidence synthesis: A systematic review
+W009,2,,"Several LLMs, three benchmark databases",abstract,Evaluating the effectiveness of large language models in abstract screening: a comparative analysis
+W010,2,,"GPT and GPT-4 against human labels, 6 reviews",abstract,Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study
+W011,2,,Four open LLMs on ten published datasets,abstract,Title and abstract screening for literature reviews using large language models: an exploratory study in the biomedical domain
+W012,2,,GPT-4o prompts in a living systematic review,abstract,Development and evaluation of prompts for a large language model to screen titles and abstracts in a living systematic review
+W013,2,,18 LLMs prefiltering records on titles and abstracts (evidence: significance statement),abstract,Transforming literature screening: The emerging role of large language models in systematic reviews
+W014,2,,"ChatGPT-4o and Claude-3.5, six thoracic surgery meta-analyses",abstract,Accuracy of Large Language Models for Literature Screening in Thoracic Surgery: Diagnostic Study
+W015,2,,"MechaScreener, 10 Cochrane libraries",abstract,MechaScreener: Large Language Model-Based Automated Screening for Systematic Reviews and Research
+W016,2,,Benchmark of 9 LLMs on 24 software-engineering reviews,abstract,SESR-Eval: Dataset for Evaluating LLMs in the Title-Abstract Screening of Systematic Reviews
+W017,2,S5,Rapid review: 51 title/abstract screening studies,abstract,The Use of Generative Artificial Intelligence in Systematic Literature Reviews: A Rapid Review of the Literature.
+W018,2,S1,"GPT-4 for screening, full-text review and extraction; screening results reported",abstract,Can large language models replace humans in systematic reviews? Evaluating GPT‐4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages
+W019,2,S2,BERT ensemble compared with zero-shot LLM chatbots; LLM results reported,abstract,A biomedical BERT ensemble (TITAN-SR) outperformed active learning and LLM chatbots for systematic-review title and abstract screening: development and external validation.
+W020,2,,Eight zero-shot LLMs on five test collections,abstract,Zero-shot Generative Large Language Models for Systematic Review Screening Automation
+W021,2,,GPT for screening in an environmental review,abstract,Testing the utility of GPT for title and abstract screening in environmental systematic evidence synthesis
+W022,2,,"GPT models as second screeners, three reviews",abstract,Generative pretrained transformer models can function as highly reliable second screeners of titles and abstracts in systematic reviews: A proof of concept and common guidelines.
+W023,2,,"Three LLMs, title/abstract and full-text selection, five reviews",abstract,"Artificial intelligence-driven study selection in systematic reviews of randomized controlled trials, emulated trials and economic evaluation studies using large language models"
+W024,2,,"GPT-3.5 and GPT-4 three-layer screening, two reviews",abstract,Human-Comparable Sensitivity of Large Language Models in Identifying Eligible Studies Through Title and Abstract Screening: 3-Layer Strategy Using GPT-3.5 and GPT-4 for Systematic Reviews
+W025,2,,"Collaborative LLMs, five reviews",abstract,Collaborative large language models (LLMs) are all you need for screening in systematic reviews
+W026,2,,"Six LLMs, systematic and scoping review abstracts",abstract,Large language models for abstract screening in systematic- and scoping reviews: A diagnostic test accuracy study
+W027,2,,"ChatGPT against general physicians, radiology",abstract,Methodological insights into ChatGPT’s screening performance in systematic reviews
+W028,2,S5,Scoping review of ML and LLMs in review conduct; 14 LLM study-selection studies,abstract,"Large language models for conducting systematic reviews: on the rise, but not yet ready for use - a scoping review"
+W029,2,,"Loon Lens against adjudicated human screening, eight reviews",abstract,Validating Loon Lens 1.0 for Autonomous Abstract Screening and Confidence-Guided Human-in-the-Loop Workflows in Systematic Reviews.
+W030,2,,"Three compact LLMs, three reviews",abstract,"Compact large language models for title and abstract screening in systematic reviews: An assessment of feasibility, accuracy, and workload reduction"
+W031,2,,"515 prompts, Llama and Mistral against four reviews",abstract,Prompt engineering of large language models for paper screening in medical meta-analyses and systematic reviews: A prospective comparative study
+W032,2,S5,"Scoping review of AI tools for evidence synthesis, including generative AI",abstract,Artificial Intelligence Tools for Automating Evidence Synthesis: Scoping Review
+W033,2,S1,ChatGPT for search and screening; screening omission rates reported,abstract,Human-AI collaboration to identify literature for evidence synthesis
+W034,2,,"Seven LLMs, headache review",abstract,Automated literature screening using large language models in headache research: a comparative performance evaluation of seven models using zero-shot and iterative prompt refinement
+W035,2,,"Multi-LLM collaboration, CLEF 28 reviews",abstract,Large language model-based multiagent collaboration for abstract screening toward automated systematic reviews
+W036,2,S5,"Systematic review of generative AI across review stages, including study selection",abstract,Role of Generative Artificial Intelligence in Assisting Systematic Review Process in Health Research: A Systematic Review.
+W037,2,,LLM ensembles; SYNERGY and Cochrane benchmarks,abstract,"How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence"
+W038,2,,"Review Copilot (GPT-4), four reviews",abstract,Accelerating the pace and accuracy of systematic reviews using AI: a validation study
+W039,2,,"GPT-4 Turbo, five clinical questions",abstract,Performance of a Large Language Model in Screening Citations
+W040,2,,"Full-agreement rule across three LLMs, six datasets",abstract,Using full agreement across multiple large language models for title-and-abstract screening in systematic reviews: a proof-of-concept
+W041,2,,ChatGPT 4.0 and 3.5 against human decisions and Rayyan in a scoping review,abstract,Capability of ChatGPT to support the screening process of scoping reviews: A feasibility study
+W042,2,,Human and LLM screening workflows in a scoping review,abstract,Evaluating human and LLM screening workflows in a conceptually complex scoping review: Recall-workload trade-offs and run-to-run consistency
+W043,2,S1,otto-SR end-to-end workflow; screening sensitivity and specificity reported (stage not split in the abstract),abstract,Automation of Systematic Reviews with Large Language Models
+W044,2,,"LARS pipeline with ChatGPT, meta-analyses",abstract,Utilizing Large language models to select literature for meta-analysis shows workload reduction while maintaining a similar recall level as manual curation
+W045,2,,"Supervised ML against Llama-3.1-8B, six reviews",abstract,Comparing supervised machine learning and large language models in title-abstract screening
+W046,2,,"Four LLMs, sepsis guideline questions",abstract,Optimal large language models to screen citations for systematic reviews
+W047,2,,"Five-tier prompting, four reviews",abstract,Screening Automation for Systematic Reviews: A 5-Tier Prompting Approach Meeting Cochrane’s Sensitivity Requirement
+W048,2,,"Local gpt-oss-20b, three reviews, adjudicated",abstract,Evaluating a Locally Deployed 20-Billion Parameter Large Language Model for Automated Abstract Screening in Systematic Reviews
+W049,2,,"In-house LLM system against Rayyan, vitamin D review",abstract,Streamlining systematic reviews with large language models using prompt engineering and retrieval augmented generation
+W050,2,S2,LLM-based classifiers in the Epistemonikos platform; missed studies and records excluded,abstract,LLM-Based Classifiers Can Reduce the Proportion of Records to Screen with Minimal Loss of Relevant Studies: A Case Study.
+W051,2,S1,Multi-stage benchmark; title/abstract screening results reported,abstract,SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews
+W052,2,,"Delphi ensemble of five LLMs, psychiatric review",abstract,Impact of prompt engineering and workflow modifications on the performance of a Delphi-based automated abstract screening system in a psychiatric systematic review
+W053,2,S5,Living rapid review of ML/AI tools; reports zero-shot screening recall,abstract,Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map
+W054,2,,"Llama 3 and GPT-4o mini against human reviewers, 1,081 records",abstract,Validation of large language models (Llama 3 and ChatGPT-4o mini) for title and abstract screening in biomedical systematic reviews
+W055,2,,"Dynamic few-shot approach, 10 reviews",abstract,Leveraging LLMs for Title and Abstract Screening for Systematic Review: A Cost-effective Dynamic Few-shot Learning Approach
+W056,2,,"Question-answering framework, CLEF 31 datasets",abstract,A question-answering framework for automated abstract screening using large language models
+W057,2,,"LLM ensemble ranking and stopping rules, ten environmental reviews",abstract,Operationalising LLM-assisted screening of literature to support systematic reviews
+W058,2,,Three OpenAI models in a scoping review,abstract,Is Large Language Model-Assisted Citation Screening Feasible in a Scoping Review on Nonpharmacological Interventions for Delirium in Patients With Cancer?
+W059,2,,"Meta-prompts for GPT-3.5 and GPT-4, DTA reviews",abstract,Development of meta-prompts for Large Language Models to screen titles and abstracts for diagnostic test accuracy reviews
+W060,2,,"Screening configurations, education dataset",abstract,Systematically evaluating LLM-based title-abstract screening configurations: toward a workflow for systematic reviews
+W061,2,,"Four LLMs, staged title, abstract and full-text screening",abstract,Large language models for literature screening in conceptually complex and interdisciplinary reviews
+W062,2,,"Five LLMs, two radiology reviews",abstract,Evaluating Large Language Models for Radiology Systematic Review Title and Abstract Screening.
+W063,2,,"LitAutoScreener, GPT-4o, Kimi and DeepSeek",abstract,LitAutoScreener: Development and Validation of an Automated Literature Screening Tool in Evidence-Based Medicine Driven by Large Language Models
+W064,2,,"Six LLMs and ensembles, three reviews",abstract,Enhancing AI for citation screening in literature reviews: Improving accuracy with ensemble models
+W065,2,,"Two-model ensemble via chat interfaces, 16 Cochrane reviews",abstract,Dual-Model LLM Ensemble via Web Chat Interfaces Reaches Near-Perfect Sensitivity for Systematic-Review Screening: A Multi-Domain Validation with Equivalence to API Access
+W066,2,,"Prompt-based approach evaluated on three meta-analyses, abstract and full text",abstract,A prompt-based tutorial for large language model–assisted screening in systematic reviews and meta-analyses
+W067,2,,ChatGPT 4.0 with refined eligibility criteria in a scoping review,abstract,Harnessing ChatGPT for abstract screening in health-related scoping reviews: the role of structured eligibility criteria
+W068,2,,GPT-3.5 against human screeners in a scoping review,abstract,ChatGPT (GPT-3.5) versus human reviewers for title-and-abstract screening in a scoping review: A retrospective comparative evaluation
+W069,2,,"Batch-size effects, Cochrane review of 790 records",abstract,Batch Size Effects on Mid‐2025 State‐of‐the‐Art Large Language Model Performance in Automated Title and Abstract Screening
+W070,2,,12 GPT configurations against human coders,abstract,Collaborating with large language models in literature screening for a systematic review of college students’ GenAI literacy
+W071,2,,"GPT-4 against three human reviewers, 1,967 records",abstract,Validation of automated paper screening for esophagectomy systematic review using large language models
+W072,2,,"GPT-4o mini, five reviews",abstract,Automating Screening of Titles and Abstracts in Systematic Reviews: An Assessment of GPT-4o mini
+W073,2,,"Three-LLM framework, nine HCC datasets",abstract,Automated Literature Screening for Hepatocellular Carcinoma Treatment Through Integration of 3 Large Language Models: Methodological Study
+W074,2,,"OLIVER pipeline, two reviews",abstract,LLM-Assisted Abstract Screening with OLIVER: Evaluating Calibration and Single-Model vs. Actor-Critic Configurations in Literature Reviews
+W075,2,S10,Scoping review of AI for title/abstract screening; abstract does not mention LLMs; graded by scope,abstract,Artificial Intelligence Resources for the Screening of Titles and Abstracts in Systematic Reviews: A Scoping Review
+W076,2,S2,"LLM scoring and ranking used for pseudo-labels; 28 reviews, recall and workload",abstract,Weakly Supervised Active Learning for Abstract Screening Leveraging LLM-Based Pseudo-Labeling
+W077,2,,GPT models; qualitative discrepancy analysis,abstract,Qualitative Analysis of Discrepancy Patterns Between Large Language Models and Human Reviewers in Abstract Screening for Systematic Reviews.
+W078,2,S1,LLM-assisted review system for HTA; abstract screening results reported,abstract,"Enhancing systematic literature reviews with generative artificial intelligence: development, applications, and performance evaluation"
+W079,2,,Polarity of eligibility criteria and decision architecture; GPT-5.1 and GPT-3.5,abstract,Linguistic Polarity and Decision Architecture in LLM-Based Abstract Screening for Systematic Reviews
+W080,2,,"Disagreement analysis, six software-engineering reviews",abstract,Understanding LLMs in Title-Abstract Screening: From Disagreements to Recommendations
+W081,2,S5,Systematic review comparing Abstrackr and GPT models,abstract,A comparative study of screening performance between abstrackr and GPT models: Systematic review and contextual analysis
+W082,2,,"Six LLMs; English, non-English and translated abstracts",abstract,Exploratory Evaluation of Large Language Models for Reducing Language Bias in Systematic Review Screening
+W083,2,,"Five LLMs, low-prevalence environmental review",abstract,Validating Large Language Models for Title-Abstract Screening in Low-Prevalence Systematic Reviews: An Environmental Science Case Study
+W084,2,,GPTscreenR against consensus human decisions,abstract,Automated title and abstract screening for scoping reviews using the GPT-4 Large Language Model
+W085,2,,ChatGPT 3.5 against human reviewers in a scoping review,abstract,Supporting Literature Reviews: A Comparison Between Human and Generative Artificial Intelligence Screening for a Scoping Review.
+W086,2,,ChatGPT screening of software-engineering reviews; comparison with classifiers,abstract,Assessing the Ability of ChatGPT to Screen Articles for Systematic Reviews
+W087,1,S2,AI-assisted review in HEOR; the AI tools are not stated to be LLM-based,abstract,Evaluating AI Performance in Systematic Literature Reviews for HEOR: A Case Study
+W088,2,,Fine-tuned GPT-3.5; agreement with experts at title/abstract and full-text stages,abstract,AI-assisted evidence screening method for systematic reviews in environmental research: integrating ChatGPT with domain knowledge
+W089,2,,"Five chatbots against expert reviewers, 891 records",abstract,Large language models for the Screening Step in Systematic Reviews in Dentistry.
+W090,2,S2,Active-learning system with LLM-based PICOS reasoning; six reviews,abstract,"JARVIS, should this study be selected for full-text screening? Performance of a Joint AI-ReViewer Interactive Screening tool for systematic reviews"
+W091,2,,Instruction-tuned LLaMA (Bio-SIEVE) for abstract screening,abstract,Bio-SIEVE: Exploring Instruction Tuning Large Language Models for Systematic Review Automation
+W092,2,S1,LLM fully automated (search and selection) and semi-automated selection; selection results reported,abstract,Can large language models fully automate or partially assist paper selection in systematic reviews?
+W093,2,,"Fine-tuned 1.2B LLM, 8,277 records",abstract,Fine-Tuning A Large Language Model for Systematic Review Screening
+W094,2,,GPT models screening for a wastewater meta-analysis,abstract,Evaluating GPT Models for Automated Literature Screening in Wastewater-Based Epidemiology
+W095,2,,"Local LLMs, three urology Cochrane reviews",abstract,Performance of large language models on screening titles and abstracts of urology-related systematic reviews
+W096,2,S1,"TrialMind: search, screening and extraction; screening results reported separately",abstract,Accelerating clinical evidence synthesis with large language models
+W097,2,S1,GPT-4 as additional reviewer: abstract screening and full-text extraction,abstract,Implementation and evaluation of an additional GPT-4-based reviewer in PRISMA-based medical systematic literature reviews
+W098,2,,"Classical ML and GPT few-shot screening, education reviews",abstract,"Can machine learning help accelerate article screening for systematic reviews? Yes, when article separability in embedding space is high"
+W099,2,S1,"Open LLMs for title/abstract screening, full-text screening and extraction",abstract,Leveraging open-source large language models (LLMs) in scoping reviews: a case study on disability and AI applications
+W100,2,,"GPT-3.5-turbo, thermography review (Portuguese abstract)",abstract,Accuracy of GPT-3.5-turbo in automated screening of systematic reviews on thermography in health
+W101,1,S8,LLM-generated PICOS summaries assist human screeners; the LLM makes no screening decisions,abstract,Do it faster with PICOS: Generative AI-Assisted systematic review screening
+W102,2,,Several LLMs against human reviewers (short abstract),abstract,The AI Reviewer: Evaluating AI’s Role in Citation Screening for Streamlined Systematic Reviews
+W103,2,,Synthesa AI across 17 meta-analyses,abstract,"Validation of Synthesa AI, a Large Language Model-Based Screening Tool for Systematic Reviews: Results from Nine Pharmacologic Studies."
+W104,2,,"Prompt optimisation, nine LLMs",abstract,REFLECTIVE-TIAB: cost-effective prompt optimization for large language model-based title and abstract screening in literature reviews
+W105,2,S2,Non-generative Jev compared with GPT-5 mini and GPT-6 Astra; LLM screening results reported,abstract,"Title and abstract screening for systematic reviews with Jev, a System One model: comparison with generative large language models"
+W106,2,,"11 local LLMs, abstract and full-text screening",abstract,Deploying Local Large Language Models for Automated Article Screening in Scientific Literature Reviews
+W107,2,,"Two LLMs, precision livestock farming review",abstract,Large Language Models for Title/Abstract Screening in Systematic Literature Reviews: A Case Study in Precision Livestock Farming
+W108,2,S1,Local LLM pipeline for screening and extraction; screening recall reported,abstract,Benchmarking a Local Schema-Constrained Large Language Model Pipeline for Abstract Screening and Evidence Mapping
+W109,2,,"GPT-3.5 Turbo against three expert reviews, 24,534 studies",abstract,Evaluating the Efficacy of Large Language Models for Systematic Review and Meta-Analysis Screening
+W110,2,,"Six LLMs, five prompt types",abstract,Evaluating prompting strategies and large language models in systematic literature review screening: Relevance and task-stage classification.
+W111,2,S6,Conference abstract: GPT-5 and ASReview ranking abstracts in Cochrane reviews,abstract,AI-Assisted Systematic Review: Humans Still Need to Review All Abstracts for Inclusion
+W112,2,,LLMSurver filtering 8.3k articles against human effort,abstract,Cutting Through the Clutter: The Potential of LLMs for Efficient Filtration in Systematic Literature Reviews
+W113,1,S1,Review platform; accuracy reported for full-text screening and extraction only; abstract stage only as time saved,abstract,Analysis of article screening and data extraction performance by an AI systematic literature review platform
+W114,2,,Four LLMs screening titles and abstracts; accuracy and probability ratings,abstract,Assessing Probability Rating Performance for Large Language Models in Systematic Literature Review Automation
+W115,2,S5,Meta-epidemiological review of 229 LLM evaluations including screening; reports on their reporting and claims (borderline),abstract,Large language models for systematic reviews were reported to perform well but rarely with verifiable safeguards: a cross-sectional study.
+W116,2,,Tutorial with proof-of-concept comparison against human raters,abstract,Automating Abstract Screening in Research Synthesis Using Large Language Models: A Tutorial and Proof-of-Concept Study
+W117,2,,GPT-3.5 Turbo against GPT-4 Turbo,abstract,GPT-3.5 Turbo and GPT-4 Turbo in Title and Abstract Screening for Systematic Reviews
+W118,2,S1,"Abstract screening and risk of bias, 12 Cochrane reviews",abstract,Large Language Model-Assisted Systematic Review: Validation Based on Cochrane Review Data
+W119,2,,"Three LLMs, screening and eligibility stages, against expert consensus",abstract,Stage-Aware Governance of Large Language Models: Managing Uncertainty and Human Oversight in AI-Assisted Literature Review Systems
+W120,2,S10,LLM-assisted systematic review of LLMs in review automation; scope includes screening,abstract,The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review
+W121,2,S1,Four LLMs across five review tasks; title/abstract screening results reported,abstract,Performance and Consistency of Large Language Models in Key Labor-Intensive Tasks of Systematic Reviews.
+W122,2,,"Small local LLMs, two reviews",abstract,Evaluating and explaining LLM classification for automatic screening in Systematic Reviews
+W123,2,,ChatGPT-5 workflow; concordance with human reviewers on a sample,abstract,A Hybrid Delphi-Inspired Expert-LLM Workflow for Efficient Evidence Screening in Systematic Reviews
+W124,2,S5,Systematic review of generative AI in literature reviews; screening most common use,abstract,Can AI be a Scholar? A Systematic Review on the Role of Generative AI in Systematic Literature Reviews
+W125,2,,"Batch processing and prevalence metadata, five reviews",abstract,Class Imbalance and Batch Effects in LLM-Based Screening for Systematic Reviews
+W126,2,,"LLM ranking for screening prioritisation, four datasets",abstract,Accelerating Disease Model Parameter Extraction: An LLM-Based Ranking Approach to Select Initial Studies For Literature Review Automation
+W127,2,,Expert-imitation prompting for abstract screening,abstract,Efficiency of LLM-Based Systematic Review Screening: Mimicking Human Expert Cognition
+W128,2,,"ChatGPT against SVM, four diagnostic test accuracy reviews",abstract,Exploring the Capabilities of Generative AI in Supporting Diagnostic Test Accuracy Reviews
+W129,2,,"Six LLMs, three datasets with varied inclusion rates",abstract,Performance of LLMs in Citation Screening: A Comparison Across Datasets with Varied Inclusion Rates
+W130,2,S6,Conference abstract with results: GPT-4o against two reviewers,abstract,GPT-4o Assists Systematic Review Screening with High Precision
+W131,2,,gpt-oss-20b against an expert reference standard,abstract,Lightweight open-source reasoning large language model for evidence synthesis screening
+W132,2,,Tool paper with a small trial against human decisions (borderline),abstract,AISysRev - LLM-based Tool for Title-abstract Screening
+W133,2,S1,"GPT-4, Claude-3 and Mistral across four review tasks; abstract screening accuracy reported",abstract,Large language models streamline automated systematic review: A preliminary study
+W134,2,S6,"Conference abstract: ChatGPT 4, 1,601 records",abstract,Leveraging ChatGPT for systematic reviews: how accurate is it for screening by title and abstract?
+W135,2,,Solution for LLM abstract screening with initial evaluation (thin results),abstract,"Accelerating literature screening for systematic literature reviews with Large Language Models - development, application, and first evaluation of a solution"
+W136,2,,Few-shot open LLMs for relevance screening in a literature review,abstract,Large Language Models-aided Literature Reviews: A Study on Few-Shot Relevance Classification
+W137,2,S1,Multi-agent screening and extraction; screening accuracy against single-LLM baseline and original review,abstract,Systematic Literature Reviews With Two Multi-Agentic Systems And Human-In-The-Loop
+W138,1,S2,"Dataset paper; the screening model is a small language model, not stated to be a generative LLM",abstract,A comprehensive systematic review dataset is a rich resource for training and evaluation of AI systems for title and abstract screening
+W139,2,,DeepSeek screening Chinese educational literature,abstract,Evaluating DeepSeek for Automated Screening of Chinese Educational Literature: A Reliability-Centered Study of a Domestic LLM in a High-Ambiguity Domain
+W140,2,,Agentic LLM pipeline for screening evidence for an epidemiological parameter repository (short abstract),abstract,Enhancing Evidence Synthesis Efficiency: Leveraging Large Language Models and Agentic Workflows for Optimized Literature Screening
+W141,2,,Human-LLM collaborative screening of oncology RCT articles; recall reported,abstract,A human-LLM collaborative annotation approach for screening articles on precision oncology randomized controlled trials
+W142,1,S5,Prompt-engineering overview with an illustrative case study; mainly guidance,abstract,How to Write Effective Prompts for Screening Biomedical Literature Using Large Language Models
+W143,1,S11,Benchmark and tool paper; no LLM screening results reported in the abstract,abstract,A Benchmark Framework for Screening Automation in Systematic Reviews
+W144,2,S11,Recommendations paper with empirical reanalysis of LLM screening benchmarks (borderline),abstract,LLM4SCREENLIT: Recommendations on Assessing the Performance of Large Language Models for Screening Literature in Systematic Reviews
+W145,2,S1,"ChatGPT-4 for search, title/abstract and full-text screening in guideline development",abstract,Large Language Models as Tools for Clinical Guideline Development
+W146,2,,Six LLMs identifying RCTs for reviews,abstract,Performance Comparison of Large Language Models for Efficient Literature Screening
+W147,1,S7,Rapid review used LLM screening but reports no performance against a reference,abstract,Towards LLM Accelerated Rapid Reviews for Software Tool Discovery - Case for Log Anomaly Detection
+W148,2,S9,"Title only: ChatGPT and Claude in study selection, obstetrics",title only: no abstract returned by any service or by the supplementary lookups,How Well Do ChatGPT and Claude Perform in Study Selection for Systematic Review in Obstetrics
+W149,2,S9,Title only: GPT-5 title/abstract screening in orthopaedic reviews,title only: no abstract returned by any service or by the supplementary lookups,Evaluating the Efficacy and Efficiency of GPT-5 for Automated Title and Abstract Screening in Orthopedic Surgery Systematic Reviews
+W150,1,S9,Title only: ML and LLM tool for health-economic reviews; screening results cannot be confirmed,title only: no abstract returned by any service or by the supplementary lookups,A Machine Learning and Large Language Model Tool for Systematic Literature Reviews of Health Economic Evidence: A Validation Study.
+W151,1,S9,Title only: LLM-supported scoping review workflow; screening results cannot be confirmed,title only: no abstract returned by any service or by the supplementary lookups,Development and Exploratory Evaluation of a Large Language Model-Supported Scoping Review Workflow
+W152,1,S9,Title only: process evaluation of LLM-assisted reviews; screening results cannot be confirmed,title only: no abstract returned by any service or by the supplementary lookups,Context Orchestration in Large Language Model-Assisted Systematic Reviews and Meta-Analyses: Proof-of-Concept Process Evaluation (Preprint)
+W153,2,S9,Title only (conference abstract): accuracy of LLMs for abstract screening,title only: no abstract returned by any service or by the supplementary lookups,MSR44 How Accurate Are Large Language Models for Abstract Screening in Systematic Literature Reviews?
+W154,2,S9,Title only (conference abstract): five LLMs in abstract screening,title only: no abstract returned by any service or by the supplementary lookups,Comparative Performance of Five Large Language Models in Systematic Review Abstract Screening
+W155,2,S9,Title only: combining LLMs for screening sensitivity,title only: no abstract returned by any service or by the supplementary lookups,Combining large language models enhances screening sensitivity in systematic reviews.
+W156,2,S9,Title only (conference abstract): LLM strategy for high-precision abstract screening,title only: no abstract returned by any service or by the supplementary lookups,A Large Language Model-Driven Strategy for High-Precision Abstract Screening in Systematic Reviews
+W157,2,S9,Title only (conference abstract): LLM-assisted abstract triage,title only: no abstract returned by any service or by the supplementary lookups,Improving Literature Screening Efficiency with Large Language Model-Assisted Abstract Triage
+W158,2,S9,Title only: GPT-3 prompts to screen articles for reviews of RCTs,title only: no abstract returned by any service or by the supplementary lookups,Designing GTP3 prompts to screen articles for systematic reviews of RCTs
+W159,2,S9,Title only: case study of LLM screening for systematic studies,title only: no abstract returned by any service or by the supplementary lookups,Can Large Language Models Automate Systematic Studies of Literature? Exploring Automated Screening - A Case Study in the Field of Computer Science Education
+W160,2,S9,Title only (conference abstract): LLM abstract screening development and validation,title only: no abstract returned by any service or by the supplementary lookups,SA16 Automating Systematic Literature Review Abstract Screening Using Large Language AI Models: A Development and Validation Study
+W161,2,S9,"Title only (conference abstract): seven LLMs, screening, prompting strategies",title only: no abstract returned by any service or by the supplementary lookups,MSR59 Evaluating Systematic Literature Review Screening Performance of Seven Large Language Models in Response to Different Prompting Strategies
+W162,2,,"Audited LLM triage; benchmark, validation and prospective deployment","supplementary: Scite search_literature DOI look-up, raw/030 (abstract)",Audited large language model triage for systematic review screening in national clinical guideline production: validation and prospective deployment
+W163,2,,LLM and prompt combinations against human screeners (evidence: quoted abstract passages),"supplementary: passages quoted from the abstract in the Consensus report, raw/028",The Promise and Challenges of Using LLMs to Accelerate the Screening Process of Systematic Reviews
+W164,2,,ChatGPT prompt strategies on five review datasets (evidence: OpenAlex abstract),"supplementary: OpenAlex get_work, raw/032, retrieved for the duplicate check (deviation: OpenAlex was not a listed evidence source)",Screening articles for systematic reviews with ChatGPT

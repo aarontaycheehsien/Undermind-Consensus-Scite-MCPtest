@@ -1,0 +1,18 @@
+run,label,list_length,k,P,R,nDCG,P_len,R_len,rel2
+D1,Undermind deep search,29,10,1.0,0.3571,1.0,1.0,0.2326,10
+D1,Undermind deep search,29,20,0.95,0.6786,0.9677,0.95,0.4419,19
+D1,Undermind deep search,29,29,0.8276,0.8571,0.9101,0.8966,0.6047,24
+D1,Undermind deep search,29,30,0.8,0.8571,0.9032,0.8667,0.6047,24
+D1,Undermind deep search,29,40,0.6,0.8571,0.8423,0.65,0.6047,24
+D1,Undermind deep search,29,50,0.48,0.8571,0.8263,0.52,0.6047,24
+D2,"Consensus deep research, max effort (ranked table)",34,10,1.0,0.3571,1.0,1.0,0.2326,10
+D2,"Consensus deep research, max effort (ranked table)",34,20,0.85,0.6071,0.9129,0.95,0.4419,17
+D2,"Consensus deep research, max effort (ranked table)",34,30,0.7667,0.8214,0.8803,0.9,0.6279,23
+D2,"Consensus deep research, max effort (ranked table)",34,34,0.6765,0.8214,0.8837,0.9118,0.7209,23
+D2,"Consensus deep research, max effort (ranked table)",34,40,0.575,0.8214,0.8485,0.775,0.7209,23
+D2,"Consensus deep research, max effort (ranked table)",34,50,0.46,0.8214,0.8324,0.62,0.7209,23
+D2c,SECONDARY: Consensus ranked table + cited-only papers,40,10,1.0,0.3571,1.0,1.0,0.2326,10
+D2c,SECONDARY: Consensus ranked table + cited-only papers,40,20,0.85,0.6071,0.9129,0.95,0.4419,17
+D2c,SECONDARY: Consensus ranked table + cited-only papers,40,30,0.7667,0.8214,0.8803,0.9,0.6279,23
+D2c,SECONDARY: Consensus ranked table + cited-only papers,40,40,0.6,0.8571,0.9015,0.925,0.8605,24
+D2c,SECONDARY: Consensus ranked table + cited-only papers,40,50,0.48,0.8571,0.8844,0.74,0.8605,24
