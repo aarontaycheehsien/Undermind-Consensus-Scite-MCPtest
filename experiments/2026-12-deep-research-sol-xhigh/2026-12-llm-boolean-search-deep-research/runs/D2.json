@@ -1,0 +1,265 @@
+{
+  "run_id": "D2",
+  "service": "Consensus",
+  "tool": "create_thread (effort max)",
+  "query_type": "Research brief",
+  "parsed_from": [
+    "raw/020_consensus_get_thread.json"
+  ],
+  "ranking_used": "the explicit ranked table (first table with a Rank column, under the heading 'Ranked Relevant Papers')",
+  "consensus_reported": {
+    "stats": {
+      "retrieved": 118884304,
+      "eligible": 1963,
+      "included": 90
+    },
+    "step_count": 148,
+    "n_cited": 40,
+    "status": "idle",
+    "effort": "max",
+    "search_mode": "PRO_RESEARCH"
+  },
+  "n_items": 30,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Can ChatGPT Write a Good Boolean Query for Systematic Review Literature Search?",
+      "doi": "10.1145/3539618.3591703",
+      "year": 2023,
+      "vendor_id": "w:2f76b3b1-2f6b-4663-a46b-6a26bb3cb48f",
+      "abstract": ""
+    },
+    {
+      "rank": 2,
+      "title": "Literature search sandbox: a large language model that generates search queries for systematic reviews",
+      "doi": "10.1093/jamiaopen/ooae098",
+      "year": 2024,
+      "vendor_id": "w:14f7fd04-5602-49f8-911b-9545c7231598",
+      "abstract": ""
+    },
+    {
+      "rank": 3,
+      "title": "Reassessing Large Language Model Boolean Query Generation for Systematic Reviews",
+      "doi": "10.1145/3726302.3730329",
+      "year": 2025,
+      "vendor_id": "w:34bd976d-f3ae-473f-92e1-a63cb4f15231",
+      "abstract": ""
+    },
+    {
+      "rank": 4,
+      "title": "A Reproducibility and Generalizability Study of Large Language Models for Query Generation",
+      "doi": "10.1145/3673791.3698432",
+      "year": 2024,
+      "vendor_id": "w:ed137fa1-310b-43a5-9c54-b82d39599189",
+      "abstract": ""
+    },
+    {
+      "rank": 5,
+      "title": "AutoBool: Reinforcement-Learned LLM for Effective Automatic Systematic Reviews Boolean Query Generation",
+      "doi": "10.18653/v1/2026.eacl-long.68",
+      "year": 2026,
+      "vendor_id": "w:871cff4a-7dd1-4e9b-a842-6b6832fb884c",
+      "abstract": ""
+    },
+    {
+      "rank": 6,
+      "title": "Fully Automated Scholarly Search for Biomedical Systematic Literature Reviews",
+      "doi": "10.1109/access.2024.3405529",
+      "year": 2024,
+      "vendor_id": "w:dd4cac0a-e722-4ad0-b81d-3611ef78628b",
+      "abstract": ""
+    },
+    {
+      "rank": 7,
+      "title": "Accelerating clinical evidence synthesis with large language models",
+      "doi": "10.1038/s41746-025-01840-7",
+      "year": 2025,
+      "vendor_id": "w:7ff94013-5606-4e8e-900a-0078c8c79135",
+      "abstract": ""
+    },
+    {
+      "rank": 8,
+      "title": "MedRAGent: An Automatic Literature Retrieval and Screening System Utilizing Large Language Models with Retrieval-Augmented Generation",
+      "doi": "10.1101/2025.09.18.25335860",
+      "year": 2025,
+      "vendor_id": "w:03b1676f-46a5-42f0-94ed-9971095aeb1f",
+      "abstract": ""
+    },
+    {
+      "rank": 9,
+      "title": "Chained Prompting for Better Systematic Review Search Strategies",
+      "doi": "10.1109/fllm67465.2025.11391048",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 10,
+      "title": "Empowering open medium-sized generative language models for effective structured search in biomedical systematic reviews",
+      "doi": "10.1016/j.ijmedinf.2026.106463",
+      "year": 2026,
+      "vendor_id": "w:419a6a79-b83d-493a-bd44-ffd07009a981",
+      "abstract": ""
+    },
+    {
+      "rank": 11,
+      "title": "Development and Evaluation of a Generative AI Chatbot for Database Searching in Systematic Review",
+      "doi": "10.1111/jnu.70076",
+      "year": 2026,
+      "vendor_id": "w:124fb1fb-2ae8-4764-92cd-56883591638a",
+      "abstract": ""
+    },
+    {
+      "rank": 12,
+      "title": "Evaluating the utility of large language models in generating search strings for systematic reviews in anesthesiology",
+      "doi": "10.1136/rapm-2024-106231",
+      "year": 2025,
+      "vendor_id": "w:e5cd0670-6f47-40a3-84f1-01c1950d136c",
+      "abstract": ""
+    },
+    {
+      "rank": 13,
+      "title": "Quality Evaluation of Generative AI–Based Search Strategies in Systematic Reviews and Comparison of Search Performance with Human Expert (Medical Librarian)",
+      "doi": "10.69528/jkmla.2025.52.1.28",
+      "year": 2025,
+      "vendor_id": "w:c2116cc5-5e80-4799-b3a7-2ef6b9eff729",
+      "abstract": ""
+    },
+    {
+      "rank": 14,
+      "title": "Human vs. machine in medical search strategy development: a comparative evaluation of ChatGPT-4.1",
+      "doi": "10.32384/jeahil21697",
+      "year": 2025,
+      "vendor_id": "w:9fdaa152-b478-4d7e-98c1-479ab322f674",
+      "abstract": ""
+    },
+    {
+      "rank": 15,
+      "title": "An Empirical Study Evaluating ChatGPT’s Performance in Generating Search Strategies for Systematic Reviews",
+      "doi": "10.1002/pra2.1039",
+      "year": 2024,
+      "vendor_id": "w:c978ae0f-ab19-4d78-84aa-45a8b9bd5769",
+      "abstract": ""
+    },
+    {
+      "rank": 16,
+      "title": "Ability of ChatGPT to Generate Systematic Review Search Strategies Compared to a Published Search Strategy",
+      "doi": "10.1080/02763869.2025.2537075",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 17,
+      "title": "Assessing the Quality of Biomedical Boolean Search Strings Generated by Prompted and Unprompted Models Using ChatGPT: A Pilot Study",
+      "doi": "10.1080/02763869.2024.2440848",
+      "year": 2024,
+      "vendor_id": "w:71e4dd2b-8dd2-4d3c-b292-6a0d8c5d39b2",
+      "abstract": ""
+    },
+    {
+      "rank": 18,
+      "title": "Evaluating Large Language Models for Query Refinement in Systematic Review Retrieval of Traditional Chinese Medicine",
+      "doi": "10.2174/0115748936492177260915061800",
+      "year": 2026,
+      "vendor_id": "w:6b3c6878-cf92-41cd-b2ae-94d26045eaad",
+      "abstract": ""
+    },
+    {
+      "rank": 19,
+      "title": "Enhancing search strategies for systematic reviews on drug harms",
+      "doi": "10.1016/j.compbiomed.2025.110464",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 20,
+      "title": "Exploring the use of generative artificial intelligence in systematic searching: A comparative case study of a human librarian, ChatGPT-4 and ChatGPT-4 Turbo",
+      "doi": "10.1177/03400352241263532",
+      "year": 2024,
+      "vendor_id": "w:45f60201-3c8c-49b8-a96a-310258b9016f",
+      "abstract": ""
+    },
+    {
+      "rank": 21,
+      "title": "Assessing the Efficacy of ChatGPT Versus Human Researchers in Identifying Relevant Studies on mHealth Interventions...",
+      "doi": "10.2196/51526",
+      "year": 2024,
+      "vendor_id": "w:973b85e9-7008-46ea-a6d5-7a86c9772b38",
+      "abstract": ""
+    },
+    {
+      "rank": 22,
+      "title": "Evaluation of a Popular Large Language Model in Orthopedic Literature Review",
+      "doi": "10.22038/abjs.2025.84896.3874",
+      "year": 2025,
+      "vendor_id": "w:81edd902-3144-412f-8613-2eaa50f58154",
+      "abstract": ""
+    },
+    {
+      "rank": 23,
+      "title": "Chatbots for conducting systematic reviews in pediatric dentistry",
+      "doi": "10.1016/j.jdent.2025.105733",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 24,
+      "title": "Comparing Manual and ChatGPT Deep Research on Systematic Search and Selection in the PubMed Database on the Topic of Dental Implantology",
+      "doi": "10.1155/ijod/2677641",
+      "year": 2025,
+      "vendor_id": "w:75b939bc-68e5-462d-a10e-7eb0b28e4636",
+      "abstract": ""
+    },
+    {
+      "rank": 25,
+      "title": "PICOT questions and search strategies formulation: A novel approach using artificial intelligence automation",
+      "doi": "10.1111/jnu.13036",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 26,
+      "title": "Evidence-based advanced prompt engineering in nursing research: quality analysis of ChatGPT-generated Boolean search query",
+      "doi": "10.12923/pielxxiw-2025-0002",
+      "year": 2025,
+      "vendor_id": "w:b662c4fe-3da5-4752-9f34-56012c192ab5",
+      "abstract": ""
+    },
+    {
+      "rank": 27,
+      "title": "Comparing LLMs and Proposing an ML-Based Approach for Search String Generation in Systematic Literature Reviews",
+      "doi": "10.5753/sbes.2025.11612",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 28,
+      "title": "A Collection of Systematic Reviews in Computer Science",
+      "doi": "10.48550/arxiv.2604.16330",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 29,
+      "title": "Leveraging prompt-driven generative AI for systematic reviews in digital psychiatry",
+      "doi": "10.1371/journal.pdig.0001666",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 30,
+      "title": "AI-assisted search strategy construction with step-by-step instructions to execute and manage searches across major databases",
+      "doi": "10.1080/02763869.2025.2595567",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    }
+  ]
+}

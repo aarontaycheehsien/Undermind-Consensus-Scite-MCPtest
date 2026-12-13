@@ -1,0 +1,156 @@
+- I’ll identify empirical evaluations and evidence syntheses, then rank the relevant papers and summarize their findings.
+- I’ll search broadly for screening evaluations and systematic syntheses, including studies reporting missed studies, agreement, and workload savings.
+- Searched "large language models title abstract screening systematic review empirical evaluation sensitivity specificity"
+- Searched "ChatGPT GPT-4 title and abstract screening systematic reviews human reviewers validation"
+- Searched "large language model study selection systematic review published inclusion decisions recall precision"
+- Searched "large language models title abstract screening scoping review evaluation"
+- Searched "ChatGPT screening abstracts scoping reviews agreement human reviewers"
+- Searched "large language models title abstract screening rapid reviews evaluation"
+- Searched "GPT rapid evidence review citation screening sensitivity workload"
+- Searched "large language models title abstract screening meta-analysis study selection validation"
+- Searched "ChatGPT abstract eligibility screening meta analyses human comparison"
+- Searched "large language models evidence synthesis literature screening benchmark"
+- Searched "large language models systematic review screening sensitivity false negatives missed studies"
+- Searched "large language models title abstract screening specificity precision false positives"
+- Searched "large language models abstract screening workload time saved human reviewers"
+- Searched "large language models title abstract screening interrater agreement reproducibility"
+- Searched "large language models title abstract screening systematic review meta-analysis performance"
+- Searched "systematic review large language models study selection title abstract screening evaluations"
+- Searched "scoping review large language models title abstract screening evidence synthesis"
+- Searched "meta-analysis ChatGPT systematic review screening accuracy sensitivity specificity"
+- I’ll assess the retrieved studies across all search themes before choosing reviews and evaluations to read closely.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The search found many direct evaluations. I’ll read the main syntheses and contrasting benchmarks, while assessing more candidates.
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Performance varies sharply with workflow and review topic. I’ll trace later evaluations and search specifically for ensembles, calibration, and nonmedical applications.
+- Forward citation search on 4 papers (50 papers)
+- Found papers sharing references (50 papers)
+- Searched "large language model ensemble multiagent title abstract screening sensitivity systematic reviews"
+- Searched "large language models screening systematic reviews calibration recall threshold false negatives"
+- Searched "instruction tuning fine tuning large language models abstract screening Bio-SIEVE systematic reviews"
+- Searched "large language models title abstract screening multilingual grey literature systematic reviews"
+- Searched "large language models environmental ecology evidence synthesis title abstract screening empirical"
+- Searched "large language models software engineering systematic literature review selection screening empirical"
+- Searched "large language models living systematic review title abstract screening prompt validation"
+- Searched "large language models rapid review title abstract screening empirical evaluation human"
+- Searched "large language models title abstract screening systematic review empirical evaluation sensitivity specificity" (page 2)
+- Searched "systematic review large language models study selection title abstract screening evaluations" (page 2)
+- I’ll check the expanded results and read studies that test high-recall workflows, scoping reviews, and multilingual screening.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 4 papers (full text)
+- Read 5 papers (full text)
+- Several apparent matches concern other tasks or older machine learning. I’ll separate these from eligible studies and verify newer reviews and screening benchmarks.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- I’ll verify prospective and human-in-the-loop results, then check specific evaluations cited by the newest evidence map but not yet located.
+- Read 5 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Looked up "Combining large language models enhances screening sensitivity in systematic reviews"
+- Looked up "Evaluation of a popular large language model in orthopedic literature review: comparison to previously published reviews"
+- Looked up "Generating natural language queries for more effective systematic review screening prioritisation"
+- Looked up "MSR59 evaluating systematic literature review screening performance of seven large language models in response to different prompting strategies"
+- Looked up "SA16 Automating Systematic Literature Review Abstract Screening Using Large Language AI Models: A Development and Validation Study"
+- The newest validations add promising results but still miss eligible studies. I’ll check citation coverage across review types and finish assessing the current candidates.
+- Forward citation search on 5 papers (50 papers)
+- Found co-cited papers (50 papers)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 4 papers
+- I’ll read negative comparisons and ambiguous papers so the final set does not mix abstract screening with retrieval, full-text screening, or unrelated classifiers.
+- Graded 20 papers
+- Graded 15 papers
+- Read 4 papers (full text)
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- I’ll target prospective, preclinical, rapid-review, and nonmedical evaluations, and check whether more recent syntheses add studies beyond the current set.
+- Searched "prospective validation large language models title abstract screening systematic reviews human randomized"
+- Searched "preclinical animal systematic review large language model title abstract screening evaluation"
+- Searched "large language models rapid evidence synthesis screening titles abstracts validation"
+- Searched "large language models scoping review abstract screening social sciences education public policy evaluation"
+- Searched "large language models title abstract screening sensitivity specificity systematic review meta analysis review workload reduction"
+- Searched "large language models systematic literature screening human superior failed low recall benchmark"
+- Searched "large language models title abstract screening evidence gap maps systematic mapping studies evaluation"
+- Searched "large language models title abstract screening systematic review empirical evaluation sensitivity specificity" (page 3)
+- Searched "systematic review large language models study selection title abstract screening evaluations" (page 3)
+- Forward citation search on 4 papers (50 papers)
+- I’ll assess the gap-focused results and read environmental, public-policy, and education evaluations alongside key prompting studies.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 4 papers (full text)
+- Read 5 papers (full text)
+- The gap searches mostly returned work already found or unrelated studies. I’ll finish assessing them and verify the remaining substantive screening evaluations.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 3 papers
+- Read 5 papers (full text)
+- Read 5 papers (full text)
+- I’ll check the remaining borderline reviews and tool papers, focusing on whether they actually report screening results rather than proposed methods.
+- Read 3 papers (full text)
+- Read 5 papers (full text)
+- Backward citation search on 3 papers (50 papers)
+- I’ll verify the final bibliography leads and recent workflows, especially where relevance screening may instead be database curation or general text classification.
+- Graded 20 papers
+- Graded 14 papers
+- Read 4 papers (full text)
+- Read 4 papers (full text)
+- The searches and citation trails now converge on the same core studies. I’ll make a final check of comparative and human-assisted evaluations before handing back the evidence.
+- Graded 2 papers
+- Read 5 papers (full text)
+- Read 3 papers (full text)
+- Read 5 papers (full text)
+- I’ll check the last new citations and a few remaining applied evaluations. Coverage is broad; the main unresolved issues are inaccessible texts and overlapping versions.
+- Graded 3 papers
+- Read 5 papers (full text)
+- Read 4 papers (full text)
+- I’ll finish the remaining high-priority checks, keeping empirical research letters but excluding protocols, narrative reviews, and studies of other review stages.
+- Graded 1 paper
+- Read 5 papers (full text)
+- Read 4 papers (full text)
+- I’ll finish checking the remaining citations and error analyses, then hand back the reviewed papers with clear warnings about eligibility, duplicate versions, and uncertain metrics.
+- Graded 4 papers
+- Read 5 papers (full text)
+- Read 4 papers (full text)
+- One new empirical Delphi-screening paper emerged from the final checks. I’ll assess it and verify the remaining recall-safety methods before closing.
+- Graded 1 paper
+- Read 5 papers (full text)
+- The searches and citation checks now converge, and all retrieved candidates have been assessed. I’ll hand back the evidence with exclusions and limitations clearly flagged.
+- The search found well over 20 relevant studies. I’ll distinguish syntheses from primary evaluations, exclude ineligible or duplicate records, and report version-specific DOIs where available.
+- Read 100 papers (abstracts)
+Papers: 104,137,456 retrieved, 987 eligible, 100 included in the analysis.

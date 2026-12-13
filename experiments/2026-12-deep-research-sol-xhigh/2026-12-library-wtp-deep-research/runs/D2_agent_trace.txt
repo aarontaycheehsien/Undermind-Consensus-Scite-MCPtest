@@ -1,0 +1,132 @@
+- I’ll look for empirical studies and qualifying evidence reviews, then rank the relevant papers and summarise their findings.
+- I’ll search across valuation methods, user groups and library resources, alongside searches for systematic evidence reviews.
+- Searched "academic library services users willingness to pay empirical valuation"
+- Searched "university library contingent valuation willingness to pay willingness to accept"
+- Searched "academic library willingness to accept compensation loss services"
+- Searched "academic library choice experiment willingness to pay discrete choice"
+- Searched "university library conjoint analysis willingness to pay"
+- Searched "students willingness to pay university library services fees survey"
+- Searched "faculty willingness to pay academic library resources"
+- Searched "researchers willingness to pay academic library services"
+- Searched "academic library electronic journals databases willingness to pay users"
+- Searched "academic library borrowing reference information services user fees willingness to pay"
+- Searched "academic libraries contingent valuation systematic review"
+- Searched "library willingness to pay scoping review meta-analysis"
+- Searched "academic library economic valuation user willingness to pay determinants"
+- Searched "university library monetary value contingent valuation student survey"
+- I’ll screen the opening results across all searches before choosing papers for closer reading.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The screening found direct valuation studies and several borderline reviews. I’ll read core studies and check whether the reviews cover eligible evidence.
+- Read 5 papers (full text)
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The studies distinguish direct payments from replacement costs. I’ll follow their citations and search more narrowly for fee surveys and compensation estimates.
+- Forward citation search on 4 papers (50 papers)
+- Searched "academic library users willingness pay fee based information services survey Nigeria"
+- Searched "university library willingness to pay willingness to accept compensation valuation survey"
+- Searched "academic library external users willingness pay membership fees"
+- Searched "academic library interlibrary loan willingness pay charges survey"
+- Searched "academic library contingent valuation systematic literature review willingness pay"
+- Searched "academic library economic valuation meta analysis willingness pay review"
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll screen the targeted searches and citation results, focusing on direct payment measures rather than general library value or satisfaction.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 2 papers (full text)
+- I’ll broaden the geographic coverage and inspect conjoint studies, where service preferences may not include a monetary measure.
+- Searched "academic library contingent valuation willingness pay Iran university users"
+- Searched "university library services willingness pay India Bangladesh Pakistan students"
+- Searched "university library contingent valuation China Taiwan willingness pay"
+- Searched "academic library services willingness pay Africa Nigeria fee survey students"
+- Searched "university library willingness accept compensation library closure"
+- Searched "academic library willingness pay study space opening hours"
+- Searched "academic library services users willingness to pay empirical valuation" (page 2)
+- Read 3 papers (full text)
+- Backward citation search on 2 papers (37 papers)
+- I’ll screen the regional results and new references. Related publications will be tracked separately from independent survey samples.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- A digital-library study measures willingness to pay more, an additional strand. I’ll verify it and follow the document-delivery and fee-survey literature.
+- Read 2 papers (full text)
+- Forward citation search on 5 papers (50 papers)
+- Found papers sharing references (50 papers)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll check the new citation neighbours and search for willingness-to-pay-more measures, which may appear in service-quality studies rather than valuation papers.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Searched "academic digital library willingness to pay more service quality loyalty satisfaction"
+- Searched "university library willingness to pay premium behavioral intentions"
+- Searched "KDI School library willingness to accept willingness to pay economic value"
+- Searched "academic library compensation willingness to accept contingent valuation survey"
+- Backward citation search on 2 papers (50 papers)
+- I’ll check the new searches and remaining borderline papers, especially whether reported values are users’ payment preferences or only library costs.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 2 papers (full text)
+- Most recent candidates concern satisfaction rather than payment. I’ll work through the remaining pool and check the detailed survey report for payment proportions.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 1 paper (full text)
+- A thesis points to an early university-library payment study. I’ll resolve that lead and test monetary-valuation terms that may uncover overlooked research.
+- Looked up "Project for evaluating the benefits from university libraries: final report"
+- Searched "university library monetary valuation users contingent valuation empirical"
+- Searched "academic library willingness pay online search database fees students faculty"
+- Searched "academic library willingness pay improved services survey fees postgraduate"
+- Searched "academic research library contingent valuation economic value compensation"
+- Searched "university library willingness to pay economic valuation China model empirical"
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll screen the latest targeted results and check whether the ROI overview reports payment data, rather than treating economic value as willingness to pay.
+- Read 1 paper (full text)
+- Screening has reached its limit, but a paper identifies two concrete valuation reports. I’ll resolve those leads before closing the search.
+- Looked up "The Use and Outcomes of University Library Print and Electronic Collections"
+- Looked up "Library Value Calculation"
+- Read 1 paper (full text)
+- I’ll hand back the examined evidence, distinguishing eligible payment studies from adjacent valuation work and flagging access and screening limits.
+- The search found direct studies and related reviews, but some candidates do not meet your criteria. I’ll distinguish verified findings from uncertain cases and note overlapping datasets.
+- Read 85 papers (abstracts and PDFs)
+Papers: 83,725,527 retrieved, 2,167 eligible, 85 included in the analysis.

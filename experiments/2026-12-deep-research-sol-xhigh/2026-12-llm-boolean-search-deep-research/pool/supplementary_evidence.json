@@ -1,0 +1,102 @@
+{
+  "10.1038/s41746-025-02273-y": {
+    "text": "Clinical evidence underpins informed healthcare decisions, yet integrating it into real-time practice remains challenging due to intensive workloads, complex procedures, and time constraints. This study presents Quicker, an LLM-powered system that automates evidence synthesis and generates clinical ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1093/jamia/ocaa148": {
+    "text": "Abstract Objective Systematic reviews are important in health care but are expensive to produce and maintain. The authors explore the use of automated transformations of Boolean queries to improve the identification of relevant studies for updates ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1136/rapm-2024-106231": {
+    "text": "BackgroundThis study evaluated the effectiveness of large language models (LLMs), specifically ChatGPT 4o and a custom-designed model, Meta-Analysis Librarian, in generating accurate search strings for systematic reviews (SRs) in the field of anesthesiology.MethodsWe selected 85 SRs from the top 10 ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1155/ijod/2677641": {
+    "text": "IntroductionDental implantology has seen rapid technological advancements, with artificial intelligence (AI) increasingly integrated into diagnostic, planning, and surgical processes. The release of chat‐generative pretrained transformer (ChatGPT) and its subsequent updates, including the deep resea...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1371/journal.pdig.0001666": {
+    "text": "The scale and pace of evidence generation in digital psychiatry increasingly exceed the capacity of traditional systematic literature review (SLR) methods. Large language models (LLMs) are gaining traction in evidence synthesis, yet limited guidance exists for integrating generative AI into transpar...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.2196/51526": {
+    "text": "Background ChatGPT by OpenAI emerged as a potential tool for researchers, aiding in various aspects of research. One such application was the identification of relevant studies in systematic reviews. However, a comprehensive comparison of the efficacy of relevant study identification bet...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1017/rsm.2026.10118": {
+    "text": "Abstract Evidence synthesis (ES) is costly and time-intensive. Artificial intelligence (AI) tools are increasingly used to automate or semi-automate ES tasks. We conducted a living rapid review of AI tools that automate or semi-automate ES tasks. We searched for published articles ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.1038/s41746-025-01840-7": {
+    "text": "Abstract Clinical evidence synthesis largely relies on systematic reviews (SR) of clinical studies from medical literature. Here, we propose a generative artificial intelligence (AI) pipeline named to streamline study search, study screening, and data extraction tasks in SR. We chose publ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.2196/preprints.85051": {
+    "text": "BACKGROUND Systematic reviews play a critical role in synthesizing evidence across numerous studies, providing a foundation for informed decision-making in medical practice. However, the process is resource-intensive, requiring proficiency in constructing Boolean queries and ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.22477/vi.widat.19": {
+    "text": "Introdução: Desde seu lançamento o ChatGPT 3 (Generative Pretrained Transformer), uma Inteligência artificial generativa, do tipo texto para texto, passou a ser testado e aplicado em diversos contextos, inclusive no contexto científico. Objetivos: A presente pesquisa tem como objetivo verificar as...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.23970/ahrqepcwhitepapermachine2": {
+    "text": "Introduction. Tools that leverage machine learning, a subset of artificial intelligence, are becoming increasingly important for conducting evidence synthesis as the volume and complexity of primary literature expands exponentially. In response, we have created a living rapid review and evidence map...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.32384/jeahil20623": {
+    "text": "This evidence summary explores the potential and limitations of using ChatGPT for developing systematic literature searches. A systematic search identified the current peer-reviewed and grey literature. Studies were selected according to eligibility criteria. Included studies were analysed and synth...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/023_scite_search_literature.json"
+  },
+  "10.22038/abjs.2025.84896.3874": {
+    "text": "Objectives: Large language models (LLMs) may improve the process of conducting systematic literature reviews. Our aim was to evaluate the utility of one popular LLM chatbot, Chat Generative Pre-trained Transformer (ChatGPT), in systematic literature reviews when compared to traditionally conducted reviews. Methods: We identified five systematic reviews published in the Journal of Bone and Joint Surgery from 2021 to 2022. We retrieved the clinical questions, methodologies, and included studies for each review. We evaluated ChatGPT's performance on three tasks. (1) For each published systematic review's core clinical question, ChatGPT designed a relevant database search strategy. (2) ChatGPT screened the abstracts of those articles identified by that search strategy for inclusion in a review. (3) For one systematic review, ChatGPT reviewed each individual manuscript identified after screening to identify those that fit inclusion criteria. We compared the performance of ChatGPT on each of these three tasks to the previously published systematic reviews. Results: ChatGPT captured a median of 91% (interquartile range, IQR 84%, 94%) of articles in the published systematic reviews. After screening of these abstracts, ChatGPT was able to capture a median of 75% (IQR 70%, 79%) of articles included in the published systematic reviews. On in-depth screening of manuscripts, ChatGPT captured only 55% of target publications; however, this improved to 100% on review of the manuscripts that ChatGPT identified on this step. Qualitative analysis of ChatGPT's performance highlighted the importance of prompt design and engineering. Conclusion: Using published reviews as a gold standard, ChatGPT demonstrated ability in replicating fundamental tasks for orthopedic systematic review. Cautious use and supervision of this general purpose LLM, ChatGPT, may aid in the process of systematic literature review. Further study and discussion regarding the role of LLMs in literature review is needed.",
+    "source": "OpenAlex exact Work DOI lookup",
+    "raw": "raw/026_OpenAlex_get_work_browser.json"
+  },
+  "10.48550/arxiv.2604.16330": {
+    "text": "Systematic reviews are the standard method for synthesizing scientific evidence, but their creation requires substantial manual effort, particularly during retrieval and screening. While recent work has explored automating these steps, evaluation resources remain largely confined to the biomedical domain, limiting reproducible experimentation in other domains. This paper introduces SR4CS, a large-scale collection of systematic reviews in computer science, designed to support reproducible research on Boolean query generation, retrieval, and screening. The corpus comprises 1,212 systematic reviews with their original expert-designed Boolean search queries, 104,316 resolved references, and structured methodological metadata. For controlled evaluation, the original Boolean queries are additionally provided in a normalized, approximated form operating over titles and abstracts. To illustrate the intended use of the collection, baseline experiments compare the approximated expert Boolean queries with zero-shot LLM-generated Boolean queries, BM25, and dense retrieval under a unified evaluation setting. The results highlight systematic differences in precision, recall, and ranking behavior across retrieval paradigms and expose limitations of naive zero-shot Boolean generation. SR4CS is released under an open license on Zenodo (https://doi.org/10.5281/zenodo.17163932), together with documentation and code (https://github.com/webis-de/scolia26-sr4cs), to enable reproducible evaluation and future research on scaling systematic review automation.",
+    "source": "OpenAlex exact Work DOI lookup",
+    "raw": "raw/028_OpenAlex_get_work_browser.json"
+  },
+  "10.1145/3308558.3313544": {
+    "text": "In the medical domain, systematic reviews are a highly trustworthy evidence source used to inform clinical diagnosis and treatment, and governmental policy making. Systematic reviews must be complete in that all relevant literature for the research question of the review must be synthesised in order to produce a recommendation. To identify the literature to screen for inclusion in systematic reviews, information specialists construct complex Boolean queries that capture the information needs defined by the research questions of the systemic review. However, in the quest for total recall, these Boolean queries return many non relevant results. In this paper, we propose automatic methods for Boolean query refinement in the context of systematic review literature retrieval with the aim of alleviating this high-recall, low-precision problem. To do this, we build upon current literature and define additional semantic transformations for Boolean queries in the form of query expansion and reduction. Empirical evaluation is done on a set of real systematic review queries to show how our method performs in a realistic setting. We found that query refinement strategies produced queries that were more effective than the original in terms of six information retrieval evaluation measures. In particular, queries were refined to increase precision, while maintaining, or even increasing, recall - this, in turn, translates into both time and cost savings when creating laborious and expensive systematic reviews.",
+    "source": "OpenAlex exact Work DOI lookup",
+    "raw": "raw/029_OpenAlex_get_work_browser.json"
+  },
+  "10.1145/3366423.3380185": {
+    "text": "Formulating Boolean queries for systematic review literature search is a challenging task. Commonly, queries are formulated by information specialists using the protocol specified in the review and interactions with the research team. Information specialists have in-depth experience in how to formulate queries in this domain, but may not have in-depth knowledge about the reviews’ topics. Query formulation requires a significant amount of time and effort, and is performed interactively; specialists repeatedly formulate queries, attempt to validate their results, and reformulate specific Boolean clauses. In this paper, we investigate the possibility of automatically formulating a Boolean query from the systematic review protocol. We propose a novel five-step approach to automatic query formulation, specific to Boolean queries in this domain, which approximates the process by which information specialists formulate queries. In this process, we use syntax parsing to derive the logical structure of high-level concepts in a query, automatically extract and map concepts to entities in order to perform entity expansion, and finally apply post-processing operations (such as stemming and search filters). Automatic query formulation for systematic review literature search has several benefits: (i) it can provide reviewers with an indication of the types of studies that will be retrieved, without the involvement of an information specialist, (ii) it can provide information specialists with an initial query to begin the formulation process, and (iii) it can provide researchers that perform rapid reviews with a method to quickly perform searches.",
+    "source": "OpenAlex exact Work DOI lookup",
+    "raw": "raw/030_OpenAlex_get_work_browser.json"
+  },
+  "10.1016/j.iswa.2022.200141": {
+    "text": "High-quality medical systematic reviews require comprehensive literature searches to ensure the recommendations and outcomes are sufficiently reliable. Indeed, searching for relevant medical literature is a key phase in constructing systematic reviews and often involves domain (medical researchers) and search (information specialists) experts in developing the search queries. Queries in this context are highly complex, based on Boolean logic, include free-text terms and index terms from standardised terminologies (e.g., the Medical Subject Headings (MeSH) thesaurus), and are difficult and time-consuming to build. The use of MeSH terms, in particular, has been shown to improve the quality of the search results. However, identifying the correct MeSH terms to include in a query is difficult: information experts are often unfamiliar with the MeSH database and unsure about the appropriateness of MeSH terms for a query. Naturally, the full value of the MeSH terminology is often not fully exploited. This article investigates methods to suggest MeSH terms based on an initial Boolean query that includes only free-text terms. In this context, we devise lexical and pre-trained language models based methods. These methods promise to automatically identify highly effective MeSH terms for inclusion in a systematic review query. Our study contributes an empirical evaluation of several MeSH term suggestion methods. We further contribute an extensive analysis of MeSH term suggestions for each method and how these suggestions impact the effectiveness of Boolean queries.",
+    "source": "OpenAlex exact Work DOI lookup",
+    "raw": "raw/032_OpenAlex_get_work_browser.json"
+  },
+  "10.1007/978-3-031-07472-1_8": {
+    "text": "Empirical evaluations with 10 SLR datasets showed our approach to achieve comparable performance to that of queries manually composed by SLR authors.",
+    "source": "Consensus report quotation 13.1",
+    "raw": "raw/021_consensus_get_thread.json"
+  },
+  "10.1016/j.is.2023.102231": {
+    "text": "Empirical evaluations with 10 SLR datasets showed our approach achieves comparable performance to queries manually composed by SLR authors.",
+    "source": "Consensus report quotation 15.1",
+    "raw": "raw/021_consensus_get_thread.json"
+  },
+  "10.1016/j.jclinepi.2026.112383": {
+    "text": "Although 60.6% of assessments were rated as having a low risk, key safeguards against overfitting and data leakage were rarely reported; for example, locking the test set before prompt optimization, a basic protection against information leakage, was not reported in 99.8% of tasks.",
+    "source": "Consensus report quotation 40.1",
+    "raw": "raw/021_consensus_get_thread.json"
+  }
+}

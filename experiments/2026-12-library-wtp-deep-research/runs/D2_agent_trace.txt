@@ -1,0 +1,106 @@
+Consensus agent trace, from raw/015_Consensus_get_thread.json (include_trace=true).
+
+- I’ll identify and rank eligible empirical studies and systematic evidence reviews, then summarize their findings.
+- I'll search broadly across valuation methods, library resources, and user groups, including systematic evidence reviews.
+- Searched "academic library services users willingness to pay contingent valuation"
+- Searched "university library willingness to accept compensation students faculty"
+- Searched "academic libraries willingness to pay choice experiment conjoint analysis"
+- Searched "university library services user fees willingness to pay survey"
+- Searched "academic library electronic resources databases willingness to pay users"
+- Searched "academic library willingness to pay systematic review meta-analysis scoping review"
+- Searched "university library contingent valuation monetary value students"
+- Searched "research library researchers willingness to pay journal access"
+- Searched "academic library digital library willingness to pay subscription"
+- Searched "university library willingness to pay Nigeria students faculty"
+- Searched "academic library willingness to pay interlibrary loan document delivery"
+- Searched "academic library willingness to pay library services economic valuation China Korea India"
+- I'll screen the retrieved studies to separate direct user valuations from general library value and satisfaction research.
+- Graded 20 papers
+- The first studies cover whole libraries, electronic resources, and individual services. I'll verify these measures and screen more candidates.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Read 2 papers (full text)
+- The pilot study confirms service-specific valuations, and some Portuguese papers share one survey. I'll trace related work and check reviews and compensation studies.
+- Forward citation search on 5 papers (50 papers)
+- Searched "library contingent valuation willingness to pay systematic review meta-analysis academic university"
+- Searched "university academic library willingness to accept compensation loss library services"
+- Read 2 papers (full text)
+- I'll examine the citation-linked studies and review candidates, keeping academic-library payment measures distinct from public-library or publishing charges.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll check whether the review candidates actually synthesize academic-library payment evidence and look for user-fee studies outside the core cases.
+- Read 3 papers (full text)
+- Searched "university library users willingness to pay fee based information services survey Nigeria Bangladesh Pakistan"
+- Searched "academic university library contingent valuation willingness to pay Indonesia Malaysia Thailand"
+- Graded 20 papers
+- Graded 20 papers
+- Several direct studies are now confirmed, but many candidates remain unexamined. I'll screen regional surveys and more of the opening results.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll go deeper into the strongest valuation searches and inspect the Swiss, Korean digital-resource, and Nigerian user-payment studies.
+- Searched "academic library services users willingness to pay contingent valuation" (page 2)
+- Searched "university library contingent valuation monetary value students" (page 2)
+- Read 2 papers (full text)
+- Forward citation search on 3 papers (9 papers)
+- I'll screen the deeper valuation results and newly linked studies before deciding which searches need further expansion.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 7 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- New candidates cover Chinese university libraries, Iranian crisis scenarios, and Korean learning spaces. I'll verify these and search those areas directly.
+- Read 0 papers (full text)
+- Searched "China university library economic value contingent valuation willingness to pay users"
+- Searched "academic library information commons reading room study space willingness to pay"
+- Found papers sharing references (50 papers)
+- Full text is unavailable for the latest candidates. I'll assess the targeted searches and related studies before pursuing further leads.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll distinguish genuine payment studies from fee-policy discussions and check whether the remaining valuation reviews meet the requested scope.
+- Read 1 paper (full text)
+- Searched "academic library users "willing to pay" fees survey"
+- Searched "academic library conjoint analysis document delivery reference cost price willingness pay"
+- Graded 20 papers
+- Graded 20 papers
+- I'll screen the fee and conjoint results, then check the postgraduate, health-library, and Portuguese reports for usable payment evidence.
+- Graded 20 papers
+- Graded 20 papers
+- Read 1 paper (full text)
+- I'll use the remaining full-text checks to resolve uncertain inclusions, especially fee-service surveys and library settings that may fall outside the scope.
+- Read 3 papers (full text)
+- Several Portuguese reports may share the same survey. I'll check the longer reports for payment amounts, sample details, and duplicate findings.
+- Read 4 papers (full text)
+- A cited early study contrasts personal and departmental payments. I'll look it up and check the remaining reviews and ambiguous resource valuations.
+- Looked up a paper
+- Read 3 papers (full text)
+- I'll check the newly cited article-reading valuation and broader reports for monetary payment estimates, rather than assuming all ROI studies qualify.
+- Read 2 papers (full text)
+- I'll check two foundational reports to see whether their contingent valuations report users' monetary payment estimates or only replacement costs.
+- Looked up "Contingent Valuation in Academic and Public Libraries"
+- Looked up "The Use and Outcomes of University Library Print and Electronic Collections"
+- I'll make a final check of replacement-access and fee-payment studies, separating measured willingness from observed service use or institutional costs.
+- Read 1 paper (full text)
+- I'll hand back the examined studies, flagging overlapping surveys, uncertain inclusions, unavailable full texts, and the limits of the screening.
+- The search found direct studies and overlapping reports, but screening was incomplete. I’ll distinguish confirmed findings from uncertain candidates and avoid padding the list.
+- Read 94 papers (abstracts)
+Papers: 48,188,105 retrieved, 1,562 eligible, 94 included in the analysis.

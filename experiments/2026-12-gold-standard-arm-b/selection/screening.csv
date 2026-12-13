@@ -1,0 +1,36 @@
+stratum,order,openalex_id,decision,criterion,evidence,reason
+fresh,1,W7214062803,pending_fulltext,,,full text behind a browser challenge (papers.iafor.org)
+fresh,2,W7207614277,pending_fulltext,,,full text behind a browser challenge (link.springer.com)
+fresh,3,W7214309362,exclude,E1,abstract,bibliometric analysis of highly cited articles; not a review of primary studies
+fresh,4,W7213539788,exclude,E1,abstract,bibliometric analysis of a national research output
+fresh,5,W7164927242,exclude,E4,full text,eligible records include theoretical essays; book reviews and editorial statements
+fresh,6,W7223093657,exclude,E1,full text,conceptual analysis of a literature; no systematic search or flow reported
+fresh,7,W7242246820,exclude,E4,full text,included studies include conceptual papers
+fresh,8,W7220496185,exclude,E1,abstract,narrative review
+fresh,9,W7249414288,pending_fulltext,,,full text not retrievable (DOI resolver and publisher page failed)
+fresh,10,W7220946711,exclude,E1,abstract,bibliometric mapping of articles and dissertations
+fresh,11,W7202389770,exclude,E1,abstract,protocol
+fresh,12,W7240068573,exclude,E2,full text,last search date not reported in the article
+fresh,13,W7221080132,exclude,E2,full text,no search date; papers selected by relevance scoring
+fresh,14,W7206188259,pending_fulltext,,,full text behind a browser challenge (EBLIP); abstract reports 15 included studies
+fresh,15,W7213516625,exclude,E3,full text,included-study count inconsistent (11 in abstract; 15 in text); includes conceptual work
+fresh,16,W7222972666,exclude,E6,full text,full text in Russian
+fresh,17,W7225233037,exclude,E2,full text,authors state search dates were not recorded; includes conceptual work
+fresh,18,W7214106371,exclude,E2,full text,last search date not reported
+fresh,19,W7225228823,pending_fulltext,,,full text behind a browser challenge (Wiley)
+fresh,20,W7220944685,pending_fulltext,,,full text not retrievable (empty response from De Gruyter)
+fresh,21,W7240481394,exclude,E4,abstract,included works include narrative pieces
+fresh,22,W7221654203,exclude,E1,abstract,bibliometric analysis
+fresh,23,W7235123200,exclude,E2,full text,search date not reported
+fresh,24,W7242564920,exclude,E4,abstract,sources include grey documents and organisation websites
+fresh,25,W7235660676,pending_fulltext,,,full text behind a browser challenge (Sage); abstract suggests guidance documents may be included
+fresh,26,W7213218812,exclude,E2,abstract,studies purposively selected; no systematic search
+fresh,27,W7219921821,pending_fulltext,,,only abstract and references retrievable
+fresh,28,W7222816385,pending_fulltext,,,full text behind a browser challenge (Sage)
+fresh,29,W7216365837,exclude,E4,abstract,included items include reports; reviews and case studies
+fresh,30,W7223702656,exclude,E3,full text,included-studies table lists 3 of 19 studies; eligibility admits systematic reviews
+fresh,31,W7242588294,exclude,E2,full text,search date not reported
+fresh,32,W7221592452,exclude,E4,abstract,139 sources of mixed types
+fresh,33,W7213518374,exclude,E4,full text,sample includes theoretical sources and statistical documents
+fresh,34,W7214078458,pending_fulltext,,,full text behind a browser challenge (Sage)
+fresh,35,W7240923608,exclude,E3,full text,included studies not identified (Appendix 1 cited but absent)

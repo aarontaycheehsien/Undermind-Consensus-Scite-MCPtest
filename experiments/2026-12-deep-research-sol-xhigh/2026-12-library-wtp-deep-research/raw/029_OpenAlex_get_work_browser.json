@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T06:02:58.867Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.4275/kslis.2011.45.4.027?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W2073912755",
+    "doi": "10.4275/kslis.2011.45.4.027",
+    "title": "A Critical Review of Research on the Economic Valuation of Libraries",
+    "year": 2011,
+    "abstract": "The value of the library has always been recognized positively. Economic valuation of libraries and their services uses a concrete methodology that enables the quantification of library value and communication of said value among library stakeholders. This paper presents a comprehensive review of literature on economic valuation of the library based on a total of 89 studies conducted over the last quarter-century. Research on library valuation began in the mid-1990's with the formal exploration of the value of public libraries from a theoretical point of view. In the 2000's, various theories and methodologies were reviewed and put into actual measurement studies. The comprehensive review and analysis point to the need for the development of consistent and reliable set of methods, which will facilitate further application of methods and comparison of results. keywords 도서관 가치 평가 , 도서관 경제성 , 경제성 평가 , 공공도서관 , 대학도서관 , Library Valuation , Economic Value of Library , Economic Valuation , Public Library , Academic Library"
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}

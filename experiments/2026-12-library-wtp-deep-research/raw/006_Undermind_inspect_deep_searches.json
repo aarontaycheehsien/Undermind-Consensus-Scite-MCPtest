@@ -1,0 +1,18 @@
+{
+  "seq": 6,
+  "tool_use_id": "toolu_01EgtwJBYiR6EBox1A1C3kdp",
+  "tool": "mcp__Undermind__inspect_deep_searches",
+  "called_at": "2026-12-10T18:36:36.519Z",
+  "returned_at": "2026-12-10T18:36:37.917Z",
+  "is_error": false,
+  "arguments": {
+    "workspace_id": "8533162a-f22f-4b7e-b498-06c023ca5dd6",
+    "names": [
+      "D1 willingness to pay for academic library services deep search"
+    ],
+    "status_only": true
+  },
+  "response_text": "{\"result\":\"/D1 willingness to pay for academic library services deep search (status: in_progress)\\n\\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\\n\\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/8533162a-f22f-4b7e-b498-06c023ca5dd6?path=<its URL-encoded path>\"}",
+  "response_restored_from": null,
+  "redactions": null
+}

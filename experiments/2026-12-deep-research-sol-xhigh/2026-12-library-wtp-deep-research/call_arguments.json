@@ -1,0 +1,13 @@
+{
+  "undermind_create_workspace": {
+    "title": "Library WTP deep research experiment 2026-12-10"
+  },
+  "undermind_launch_deep_search": {
+    "name": "D1 willingness to pay for academic library services deep search",
+    "goal": "How willing are users to pay for academic library services? Identify studies that empirically measure the willingness of students, faculty, researchers or other users to pay (or their willingness to accept compensation) for academic library services, resources or the academic library as a whole, for example using contingent valuation, choice experiments, conjoint analysis or survey questions about paying fees, and that report willingness-to-pay amounts, the proportions of users willing to pay, or the factors associated with willingness to pay. Also identify systematic reviews, scoping reviews and meta-analyses of such studies. Only include papers that report empirical research on users' willingness to pay for academic library services, or that are systematic reviews, scoping reviews or meta-analyses on this topic; exclude commentaries, editorials and narrative reviews. Include relevant studies regardless of their findings. Provide a ranked list of relevant papers, most relevant first, with titles and DOIs where available, and summarise the evidence. Aim for at least 20 relevant papers if available, and list every relevant paper you find; do not pad with irrelevant papers."
+  },
+  "consensus_create_thread": {
+    "input_message": "How willing are users to pay for academic library services? Identify studies that empirically measure the willingness of students, faculty, researchers or other users to pay (or their willingness to accept compensation) for academic library services, resources or the academic library as a whole, for example using contingent valuation, choice experiments, conjoint analysis or survey questions about paying fees, and that report willingness-to-pay amounts, the proportions of users willing to pay, or the factors associated with willingness to pay. Also identify systematic reviews, scoping reviews and meta-analyses of such studies. Only include papers that report empirical research on users' willingness to pay for academic library services, or that are systematic reviews, scoping reviews or meta-analyses on this topic; exclude commentaries, editorials and narrative reviews. Include relevant studies regardless of their findings. Provide a ranked list of relevant papers, most relevant first, with titles and DOIs where available, and summarise the evidence. Aim for at least 20 relevant papers if available, and list every relevant paper you find; do not pad with irrelevant papers.",
+    "effort": "max"
+  }
+}

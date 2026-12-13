@@ -1,0 +1,32 @@
+{
+  "10.21203/rs.3.rs-10909832/v1": {
+    "text": "Abstract Background The yearly number of publications in many fields, including research on potential health effects of electromagnetic fields (EMF), has steadily risen, making systematic reviews (SRs) increasingly laborious. Automating the title and abstract screening phase using l...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  },
+  "10.21203/rs.3.rs-5063165/v1": {
+    "text": "Abstract Systematic reviews represent a cornerstone of evidence-based research, yet the process is labor-intensive and time-consuming, often requiring substantial human resources. The advent of Large Language Models (LLMs) offers a novel approach to streamlining systematic reviews, particula...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  },
+  "10.3389/fdsfr.2024.1379260": {
+    "text": "Pharmacovigilance plays a crucial role in ensuring the safety of pharmaceutical products. It involves the systematic monitoring of adverse events and the detection of potential safety concerns related to drugs. Manual literature screening for pharmacovigilance related articles is a labor-intensive a...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  },
+  "10.48550/arxiv.2608.12741": {
+    "text": "Evidence in rapidly evolving fields is fragmented across academic studies, industry reports, policy documents, and media sources that differ in quality, structure, and purpose, making timely synthesis difficult. Large language models (LLMs) may accelerate this work, but their reliability across the ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  },
+  "10.1038/s41746-025-01840-7": {
+    "text": "Abstract Clinical evidence synthesis largely relies on systematic reviews (SR) of clinical studies from medical literature. Here, we propose a generative artificial intelligence (AI) pipeline named to streamline study search, study screening, and data extraction tasks in SR. We chose publ...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  },
+  "10.3233/shti260255": {
+    "text": "Systematic reviews are essential for evidence-based healthcare but remain highly resource-intensive, with most retrieved studies ultimately excluded after manual screening. This study developed and evaluated a hybrid expert–LLM workflow to reduce human workload while maintaining accuracy and transpa...",
+    "source": "Scite search_literature exact DOI look-up",
+    "raw": "raw/002_scite_search_literature.json"
+  }
+}

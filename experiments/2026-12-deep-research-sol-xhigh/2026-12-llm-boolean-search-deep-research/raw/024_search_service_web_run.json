@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-11T05:45:43.628Z",
+  "completed_at": "2026-12-11T05:45:44.315Z",
+  "tool": "search_service_web_run",
+  "arguments": {
+    "open": [
+      {
+        "ref_id": "https://api.openalex.org/works/https://doi.org/10.22038/abjs.2025.84896.3874"
+      }
+    ],
+    "n_results": 1,
+    "n_tokens": 2400
+  },
+  "response_text": "Internal Error ()\n【turn171003472view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.openalex.org/works/https://doi.org/10.22038/abjs.2025.84896.3874\",\"lineno\":null}); \nURL https://api.openalex.org/works/https%3A/doi.org/10.22038/abjs.2025.84896.3874 is not accessible via this tool.",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Internal Error ()\n【turn171003472view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.openalex.org/works/https://doi.org/10.22038/abjs.2025.84896.3874\",\"lineno\":null}); \nURL https://api.openalex.org/works/https%3A/doi.org/10.22038/abjs.2025.84896.3874 is not accessible via this tool."
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

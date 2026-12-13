@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T06:02:58.653Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1300/j472v01n02_08?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W1966500928",
+    "doi": "10.1300/j472v01n02_08",
+    "title": "Characteristics of Interlibrary Loan Usage in the Small College Library",
+    "year": 1991,
+    "abstract": "A key component of modern librarianship is resource sharing. This report is concerned with the characteristics of users of interlibrary loan at one small college library. Some of the factors examined include the number of students and faculty who use ILL, the general subject areas they request, and their willingness to pay for those materials. Student requests, in particular, were reviewed using a variety of factors. Included were class standing, type of material requested, number of items received, and trends in usage throughout the year. The findings indicate that seniors were the predominant student users, that materials in the sciences were most commonly asked for, and that periodicals were requested more often than books. The evidence also lends credence to the idea that faculty support of ILL is important if it is to be an integral part of the library's programs."
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}

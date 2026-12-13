@@ -1,0 +1,12 @@
+{
+  "title:integratinglargelanguagemodelsintosystematicreviewscreening": {
+    "text": "Large Language Models (LLMs) have recently emerged as a powerful option for partially automating the labor-intensive process of screening articles in systematic reviews. Unlike traditional semi-automated platforms that rely on iterative human feedback, LLM-based pipelines can operate in a zero-shot ...",
+    "source": "Scite search_literature exact title look-up",
+    "raw": "raw/054_scite_search_literature.json"
+  },
+  "10.1016/j.cola.2024.101287": {
+    "text": "In particular, we investigate the effectiveness of different prompt strategies for automating the article screening process using five real SR datasets.\nOur results show that ChatGPT can reach up to 82% accuracy.\nThe best performing prompts specify exclusion criteria and avoid negative shots.",
+    "source": "Consensus report quotation 14.1 14.2 14.3",
+    "raw": "raw/051_consensus_get_thread.json"
+  }
+}

@@ -1,0 +1,1936 @@
+{
+ "retrieved_at": "2026-12-11T09:59:24+00:00",
+ "pages": [
+  {
+   "url": "https://api.openalex.org/works?filter=title.search%3A%22systematic+review%22+OR+%22scoping+review%22+OR+%22meta-analysis%22%2Cis_oa%3Atrue%2Cprimary_topic.subfield.id%3A3309%2Ctype%3Aarticle%7Creview%2Cfrom_publication_date%3A2026-09-01&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ctype%2Cprimary_location%2Copen_access",
+   "meta": {
+    "count": 35,
+    "db_response_time_ms": 29,
+    "page": 1,
+    "per_page": 200,
+    "groups_count": null,
+    "x_query": {
+     "oql": "get open access works since 2026-09-01 with (stemmed \"meta-analysis\" OR stemmed \"scoping review\" OR stemmed \"systematic review\") in the title in the subfield [Library and Information Sciences](3309) where type is ([article](article) or [review](review))",
+     "x_new_oql": "get open access works since 2026-09-01 with (stemmed \"meta-analysis\" OR stemmed \"scoping review\" OR stemmed \"systematic review\") in the title in the subfield [Library and Information Sciences](3309) where type is ([article](article) or [review](review))",
+     "oqo": {
+      "get_rows": "works",
+      "filter_rows": [
+       {
+        "column_id": "from_publication_date",
+        "value": "2026-09-01"
+       },
+       {
+        "column_id": "open_access.is_oa",
+        "value": true
+       },
+       {
+        "column_id": "primary_topic.subfield.id",
+        "value": "3309"
+       },
+       {
+        "join": "or",
+        "filters": [
+         {
+          "column_id": "display_name.search",
+          "value": "\"meta-analysis\"",
+          "operator": "has"
+         },
+         {
+          "column_id": "display_name.search",
+          "value": "\"scoping review\"",
+          "operator": "has"
+         },
+         {
+          "column_id": "display_name.search",
+          "value": "\"systematic review\"",
+          "operator": "has"
+         }
+        ]
+       },
+       {
+        "join": "or",
+        "filters": [
+         {
+          "column_id": "type",
+          "value": "article"
+         },
+         {
+          "column_id": "type",
+          "value": "review"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "/works?filter=from_publication_date:2026-09-01,open_access.is_oa:true,primary_topic.subfield.id:3309,display_name.search:%22meta-analysis%22|%22scoping review%22|%22systematic review%22,type:article|review&per_page=200&page=1",
+     "order": "best matches first",
+     "order_default": true
+    },
+    "cost_usd": 0.001
+   },
+   "results": [
+    {
+     "id": "https://openalex.org/W7202389770",
+     "doi": "https://doi.org/10.1186/s13643-026-03404-6",
+     "title": "Gender disparities in authorship and scientific recognition across disciplines: a mixed‑methods systematic review and meta‑analysis protocol",
+     "publication_date": "2026-12-05",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1186/s13643-026-03404-6",
+      "doi": "https://doi.org/10.1186/s13643-026-03404-6",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1186/s13643-026-03404-6",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S82452678",
+       "display_name": "Systematic Reviews",
+       "issn_l": "2046-4053",
+       "issn": [
+        "2046-4053"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-b",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "oarl",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320256",
+       "host_organization_name": "BioMed Central",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320256",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "BioMed Central",
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Systematic Reviews",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1186/s13643-026-03404-6",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7242564920",
+     "doi": "https://doi.org/10.1016/j.jclinepi.2026.112617",
+     "title": "An Adapted Scoping Review Identifies 65 Characteristics of Predatory Journals",
+     "publication_date": "2026-12-01",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1016/j.jclinepi.2026.112617",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2026.112617",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.jclinepi.2026.112617",
+      "pdf_url": "https://www.jclinepi.com/article/S0895-4356(26)00493-2/pdf",
+      "source": {
+       "id": "https://openalex.org/S64418186",
+       "display_name": "Journal of Clinical Epidemiology",
+       "issn_l": "0895-4356",
+       "issn": [
+        "0895-4356",
+        "1878-5921"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-b",
+        "doyens",
+        "jufo-3",
+        "ki-jl-2",
+        "medline",
+        "norway-2",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Clinical Epidemiology",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://www.jclinepi.com/article/S0895-4356(26)00493-2/pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7206188259",
+     "doi": "https://doi.org/10.18438/eblip31048",
+     "title": "Inclusive Library Services for Older Adults in Indonesia: A Scoping Review",
+     "publication_date": "2026-09-01",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.18438/eblip31048",
+      "doi": "https://doi.org/10.18438/eblip31048",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.18438/eblip31048",
+      "pdf_url": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/article/download/31048/23162/92854",
+      "source": {
+       "id": "https://openalex.org/S168043052",
+       "display_name": "Evidence Based Library and Information Practice",
+       "issn_l": "1715-720X",
+       "issn": [
+        "1715-720X"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "canadian-journals",
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "norway-1",
+        "poland-40",
+        "russia-white-list-2",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310313082",
+       "host_organization_name": "University of Alberta",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310313082"
+       ],
+       "host_organization_lineage_names": [
+        "University of Alberta"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Evidence Based Library and Information Practice",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/article/download/31048/23162/92854",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7220944685",
+     "doi": "https://doi.org/10.1515/libri-2025-0047",
+     "title": "Implementation of Virtual Internship in Library and Information Science: A Scoping Review",
+     "publication_date": "2026-10-08",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1515/libri-2025-0047",
+      "doi": "https://doi.org/10.1515/libri-2025-0047",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1515/libri-2025-0047",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S170287832",
+       "display_name": "Libri",
+       "issn_l": "0024-2667",
+       "issn": [
+        "0024-2667",
+        "1865-8423"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-2"
+       ],
+       "host_organization": "https://openalex.org/P4310313990",
+       "host_organization_name": "De Gruyter",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310313990"
+       ],
+       "host_organization_lineage_names": [
+        "De Gruyter"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Libri",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://doi.org/10.1515/libri-2025-0047",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7222816385",
+     "doi": "https://doi.org/10.1177/09610006261492698",
+     "title": "Public consultation and engagement in English public libraries: A scoping review of methods and their evaluation",
+     "publication_date": "2026-10-17",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1177/09610006261492698",
+      "doi": "https://doi.org/10.1177/09610006261492698",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1177/09610006261492698",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S115019648",
+       "display_name": "Journal of Librarianship and Information Science",
+       "issn_l": "0022-2232",
+       "issn": [
+        "0022-2232",
+        "0961-0006",
+        "1741-6477"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "jufo-1",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320017",
+       "host_organization_name": "SAGE Publishing",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320017"
+       ],
+       "host_organization_lineage_names": [
+        "SAGE Publishing"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Librarianship and Information Science",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1177/09610006261492698",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7242246820",
+     "doi": "https://doi.org/10.3390/world7120214",
+     "title": "Reframing Media and Information Literacy in AI-Mediated Information Environments: A Scoping Review",
+     "publication_date": "2026-12-02",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.3390/world7120214",
+      "doi": "https://doi.org/10.3390/world7120214",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/world7120214",
+      "pdf_url": "https://www.mdpi.com/2673-4060/7/12/214/pdf",
+      "source": {
+       "id": "https://openalex.org/S4210212964",
+       "display_name": "World",
+       "issn_l": "2673-4060",
+       "issn": [
+        "2673-4060"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "norway-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310310987",
+       "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310310987"
+       ],
+       "host_organization_lineage_names": [
+        "Multidisciplinary Digital Publishing Institute"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "World",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.mdpi.com/2673-4060/7/12/214/pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7222972666",
+     "doi": "https://doi.org/10.63769/1683-3295-2026-28-3-125-130",
+     "title": "Level of evidence in neurosurgery: a systematic review of bibliometrics analysis",
+     "publication_date": "2026-10-19",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.63769/1683-3295-2026-28-3-125-130",
+      "doi": "https://doi.org/10.63769/1683-3295-2026-28-3-125-130",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.63769/1683-3295-2026-28-3-125-130",
+      "pdf_url": "https://www.therjn.com/jour/article/download/1897/989",
+      "source": {
+       "id": "https://openalex.org/S4210198533",
+       "display_name": "Russian journal of neurosurgery",
+       "issn_l": "1683-3295",
+       "issn": [
+        "1683-3295",
+        "2587-7569"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "poland-20",
+        "russia-white-list-1"
+       ],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Russian journal of neurosurgery",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://www.therjn.com/jour/article/download/1897/989",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7235123200",
+     "doi": "https://doi.org/10.14429/djlit.22268",
+     "title": "Adoption of AI Tools in Library Operations and Services: A Systematic Review",
+     "publication_date": "2026-11-13",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.14429/djlit.22268",
+      "doi": "https://doi.org/10.14429/djlit.22268",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.14429/djlit.22268",
+      "pdf_url": "https://publicationsdrdo.in/index.php/djlit/article/download/22268/8960",
+      "source": {
+       "id": "https://openalex.org/S2764964732",
+       "display_name": "DESIDOC Journal of Library & Information Technology",
+       "issn_l": "0974-0643",
+       "issn": [
+        "0974-0643",
+        "0976-4658"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "poland-40",
+        "russia-white-list-2"
+       ],
+       "host_organization": "https://openalex.org/P4383695979",
+       "host_organization_name": "Defence Scientific Information & Documentation Centre",
+       "host_organization_lineage": [
+        "https://openalex.org/P4383695979"
+       ],
+       "host_organization_lineage_names": [
+        "Defence Scientific Information & Documentation Centre"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "DESIDOC Journal of Library &amp; Information Technology",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://publicationsdrdo.in/index.php/djlit/article/download/22268/8960",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7225228823",
+     "doi": "https://doi.org/10.1002/jgf2.70188",
+     "title": "Mapping Irish Primary Care Research Across the Cancer Continuum: A Scoping Review and Bibliometric Analysis",
+     "publication_date": "2026-11-01",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.1002/jgf2.70188",
+      "doi": "https://doi.org/10.1002/jgf2.70188",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/jgf2.70188",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jgf2.70188",
+      "source": {
+       "id": "https://openalex.org/S2764791449",
+       "display_name": "Journal of General and Family Medicine",
+       "issn_l": "2189-6577",
+       "issn": [
+        "2189-6577",
+        "2189-7948"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "dongbi-c",
+        "poland-20",
+        "russia-white-list-2"
+       ],
+       "host_organization": "https://openalex.org/P4310320595",
+       "host_organization_name": "Wiley",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+       ],
+       "host_organization_lineage_names": [
+        "Wiley"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of General and Family Medicine",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jgf2.70188",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7207614277",
+     "doi": "https://doi.org/10.1007/s11186-026-09714-x",
+     "title": "The diversity hypothesis: A rapid scoping review of diversity and scientific output and impact in the natural and social sciences",
+     "publication_date": "2026-09-03",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1007/s11186-026-09714-x",
+      "doi": "https://doi.org/10.1007/s11186-026-09714-x",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1007/s11186-026-09714-x",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11186-026-09714-x.pdf",
+      "source": {
+       "id": "https://openalex.org/S118419795",
+       "display_name": "Theory and Society",
+       "issn_l": "0304-2421",
+       "issn": [
+        "0304-2421",
+        "1573-7853"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "erih-plus",
+        "jufo-3",
+        "norway-2",
+        "poland-200",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310319900",
+       "host_organization_name": "Springer Science+Business Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319900",
+        "https://openalex.org/P4310319965"
+       ],
+       "host_organization_lineage_names": [
+        "Springer Science+Business Media",
+        "Springer Nature"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Theory and Society",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11186-026-09714-x.pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7240068573",
+     "doi": "https://doi.org/10.3389/phrs.2026.1608231",
+     "title": "Challenges and Facilitators to the Visibility and Scientific Impact of Health Science Research From Africa: A Scoping Review",
+     "publication_date": "2026-11-26",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.3389/phrs.2026.1608231",
+      "doi": "https://doi.org/10.3389/phrs.2026.1608231",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3389/phrs.2026.1608231",
+      "pdf_url": "https://www.ssph-journal.org/journals/public-health-reviews/articles/10.3389/phrs.2026.1608231/pdf",
+      "source": {
+       "id": "https://openalex.org/S2765034686",
+       "display_name": "Public health reviews",
+       "issn_l": "0301-0422",
+       "issn": [
+        "0301-0422",
+        "2107-6952"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "doyens",
+        "jufo-1",
+        "ki-jl-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320527",
+       "host_organization_name": "Frontiers Media",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320527"
+       ],
+       "host_organization_lineage_names": [
+        "Frontiers Media"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Public Health Reviews",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.ssph-journal.org/journals/public-health-reviews/articles/10.3389/phrs.2026.1608231/pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7235660676",
+     "doi": "https://doi.org/10.1177/17470161261503751",
+     "title": "Artificial intelligence in academic publishing: A scoping review of ethical, methodological, and operational challenges for peer review",
+     "publication_date": "2026-11-16",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1177/17470161261503751",
+      "doi": "https://doi.org/10.1177/17470161261503751",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1177/17470161261503751",
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/17470161261503751",
+      "source": {
+       "id": "https://openalex.org/S2764801657",
+       "display_name": "Research Ethics",
+       "issn_l": "1747-0161",
+       "issn": [
+        "1747-0161",
+        "2047-6094"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320017",
+       "host_organization_name": "SAGE Publishing",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320017"
+       ],
+       "host_organization_lineage_names": [
+        "SAGE Publishing"
+       ],
+       "type": "journal"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Research Ethics",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/17470161261503751",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7223093657",
+     "doi": "https://doi.org/10.68392/qfom7806",
+     "title": "Domain Analysis in Knowledge Organization: A Meta-Analysis in the Information Science Environment",
+     "publication_date": "2026-10-21",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.68392/qfom7806",
+      "doi": "https://doi.org/10.68392/qfom7806",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.68392/qfom7806",
+      "pdf_url": "https://knoworg.org/wp-content/uploads/2026/11/Guimaraes_DA6_91-127.pdf",
+      "source": {
+       "id": "https://openalex.org/S7407090012",
+       "display_name": "Domain Analysis The Journal of Research and Technology of the Institute for Knowledge Organization and Structure Inc",
+       "issn_l": "2687-7864",
+       "issn": [
+        "2687-7864"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Domain Analysis The Journal of Research and Technology of the Institute for Knowledge Organization and Structure Inc",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://knoworg.org/wp-content/uploads/2026/11/Guimaraes_DA6_91-127.pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7221654203",
+     "doi": "https://doi.org/10.4238/dxnxzk41",
+     "title": "ARTIFICIAL INTELLIGENCE ORIENTED BIBLIOMETRIC META ANALYSIS OF COVID ANALYSIS IN INDIA",
+     "publication_date": "2026-09-14",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.4238/dxnxzk41",
+      "doi": "https://doi.org/10.4238/dxnxzk41",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.4238/dxnxzk41",
+      "pdf_url": "https://geneticsmr.com/index.php/gmr/article/download/5088/3249",
+      "source": {
+       "id": "https://openalex.org/S206553565",
+       "display_name": "Genetics and Molecular Research",
+       "issn_l": "1676-5680",
+       "issn": [
+        "1676-5680"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "dongbi-c",
+        "norway-1",
+        "poland-40",
+        "russia-white-list-4"
+       ],
+       "host_organization": "https://openalex.org/P4322633623",
+       "host_organization_name": "Research Foundation of Ribeirão Preto",
+       "host_organization_lineage": [
+        "https://openalex.org/P4322633623"
+       ],
+       "host_organization_lineage_names": [
+        "Research Foundation of Ribeirão Preto"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Genetics and Molecular Research",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://geneticsmr.com/index.php/gmr/article/download/5088/3249",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7240481394",
+     "doi": null,
+     "title": "A Systematic Review of Digital Library Adoption in Higher Education Across Developing Countries",
+     "publication_date": "2026-11-25",
+     "type": "article",
+     "primary_location": {
+      "id": "pmh:oai:ajol.info:article/342983",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.ajol.info/index.php/nslj/article/view/342983",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S2764946788",
+       "display_name": "Nigerian School Library journal",
+       "issn_l": "0331-8214",
+       "issn": [
+        "0331-8214"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "0331-8214",
+      "raw_type": "info:eu-repo/semantics/article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://www.ajol.info/index.php/nslj/article/view/342983",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7219921821",
+     "doi": "https://doi.org/10.31893/multirev.2027338",
+     "title": "English language learning programmes for young learners in public libraries: A systematic review",
+     "publication_date": "2026-12-02",
+     "type": "review",
+     "primary_location": {
+      "id": "pmh:oai:ojs2.malque.pub:article/20102",
+      "doi": "https://doi.org/10.31893/multirev.2027338",
+      "is_oa": true,
+      "landing_page_url": "https://malque.pub/ojs/index.php/mr/article/view/20102",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S4210226397",
+       "display_name": "Multidisciplinary Reviews",
+       "issn_l": "2595-3982",
+       "issn": [
+        "2595-3982"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "norway-1"
+       ],
+       "host_organization": "https://openalex.org/P4404682726",
+       "host_organization_name": "Malque Publishing",
+       "host_organization_lineage": [
+        "https://openalex.org/P4404682726"
+       ],
+       "host_organization_lineage_names": [
+        "Malque Publishing"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2595-3982",
+      "raw_type": "info:eu-repo/semantics/article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://malque.pub/ojs/index.php/mr/article/view/20102",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7225233037",
+     "doi": "https://doi.org/10.5281/zenodo.23940963",
+     "title": "The Evolution of Smart Libraries in Universities: A Systematic Review of Technological Trends and Sustainability Challenges",
+     "publication_date": "2026-11-04",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.5281/zenodo.23940963",
+      "doi": "https://doi.org/10.5281/zenodo.23940963",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5281/zenodo.23940963",
+      "pdf_url": "https://zenodo.org/records/23940964/files/ISRGJAHSS1008842026.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400562",
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I67311998",
+       "host_organization_name": "European Organization for Nuclear Research",
+       "host_organization_lineage": [
+        "https://openalex.org/I67311998"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "JournalArticle"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://zenodo.org/records/23940964/files/ISRGJAHSS1008842026.pdf",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7242588294",
+     "doi": "https://doi.org/10.51474/elepraxis/19802",
+     "title": "Benefits and Challenges of Using Digital Tools in Academic Research and Writing: A Systematic Review",
+     "publication_date": "2026-11-05",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.51474/elepraxis/19802",
+      "doi": "https://doi.org/10.51474/elepraxis/19802",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.51474/elepraxis/19802",
+      "pdf_url": "https://elepraxis.kusoed.edu.np/download/benefits-and-challenges-of-using-digital-tools-in-academic-research-and-writing-a-systematic-review-19802.pdf",
+      "source": {
+       "id": "https://openalex.org/S5407047714",
+       "display_name": "ELE Praxis",
+       "issn_l": "3059-9393",
+       "issn": [
+        "3059-9393"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310319245",
+       "host_organization_name": "Kathmandu University",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319245"
+       ],
+       "host_organization_lineage_names": [
+        "Kathmandu University"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "ELE Praxis",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://elepraxis.kusoed.edu.np/download/benefits-and-challenges-of-using-digital-tools-in-academic-research-and-writing-a-systematic-review-19802.pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7214078458",
+     "doi": "https://doi.org/10.1177/18758789261491152",
+     "title": "Artificial intelligence skills for library reference services among librarians: a systematic review",
+     "publication_date": "2026-09-23",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.1177/18758789261491152",
+      "doi": "https://doi.org/10.1177/18758789261491152",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1177/18758789261491152",
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/18758789261491152",
+      "source": {
+       "id": "https://openalex.org/S2764781207",
+       "display_name": "Information Services & Use",
+       "issn_l": "0167-5265",
+       "issn": [
+        "0167-5265",
+        "1875-8789"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "jufo-1",
+        "poland-20",
+        "russia-white-list-3"
+       ],
+       "host_organization": "https://openalex.org/P4310318577",
+       "host_organization_name": "IOS Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310318577",
+        "https://openalex.org/P4310320017"
+       ],
+       "host_organization_lineage_names": [
+        "IOS Press",
+        "SAGE Publishing"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Information Services and Use",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/18758789261491152",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7221592452",
+     "doi": "https://doi.org/10.1016/j.jclinepi.2026.112550",
+     "title": "Manuscript peer review lacks an empirically derived definition: a scoping review of 139 sources identifies 37 characteristics",
+     "publication_date": "2026-10-13",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.1016/j.jclinepi.2026.112550",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2026.112550",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1016/j.jclinepi.2026.112550",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S64418186",
+       "display_name": "Journal of Clinical Epidemiology",
+       "issn_l": "0895-4356",
+       "issn": [
+        "0895-4356",
+        "1878-5921"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-b",
+        "doyens",
+        "jufo-3",
+        "ki-jl-2",
+        "medline",
+        "norway-2",
+        "poland-140",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310320990",
+       "host_organization_name": "Elsevier BV",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320990"
+       ],
+       "host_organization_lineage_names": [
+        "Elsevier BV"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Clinical Epidemiology",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hal.science/hal-05852443",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7164927242",
+     "doi": "https://doi.org/10.1371/journal.pone.0353238",
+     "title": "Cliodynamics in indexed scientific literature (2003–2026): A scoping review of theoretical axes, methodological approaches, and geographical distribution",
+     "publication_date": "2026-11-16",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.1371/journal.pone.0353238",
+      "doi": "https://doi.org/10.1371/journal.pone.0353238",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1371/journal.pone.0353238",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0353238&type=printable",
+      "source": {
+       "id": "https://openalex.org/S202381698",
+       "display_name": "PLoS ONE",
+       "issn_l": "1932-6203",
+       "issn": [
+        "1932-6203"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "doaj",
+        "dongbi-c",
+        "doyens",
+        "erih-plus",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-100",
+        "russia-white-list-1",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310315706",
+       "host_organization_name": "Public Library of Science",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310315706"
+       ],
+       "host_organization_lineage_names": [
+        "Public Library of Science"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "PLOS One",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0353238&type=printable",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7214062803",
+     "doi": "https://doi.org/10.22492/issn.2188-1111.2026.19",
+     "title": "A Systematic Review of Artificial Intelligence Technologies and Indigenous Knowledge Management in Special Libraries in Kenya",
+     "publication_date": "2026-09-08",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.22492/issn.2188-1111.2026.19",
+      "doi": "https://doi.org/10.22492/issn.2188-1111.2026.19",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.22492/issn.2188-1111.2026.19",
+      "pdf_url": "https://papers.iafor.org/wp-content/uploads/papers/ecah2026/ECAH2026_108360.pdf",
+      "source": {
+       "id": "https://openalex.org/S4386872611",
+       "display_name": "European Conference on Arts & Humanities offical conference proceedings",
+       "issn_l": "2188-1111",
+       "issn": [
+        "2188-1111"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310313408",
+       "host_organization_name": "The International Academic Forum",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310313408"
+       ],
+       "host_organization_lineage_names": [
+        "The International Academic Forum"
+       ],
+       "type": "conference"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "ECAH Official Conference Proceedings",
+      "raw_type": "proceedings-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://papers.iafor.org/wp-content/uploads/papers/ecah2026/ECAH2026_108360.pdf",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7214309362",
+     "doi": "https://doi.org/10.1097/md.0000000000050921",
+     "title": "1000 highly cited articles in depression research (2016–2026): A bibliometric and scoping review (global depression research: 2016–2026)",
+     "publication_date": "2026-09-25",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.1097/md.0000000000050921",
+      "doi": "https://doi.org/10.1097/md.0000000000050921",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1097/md.0000000000050921",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S28966261",
+       "display_name": "Medicine",
+       "issn_l": "0025-7974",
+       "issn": [
+        "0025-7974",
+        "1536-5964"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj",
+        "jufo-1",
+        "ki-jl-1",
+        "medline",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-2",
+        "vabb-shw"
+       ],
+       "host_organization": "https://openalex.org/P4310318547",
+       "host_organization_name": "Wolters Kluwer",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310318547"
+       ],
+       "host_organization_lineage_names": [
+        "Wolters Kluwer"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Medicine",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1097/md.0000000000050921",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7249414288",
+     "doi": "https://doi.org/10.22054/dcm.2026.76530.1221",
+     "title": "AI Integration in Academic Libraries of Developing Countries: Evidence from a Systematic Review of the Nigerian Context",
+     "publication_date": "2026-09-01",
+     "type": "article",
+     "primary_location": {
+      "doi": "https://doi.org/10.22054/dcm.2026.76530.1221",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.22054/dcm.2026.76530.1221",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S7407061879",
+       "display_name": "International Journal of Digital Content Management",
+       "issn_l": "2717-3305",
+       "issn": [
+        "2717-3305",
+        "2717-3313"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "doaj"
+       ],
+       "host_organization": "https://openalex.org/P4310319110",
+       "host_organization_name": "Allameh Tabataba'i University Press",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310319110"
+       ],
+       "host_organization_lineage_names": [
+        "Allameh Tabataba'i University Press"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Digital Content Management",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.22054/dcm.2026.76530.1221",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7220496185",
+     "doi": null,
+     "title": "Neurodiversity-Responsive Library Design: Adapting Academic Library Spaces and Services for Autistic, ADHD, and Other Neurodivergent Students: A Scoping Review",
+     "publication_date": "2026-09-30",
+     "type": "article",
+     "primary_location": {
+      "id": "pmh:oai:journal.ilaindia.net:article/1203",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://journal.ilaindia.net/index.php/lib/article/view/1203",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S5407050966",
+       "display_name": "Journal of Indian Library Association",
+       "issn_l": "2277-5145",
+       "issn": [
+        "2277-5145",
+        "2456-513X"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4310318745",
+       "host_organization_name": "Indian Library Association",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310318745"
+       ],
+       "host_organization_lineage_names": [
+        "Indian Library Association"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2277-5145",
+      "raw_type": "info:eu-repo/semantics/article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://journal.ilaindia.net/index.php/lib/article/view/1203",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7214106371",
+     "doi": "https://doi.org/10.65080/msi.v1.cm2601107004",
+     "title": "Generative AI in Academic Libraries: A Systematic Review of AI-Mediated Reference Services, Librarian Roles, and User Trust",
+     "publication_date": "2026-09-21",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.65080/msi.v1.cm2601107004",
+      "doi": "https://doi.org/10.65080/msi.v1.cm2601107004",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.65080/msi.v1.cm2601107004",
+      "pdf_url": "https://msi.cmpublisher.com/index.php/ojs/article/view/18/7",
+      "source": {
+       "id": "https://openalex.org/S7407058676",
+       "display_name": "Majestic Multidisciplinary Science Insight",
+       "issn_l": "3142-8436",
+       "issn": [
+        "3142-8436"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/P4404681222",
+       "host_organization_name": "Content Majestic LLC",
+       "host_organization_lineage": [
+        "https://openalex.org/P4404681222"
+       ],
+       "host_organization_lineage_names": [
+        "Content Majestic LLC"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Majestic Multidisciplinary Science Insight",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://msi.cmpublisher.com/index.php/ojs/article/view/18/7",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7240923608",
+     "doi": "https://doi.org/10.59141/jiss.v7i11.2606",
+     "title": "Learning to Write Academic in Indonesian in Higher Education: A Systematic Review and Research Agenda in the Era of Generative AI",
+     "publication_date": "2026-11-29",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.59141/jiss.v7i11.2606",
+      "doi": "https://doi.org/10.59141/jiss.v7i11.2606",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.59141/jiss.v7i11.2606",
+      "pdf_url": "https://jiss.publikasiindonesia.id.solusipublish.com/index.php/jiss/article/download/2606/2989",
+      "source": {
+       "id": "https://openalex.org/S4210227189",
+       "display_name": "Jurnal Indonesia Sosial Sains",
+       "issn_l": "2723-6595",
+       "issn": [
+        "2723-6595",
+        "2723-6692"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "sinta-s4"
+       ],
+       "host_organization": "https://openalex.org/P4404683753",
+       "host_organization_name": "Publikasi Indonesia",
+       "host_organization_lineage": [
+        "https://openalex.org/P4404683753"
+       ],
+       "host_organization_lineage_names": [
+        "Publikasi Indonesia"
+       ],
+       "type": "journal"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Jurnal Indonesia Sosial Sains",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://jiss.publikasiindonesia.id.solusipublish.com/index.php/jiss/article/download/2606/2989",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7223702656",
+     "doi": "https://doi.org/10.21124/tsp.2026.146.155",
+     "title": "Digital Echoes of Science: A Systematic Review on the Reach, Impact, and Integrity of Peer-Reviewed Research on Social Media",
+     "publication_date": "2026-10-20",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.21124/tsp.2026.146.155",
+      "doi": "https://doi.org/10.21124/tsp.2026.146.155",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.21124/tsp.2026.146.155",
+      "pdf_url": "https://tsp.scione.com/cms/pdf.php?artid=144",
+      "source": {
+       "id": "https://openalex.org/S4387288227",
+       "display_name": "Trends in Scholarly Publishing",
+       "issn_l": "2789-9438",
+       "issn": [
+        "2789-9438",
+        "2789-9446"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "doaj"
+       ],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Trends in Scholarly Publishing",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://tsp.scione.com/cms/pdf.php?artid=144",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7216365837",
+     "doi": "https://doi.org/10.70382/ajerlp.v13i8.0130",
+     "title": "Human–Artificial Intelligence Collaboration in Academic Libraries: A Systematic Review of Librarians' Shifting Professional Roles and Jurisdictions",
+     "publication_date": "2026-09-30",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.70382/ajerlp.v13i8.0130",
+      "doi": "https://doi.org/10.70382/ajerlp.v13i8.0130",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.70382/ajerlp.v13i8.0130",
+      "pdf_url": "https://africanscholarpub.com/ajerlp/article/download/1498/1556",
+      "source": {
+       "id": "https://openalex.org/S5407044831",
+       "display_name": "Journal of Education Research and Library Practice",
+       "issn_l": "3026-8893",
+       "issn": [
+        "3026-8893",
+        "3027-1061"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Education Research and Library Practice",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://africanscholarpub.com/ajerlp/article/download/1498/1556",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7213539788",
+     "doi": "https://doi.org/10.25259/sni_602_2026",
+     "title": "Forty-five years of academic neurosurgery in Paraguay: A systematic review and bibliometric analysis of the transition to self-reliance",
+     "publication_date": "2026-09-18",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.25259/sni_602_2026",
+      "doi": "https://doi.org/10.25259/sni_602_2026",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.25259/sni_602_2026",
+      "pdf_url": null,
+      "source": {
+       "id": "https://openalex.org/S170704854",
+       "display_name": "Surgical Neurology International",
+       "issn_l": "2152-7806",
+       "issn": [
+        "2152-7806",
+        "2229-5097"
+       ],
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": true,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "cwts-core",
+        "jufo-1",
+        "poland-40",
+        "russia-white-list-3"
+       ],
+       "host_organization": "https://openalex.org/P4310320448",
+       "host_organization_name": "Medknow",
+       "host_organization_lineage": [
+        "https://openalex.org/P4310320448",
+        "https://openalex.org/P4310318547"
+       ],
+       "host_organization_lineage_names": [
+        "Medknow",
+        "Wolters Kluwer"
+       ],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Surgical Neurology International",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819093/pdf/",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7213218812",
+     "doi": null,
+     "title": "“Perceived Usefulness and the Role of Electronic Libraries in Supporting E-Learning (2010–2025): A Systematic Review of Empirical Studies",
+     "publication_date": "2026-09-13",
+     "type": "review",
+     "primary_location": {
+      "id": "pmh:oai:scholarworks.sjsu.edu:libphilprac-16228",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://scholarworks.sjsu.edu/libphilprac/8367",
+      "pdf_url": "https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=16228&context=libphilprac",
+      "source": {
+       "id": "https://openalex.org/S4306401059",
+       "display_name": "San Jose State University Scholar Works (San Jose State University)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": false,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I51504820",
+       "host_organization_name": "San Jose State University",
+       "host_organization_lineage": [
+        "https://openalex.org/I51504820"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Library Philosophy and Practice (e-journal)",
+      "raw_type": "text"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=16228&context=libphilprac",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7213518374",
+     "doi": "https://doi.org/10.5281/zenodo.22811152",
+     "title": "Enhancing Library Service Delivery through Mobile Technologies: A Systematic Review of Evidence from Nigeria, Ghana and Kenya",
+     "publication_date": "2026-09-17",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.5281/zenodo.22811152",
+      "doi": "https://doi.org/10.5281/zenodo.22811152",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5281/zenodo.22811152",
+      "pdf_url": "https://zenodo.org/records/22811153/files/Enhancing_Library_Service_Delivery_through_Mobile_Technologies_A_Systematic_Revi.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400562",
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I67311998",
+       "host_organization_name": "European Organization for Nuclear Research",
+       "host_organization_lineage": [
+        "https://openalex.org/I67311998"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "JournalArticle"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://zenodo.org/records/22811153/files/Enhancing_Library_Service_Delivery_through_Mobile_Technologies_A_Systematic_Revi.pdf",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7213516625",
+     "doi": "https://doi.org/10.5281/zenodo.22817972",
+     "title": "Artificial Intelligence and Robotics in Academic library Services in Nigeria: A Systematic Review of Sociotechnical Implications for Workforce Transformation (2023–2025)",
+     "publication_date": "2026-09-17",
+     "type": "article",
+     "primary_location": {
+      "id": "doi:10.5281/zenodo.22817972",
+      "doi": "https://doi.org/10.5281/zenodo.22817972",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.5281/zenodo.22817972",
+      "pdf_url": "https://zenodo.org/records/22817973/files/260728133800245.pdf",
+      "source": {
+       "id": "https://openalex.org/S4306400562",
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+       "issn_l": null,
+       "issn": null,
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": "https://openalex.org/I67311998",
+       "host_organization_name": "European Organization for Nuclear Research",
+       "host_organization_lineage": [
+        "https://openalex.org/I67311998"
+       ],
+       "host_organization_lineage_names": [],
+       "type": "repository"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "JournalArticle"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://zenodo.org/records/22817973/files/260728133800245.pdf",
+      "any_repository_has_fulltext": true
+     }
+    },
+    {
+     "id": "https://openalex.org/W7221080132",
+     "doi": "https://doi.org/10.67868/nijor/0303.027",
+     "title": "Electronic Tracking and Documentation Systems for Postgraduate Thesis and Dissertation Defence Processes in Nigerian Universities: A Systematic Review of Related Studies from 2020-2026",
+     "publication_date": "2026-09-24",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.67868/nijor/0303.027",
+      "doi": "https://doi.org/10.67868/nijor/0303.027",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.67868/nijor/0303.027",
+      "pdf_url": "https://nijor.org.ng/index.php/nijor/article/download/62/39",
+      "source": {
+       "id": "https://openalex.org/S7407080764",
+       "display_name": "Nigerian Journal of Operations Research",
+       "issn_l": "2141-7938",
+       "issn": [
+        "2141-7938",
+        "3156-5956"
+       ],
+       "is_oa": true,
+       "is_in_doaj": false,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Nigerian Journal of Operations Research",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://nijor.org.ng/index.php/nijor/article/download/62/39",
+      "any_repository_has_fulltext": false
+     }
+    },
+    {
+     "id": "https://openalex.org/W7220946711",
+     "doi": "https://doi.org/10.55590/literatureandhumanities.1950700",
+     "title": "Mapping Sociolinguistics: A Bibliometric-Systematic Review of Research Trends, Geographic Patterns, and Emerging Gaps in Graduate Dissertations from the United States, Europe, and India (1980–2025)",
+     "publication_date": "2026-10-09",
+     "type": "review",
+     "primary_location": {
+      "id": "doi:10.55590/literatureandhumanities.1950700",
+      "doi": "https://doi.org/10.55590/literatureandhumanities.1950700",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.55590/literatureandhumanities.1950700",
+      "pdf_url": "https://dergipark.org.tr/en/download/article-file/6010918",
+      "source": {
+       "id": "https://openalex.org/S4387281219",
+       "display_name": "Journal of Literature and Humanities",
+       "issn_l": "2822-4779",
+       "issn": [
+        "2822-4779"
+       ],
+       "is_oa": true,
+       "is_in_doaj": true,
+       "is_core": false,
+       "is_suspected_hijacked": false,
+       "listed_in": [
+        "doaj",
+        "erih-plus",
+        "tr-dizin"
+       ],
+       "host_organization": null,
+       "host_organization_name": null,
+       "host_organization_lineage": [],
+       "host_organization_lineage_names": [],
+       "type": "journal"
+      },
+      "license": "cc-by-nc",
+      "license_id": "https://openalex.org/licenses/cc-by-nc",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of Literature and Humanities",
+      "raw_type": "journal-article"
+     },
+     "open_access": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://dergipark.org.tr/en/download/article-file/6010918",
+      "any_repository_has_fulltext": false
+     }
+    }
+   ]
+  }
+ ]
+}

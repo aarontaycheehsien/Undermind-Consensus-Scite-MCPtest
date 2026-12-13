@@ -1,0 +1,15 @@
+{
+  "tool": "OpenAlex work-by-DOI via browser",
+  "observed_at": "2026-12-11T05:47:15.900Z",
+  "arguments": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jclinepi.2026.112383?select=id,doi,display_name,publication_year,abstract_inverted_index"
+  },
+  "response": {
+    "id": "https://openalex.org/W7164989288",
+    "doi": "10.1016/j.jclinepi.2026.112383",
+    "title": "Large language models for systematic reviews were reported to perform well but rarely with verifiable safeguards: a cross-sectional study",
+    "year": 2026,
+    "abstract": ""
+  },
+  "recorded_fields": "Title, persistent identifiers, year and abstract reconstructed from the retrieved inverted index."
+}

@@ -1,0 +1,55 @@
+work_id,grade,rule,rationale
+W016,2,S3,GPT-4 generated missing search keywords and the outputs were evaluated against search-strategy components from published reviews.
+W050,1,S8,The available excerpt concerns end-to-end clinical evidence synthesis without an evaluated Boolean strategy.
+W024,2,S2,A pilot tests whether the full database-ready search strategies generated from keyword lists are executable without syntax errors.
+W013,2,S2,BioGPT and BioT5 generate Boolean queries and are compared on two information-retrieval benchmarks.
+W001,2,S2,ChatGPT generates and refines complete Boolean strategies and the study evaluates retrieval effectiveness.
+W003,2,S2,LLM and librarian database queries were compared against reference inclusions and assessed with PRESS.
+W037,2,S9,The title and excerpt explicitly identify evaluation of LLM-generated systematic-review search strings.
+W004,2,S2,The ChatGPT chatbot generated PubMed and Embase search strategies and was evaluated on known Cochrane inclusions.
+W038,1,S8,The title and excerpt describe chatbot identification of studies but do not show evaluation of a generated Boolean strategy.
+W011,2,S2,The chained generative prompting method produces full Boolean strategies and evaluates recall against a benchmark.
+W018,2,S2,Search strings produced by three generative models were evaluated against a previously published review.
+W017,2,S2,ChatGPT-generated Ovid MEDLINE Boolean strategies were evaluated against expert strategies for two Cochrane topics.
+W034,2,S5,The scoping review reports human comparisons for LLM-generated literature search strategies alongside other library tasks.
+W015,2,S2,ChatGPT produced PubMed Boolean queries and their output was compared with published systematic-review searches.
+W008,2,S2,AutoBool generates complete Boolean queries and is compared with expert and LLM strategies across retrieval benchmarks.
+W021,2,S2,Researchers evaluated the quality of GPT-generated Boolean queries and keywords for published orthodontic review questions.
+W020,1,S5,The review reports GenAI literature retrieval performance without distinguishing generated Boolean strategies from direct evidence discovery.
+W052,1,S5,The available rapid-review excerpt does not report LLM Boolean strategy generation findings separately.
+W035,1,S5,The library scoping review mentions systematic searching but the abstract does not establish findings on Boolean strategy generation.
+W006,2,S2,The evaluation reproduces and extends ChatGPT Boolean search generation on published review benchmarks.
+W025,2,S5,The rapid review includes search-strategy generation and reports findings for that task separately.
+W030,1,S7,ChatGPT informed search-string construction but the abstract reports reference-based performance for screening rather than the Boolean strategy.
+W046,1,S2,The study uses syntax parsing and concept expansion for Boolean query formulation without a generative LLM.
+W002,2,S2,Mistral generates complete review search queries and is evaluated on 57 reviews and by medical librarians.
+W049,1,S2,The MeSH component study uses lexical or pre-trained methods without identifying a generative model.
+W044,2,S10,The systematically searched evidence summary focuses on ChatGPT development of systematic literature searches and its scope includes strategy construction.
+W012,2,S2,The experiment evaluates GPT-generated systematic-review strategies with PRESS and two health-sciences librarians.
+W048,1,S2,The cited results concern automated query refinement without identifying use of generative LLMs.
+W029,1,S5,The systematic review combines literature search with study selection and does not identify findings on Boolean strategy generation.
+W045,1,S2,The evaluated systematic-review query refinements are based on semantic transformations rather than a generative LLM.
+W033,1,S8,The comparison covers AI discovery systems and search outputs but does not establish an evaluated Boolean database strategy.
+W005,2,S2,The study reproduces Boolean strategy generation evaluations while testing model and prompt effects against benchmarks.
+W036,1,S8,The available excerpt describes an end-to-end search and screening pipeline without identifying an evaluated Boolean strategy.
+W023,2,S3,The case study evaluates GPT search-term generation against a human librarian for systematic searching.
+W032,1,S5,The scoping review maps many evidence-synthesis tasks but the abstract does not establish findings on LLM Boolean strategy generation.
+W053,1,S5,The abstract excerpt describes a broad automation rapid review without evidence specific to LLM Boolean strategy generation.
+W022,2,S2,The study compares quality ratings for ChatGPT-generated PubMed Boolean queries intended to support systematic-review searching.
+W040,1,S9,The title is an overall use of chatbots for reviews and does not identify an evaluation of generated Boolean strategies.
+W054,1,S5,The study examines reported methodological safeguards across review tasks without findings specific to Boolean strategy generation.
+W043,1,S5,The available excerpt concerns broad LLM use in digital psychiatry reviews and gives no distinct evidence of a Boolean search evaluation.
+W039,2,S1,ChatGPT-generated database strategies were evaluated against published reviews separately from abstract and full-text screening.
+W028,2,S5,The quasi-systematic mapping study reviews LLM generation of search strings for evidence synthesis and reports the methods used.
+W014,2,S1,The system gives Boolean PubMed retrieval results separately from its LLM screening evaluation.
+W042,2,S11,The computer-science benchmark evaluates LLM-generated Boolean strategies against expert queries and other retrieval methods.
+W009,2,S11,The FASS study benchmarks ChatGPT-generated Boolean queries against published systematic-review searches.
+W027,1,S4,The experiments test search strings for general clinical nursing queries without an explicit evidence-synthesis search aim in the abstract.
+W041,1,S8,The evidence describes a ChatGPT Deep Research comparison without establishing evaluation of a Boolean strategy.
+W026,1,S5,The broad scoping review reports LLM use by review stage without identifying findings on Boolean strategy generation.
+W047,1,S2,The pre-generative study concerns automated transformations to Boolean queries for review updates.
+W051,1,S7,The title concerns drafting an evidence-synthesis protocol but the available excerpt does not show evaluation of a generated search strategy.
+W019,2,S1,Three LLMs were evaluated on systematic-review search strategies and the abstract reports separate accuracy and retrieval findings.
+W007,2,S2,Four LLMs refine search queries across four bibliographic databases and are evaluated against manual strategies and reference inclusions.
+W010,2,S2,Three ChatGPT search strategies were run in Ovid and compared with a published strategy and known relevant records.
+W031,2,S2,The mock systematic review develops GPT-4-assisted search strings and evaluates the queries through database yield and translation examples.

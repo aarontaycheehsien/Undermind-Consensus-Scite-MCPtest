@@ -1,0 +1,78 @@
+topic,run,service,list_length,relevant_in_pool,k,k_label,matched_depth,P,R,nDCG,relevant_in_top_k
+Screening,D1,Undermind,173,154,5,5,,1.0,0.0325,1.0,5
+Screening,D1,Undermind,173,154,10,10,,1.0,0.0649,1.0,10
+Screening,D1,Undermind,173,154,20,20,,1.0,0.1299,1.0,20
+Screening,D1,Undermind,173,154,30,30,table,1.0,0.1948,1.0,30
+Screening,D1,Undermind,173,154,45,45,+cited,1.0,0.2922,1.0,45
+Screening,D1,Undermind,173,154,50,50,,1.0,0.3247,1.0,50
+Screening,D1,Undermind,173,154,173,full,,0.8728,0.9805,0.9835,151
+Screening,D2,Consensus table,30,154,5,5,,1.0,0.0325,1.0,5
+Screening,D2,Consensus table,30,154,10,10,,1.0,0.0649,1.0,10
+Screening,D2,Consensus table,30,154,20,20,,1.0,0.1299,1.0,20
+Screening,D2,Consensus table,30,154,30,full,table,1.0,0.1948,1.0,30
+Screening,D2,Consensus table,30,154,45,45,+cited,0.6667,0.1948,0.763,30
+Screening,D2,Consensus table,30,154,50,50,,0.6,0.1948,0.7103,30
+Screening,D2c,Consensus table + cited-only,45,155,5,5,,1.0,0.0323,1.0,5
+Screening,D2c,Consensus table + cited-only,45,155,10,10,,1.0,0.0645,1.0,10
+Screening,D2c,Consensus table + cited-only,45,155,20,20,,1.0,0.129,1.0,20
+Screening,D2c,Consensus table + cited-only,45,155,30,30,table,1.0,0.1935,1.0,30
+Screening,D2c,Consensus table + cited-only,45,155,45,full,+cited,0.9333,0.271,0.9577,42
+Screening,D2c,Consensus table + cited-only,45,155,50,50,,0.84,0.271,0.8915,42
+Boolean search,D1,Undermind,40,45,5,5,,1.0,0.1111,1.0,5
+Boolean search,D1,Undermind,40,45,10,10,,1.0,0.2222,1.0,10
+Boolean search,D1,Undermind,40,45,20,20,,1.0,0.4444,1.0,20
+Boolean search,D1,Undermind,40,45,30,30,,0.9,0.6,0.9468,27
+Boolean search,D1,Undermind,40,45,35,35,table,0.8857,0.6889,0.939,31
+Boolean search,D1,Undermind,40,45,40,full,+cited,0.875,0.7778,0.9329,35
+Boolean search,D1,Undermind,40,45,50,50,,0.7,0.7778,0.8409,35
+Boolean search,D2,Consensus table,35,45,5,5,,1.0,0.1111,1.0,5
+Boolean search,D2,Consensus table,35,45,10,10,,1.0,0.2222,1.0,10
+Boolean search,D2,Consensus table,35,45,20,20,,0.95,0.4222,0.9652,19
+Boolean search,D2,Consensus table,35,45,30,30,,0.9,0.6,0.9345,27
+Boolean search,D2,Consensus table,35,45,35,full,table,0.9143,0.7111,0.9409,32
+Boolean search,D2,Consensus table,35,45,40,40,+cited,0.8,0.7111,0.8606,32
+Boolean search,D2,Consensus table,35,45,50,50,,0.64,0.7111,0.7757,32
+Boolean search,D2c,Consensus table + cited-only,41,45,5,5,,1.0,0.1111,1.0,5
+Boolean search,D2c,Consensus table + cited-only,41,45,10,10,,1.0,0.2222,1.0,10
+Boolean search,D2c,Consensus table + cited-only,41,45,20,20,,0.95,0.4222,0.9652,19
+Boolean search,D2c,Consensus table + cited-only,41,45,30,30,,0.9,0.6,0.9345,27
+Boolean search,D2c,Consensus table + cited-only,41,45,35,35,table,0.9143,0.7111,0.9409,32
+Boolean search,D2c,Consensus table + cited-only,41,45,40,40,+cited,0.925,0.8222,0.9459,37
+Boolean search,D2c,Consensus table + cited-only,41,45,41,full,,0.9024,0.8222,0.9358,37
+Boolean search,D2c,Consensus table + cited-only,41,45,50,50,,0.74,0.8222,0.8577,37
+Library WTP,D1,Undermind,29,28,5,5,,1.0,0.1786,1.0,5
+Library WTP,D1,Undermind,29,28,10,10,,1.0,0.3571,1.0,10
+Library WTP,D1,Undermind,29,28,20,20,,0.95,0.6786,0.9677,19
+Library WTP,D1,Undermind,29,28,29,full,table+cited,0.8276,0.8571,0.9101,24
+Library WTP,D1,Undermind,29,28,30,30,,0.8,0.8571,0.9032,24
+Library WTP,D1,Undermind,29,28,50,50,,0.48,0.8571,0.8263,24
+Library WTP,D2,Consensus table,34,28,5,5,,1.0,0.1786,1.0,5
+Library WTP,D2,Consensus table,34,28,10,10,,1.0,0.3571,1.0,10
+Library WTP,D2,Consensus table,34,28,20,20,,0.85,0.6071,0.9129,17
+Library WTP,D2,Consensus table,34,28,29,29,table+cited,0.7586,0.7857,0.8641,22
+Library WTP,D2,Consensus table,34,28,30,30,,0.7667,0.8214,0.8803,23
+Library WTP,D2,Consensus table,34,28,34,full,,0.6765,0.8214,0.8837,23
+Library WTP,D2,Consensus table,34,28,50,50,,0.46,0.8214,0.8324,23
+Library WTP,D2c,Consensus table + cited-only,40,28,5,5,,1.0,0.1786,1.0,5
+Library WTP,D2c,Consensus table + cited-only,40,28,10,10,,1.0,0.3571,1.0,10
+Library WTP,D2c,Consensus table + cited-only,40,28,20,20,,0.85,0.6071,0.9129,17
+Library WTP,D2c,Consensus table + cited-only,40,28,29,29,table+cited,0.7586,0.7857,0.8641,22
+Library WTP,D2c,Consensus table + cited-only,40,28,30,30,,0.7667,0.8214,0.8803,23
+Library WTP,D2c,Consensus table + cited-only,40,28,40,full,,0.6,0.8571,0.9015,24
+Library WTP,D2c,Consensus table + cited-only,40,28,50,50,,0.48,0.8571,0.8844,24
+OpenAlex for SRs,D1,Undermind,10,9,5,5,,1.0,0.5556,1.0,5
+OpenAlex for SRs,D1,Undermind,10,9,10,full,table+cited,0.7,0.7778,0.9055,7
+OpenAlex for SRs,D1,Undermind,10,9,20,20,,0.35,0.7778,0.7601,7
+OpenAlex for SRs,D1,Undermind,10,9,30,30,,0.2333,0.7778,0.6689,7
+OpenAlex for SRs,D1,Undermind,10,9,50,50,,0.14,0.7778,0.6689,7
+OpenAlex for SRs,D2,Consensus table,20,9,5,5,,1.0,0.5556,1.0,5
+OpenAlex for SRs,D2,Consensus table,20,9,10,10,table+cited,0.9,1.0,0.9982,9
+OpenAlex for SRs,D2,Consensus table,20,9,20,full,,0.45,1.0,0.9985,9
+OpenAlex for SRs,D2,Consensus table,20,9,30,30,,0.3,1.0,0.8786,9
+OpenAlex for SRs,D2,Consensus table,20,9,50,50,,0.18,1.0,0.8786,9
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,5,5,,1.0,0.5556,1.0,5
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,10,10,table+cited,0.9,1.0,0.9982,9
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,20,20,,0.45,1.0,0.9985,9
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,29,full,,0.3103,1.0,0.9986,9
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,30,30,,0.3,1.0,0.9872,9
+OpenAlex for SRs,D2c,Consensus table + cited-only,29,9,50,50,,0.18,1.0,0.9872,9

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-11T05:33:57.899Z",
+  "completed_at": "2026-12-11T05:34:00.769Z",
+  "tool": "undermind_inspect_deep_searches",
+  "arguments": {
+    "workspace_id": "de36b1b8-8e39-42ec-8af1-e77b88c549db",
+    "names": [
+      "D1 LLM Boolean search strategies deep search"
+    ],
+    "status_only": true
+  },
+  "response_text": "{\"result\":\"/D1 LLM Boolean search strategies deep search (status: completed, finished: 2026-12-11)\\n\\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\\n\\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/de36b1b8-8e39-42ec-8af1-e77b88c549db?path=<its URL-encoded path>\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "/D1 LLM Boolean search strategies deep search (status: completed, finished: 2026-12-11)\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\n\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/de36b1b8-8e39-42ec-8af1-e77b88c549db?path=<its URL-encoded path>"
+      }
+    ],
+    "structuredContent": {
+      "result": "/D1 LLM Boolean search strategies deep search (status: completed, finished: 2026-12-11)\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\n\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/de36b1b8-8e39-42ec-8af1-e77b88c549db?path=<its URL-encoded path>"
+    },
+    "isError": false
+  }
+}

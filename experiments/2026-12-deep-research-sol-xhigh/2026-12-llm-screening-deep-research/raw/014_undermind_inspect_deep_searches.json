@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-11T05:08:21.922Z",
+  "completed_at": "2026-12-11T05:08:24.705Z",
+  "tool": "undermind_inspect_deep_searches",
+  "arguments": {
+    "workspace_id": "edf248b4-3e67-4aea-b092-ccb89a671b58",
+    "names": [
+      "D1 LLM title and abstract screening deep search"
+    ],
+    "status_only": true
+  },
+  "response_text": "{\"result\":\"/D1 LLM title and abstract screening deep search (status: completed, finished: 2026-12-11)\\n\\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\\n\\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/edf248b4-3e67-4aea-b092-ccb89a671b58?path=<its URL-encoded path>\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "/D1 LLM title and abstract screening deep search (status: completed, finished: 2026-12-11)\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\n\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/edf248b4-3e67-4aea-b092-ccb89a671b58?path=<its URL-encoded path>"
+      }
+    ],
+    "structuredContent": {
+      "result": "/D1 LLM title and abstract screening deep search (status: completed, finished: 2026-12-11)\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\n\nWhen mentioning this deep search to the user, include its web-app link: https://app.undermind.ai/projects/edf248b4-3e67-4aea-b092-ccb89a671b58?path=<its URL-encoded path>"
+    },
+    "isError": false
+  }
+}

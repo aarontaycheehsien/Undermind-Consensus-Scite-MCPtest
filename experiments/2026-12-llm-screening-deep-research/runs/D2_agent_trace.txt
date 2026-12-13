@@ -1,0 +1,125 @@
+Consensus agent trace, from raw/029_Consensus_get_thread.json (include_trace=true).
+
+- I’ll identify empirical evaluations and research syntheses, then rank the relevant papers and summarize their findings.
+- I’ll search broadly across screening evaluations, model families, review types, and systematic assessments of this evidence.
+- Searched "large language models title abstract screening systematic review sensitivity specificity empirical evaluation"
+- Searched "ChatGPT title abstract screening systematic reviews human reviewers recall precision"
+- Searched "GPT-4 abstract screening systematic review inclusion exclusion validation"
+- Searched "large language models screening evidence synthesis systematic review meta-analysis evaluation"
+- Searched "large language model title abstract screening scoping review empirical"
+- Searched "ChatGPT screening rapid reviews sensitivity workload time saved"
+- Searched "systematic review meta-analysis large language models title abstract screening performance"
+- Searched "scoping review large language models study selection title abstract screening"
+- Searched "Claude Gemini Llama title abstract screening systematic review evaluation"
+- Searched "large language models abstract screening published inclusion decisions benchmark"
+- Searched "large language models systematic review screening false negatives human agreement"
+- Searched "generative artificial intelligence title abstract screening diagnostic accuracy evidence synthesis"
+- I’ll examine the retrieved studies for actual title-and-abstract screening evaluations and separate them from commentary and broader automation work.
+- Graded 20 papers
+- Several systematic reviews and direct evaluations surfaced. I’ll read the central reviews and continue checking candidates for eligibility.
+- Read 2 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- The reviews show substantial variation and bias concerns. I’ll check large benchmarks directly and continue screening the candidate pool.
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll look specifically for nonmedical evaluations and audited human–AI workflows, and trace studies connected to the main reviews.
+- Searched "large language model title abstract screening systematic reviews software engineering environmental social science education empirical benchmark"
+- Searched "large language model title abstract screening prospective deployment human AI collaboration audited workload recall"
+- Forward citation search on 3 papers (50 papers)
+- Backward citation search on 3 papers (50 papers)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll read contrasting screening strategies, including calibrated screening, human collaboration, and software-engineering benchmarks.
+- Read 5 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll deepen the screening-specific search and look separately for rapid and living-review evaluations, where evidence is less clear.
+- Searched "large language models title abstract screening systematic review sensitivity specificity empirical evaluation" (page 2)
+- Searched "large language models title abstract screening rapid review living systematic review empirical evaluation"
+- Searched "systematic scoping review meta-analysis evaluations large language model title abstract screening sensitivity workload"
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I’ll check the screening-focused review and primary studies on prompt design and second-reviewer use, while finishing candidate assessment.
+- Read 3 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Some candidates concern search, full texts, or non-LLM tools. I’ll verify ambiguous cases rather than count them as eligible screening studies.
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 3 papers
+- I’ll search multilingual screening separately and explore studies sharing references with the strongest benchmarks.
+- Searched "large language models multilingual non-English grey literature title abstract screening systematic review empirical evaluation"
+- Searched "large language models ensemble calibration active learning title abstract screening workload sensitivity benchmark"
+- Found papers sharing references (50 papers)
+- Forward citation search on 3 papers (50 papers)
+- Graded 3 papers
+- I’ll check the newly connected papers and read evaluations covering multilingual records, living reviews, and conservative ensemble screening.
+- Read 2 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 13 papers
+- I’ll read prospective and scoping-review evaluations to distinguish measured screening benefits from simulated workload savings.
+- Read 5 papers (full text)
+- Graded 1 paper
+- The core studies recur across references. I’ll check deeper nonmedical and review-level results before closing discovery.
+- Searched "large language model title abstract screening systematic reviews software engineering environmental social science education empirical benchmark" (page 2)
+- Searched "systematic review meta-analysis large language models title abstract screening performance" (page 2)
+- Forward citation search on 3 papers (50 papers)
+- Read 4 papers (full text)
+- Graded 1 paper
+- The latest reviews identify conference evaluations missed earlier. I’ll resolve those references and assess the newly discovered papers.
+- Looked up "MSR59 evaluating systematic literature review screening performance of seven large language models in response to different prompting strategies"
+- Looked up "Weakly supervised active learning for abstract screening leveraging LLM-based pseudo-labeling"
+- Graded 20 papers
+- I’ll focus the remaining checks on central evaluations and systematic reviews, including studies with less favorable findings.
+- Read 4 papers (full text)
+- I’ll check nonmedical studies directly, where performance may differ from the clinical benchmarks.
+- Read 3 papers (full text)
+- I’ll verify newer large-scale pipelines and cost-efficient methods, focusing on missed studies, independent validation, and actual human workload.
+- Read 4 papers (full text)
+- I’ll check whether compact models, repeated screening, and AI-generated summaries deliver reliable gains rather than just high aggregate accuracy.
+- Read 4 papers (full text)
+- I’ll check remaining synthesis papers and conference reports so the final inventory does not confuse protocols or broad AI reviews with eligible evidence.
+- Read 2 papers (full text)
+- I’ll make a final check of ranking methods and clinical comparisons, keeping prioritization results separate from safe exclusion performance.
+- Read 5 papers (full text)
+- I’ll verify the remaining review-level candidates and an early evaluation, then document eligibility uncertainties and duplicate versions.
+- Read 1 paper (full text)
+- A recent scoping review adds social-work and neurosurgical evaluations. I’ll resolve these specific references and a conference validation study.
+- Looked up DOI 10.1177/10497315251357190
+- Looked up DOI 10.1227/neu.0000000000003450
+- Looked up DOI 10.1016/j.jval.2024.10.3097
+- I’ll examine the newly resolved studies and environmental evaluations to confirm their screening methods and eligibility.
+- Read 2 papers (full text)
+- The last paper identifies earlier nonmedical implementations. I’ll check the most directly relevant ones rather than leave those leads unexamined.
+- Read 4 papers (full text)
+- I’ll check a few remaining platform evaluations and AI-assisted reviews to distinguish evaluated screening from merely using an LLM in a review.
+- Read 4 papers (full text)
+- I’ll verify a few foundational evaluations and remaining demonstrations, then hand over the inventory with clear limits on eligibility and evidence strength.
+- Read 3 papers (full text)
+- I’ll check the final directly relevant bibliography leads, including empirical examples embedded in broader review papers.
+- Read 0 papers (full text)
+- I’ll hand over the examined literature, flagging duplicate versions, uncertain eligibility, inaccessible reports, and the limits of reported workload savings.
+- The search found substantially more than 20 candidates, including unfavorable results. I’ll distinguish eligible studies from duplicate versions and clearly note evidence and coverage limits.
+- Read 100 papers (abstracts)
+Papers: 48,998,223 retrieved, 796 eligible, 100 included in the analysis.

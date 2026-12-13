@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-11T06:04:18.002Z",
+  "completed_at": "2026-12-11T06:04:21.017Z",
+  "tool": "undermind_inspect_deep_searches",
+  "arguments": {
+    "workspace_id": "2d8a355b-6eef-44e5-9709-b8d6d1b7d282",
+    "names": []
+  },
+  "response_text": "{\"result\":\"No deep searches found.\\n\\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI.\"}",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "No deep searches found.\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI."
+      }
+    ],
+    "structuredContent": {
+      "result": "No deep searches found.\n\nWhen presenting papers in your reply, fetch their DOIs with get_reference_info (include=['links']) and present cite keys as [[cite_key]](https://doi.org/<DOI>). Use the Link returned by get_reference_info for papers without a DOI."
+    },
+    "isError": false
+  }
+}

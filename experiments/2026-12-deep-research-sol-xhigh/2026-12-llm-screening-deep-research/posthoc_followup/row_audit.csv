@@ -1,0 +1,21 @@
+rank,title,first_author,year,doi,consensus_meets_criterion,max_table_rank,max_citation_number,screening_pool_id,screening_pool_grade
+1,Performance of Large Language Models in Automated Medical Literature Screening: A Systematic Review and Meta‐Analysis,Chenggong Xie,2026,10.1111/jebm.70166,yes,1,1,W015,2
+2,Evaluating large language models for title/abstract screening: a systematic review and meta-analysis & development of new tool,Jin Kyu Kim,2025,10.21037/jmai-24-408,yes,2,2,W022,2
+3,Large language models show promising performance for some systematic review tasks but call for cautious implementation: a systematic review,Florian Laignelot,2026,10.1016/j.jclinepi.2026.112221,yes,6,3,W005,2
+4,Development of Prompt Templates for Large Language Model–Driven Screening in Systematic Reviews,Christian Cao,2025,10.7326/annals-24-02189,yes,3,4,W001,2
+5,High-performance automated abstract screening with large language model ensembles,Rohan Sanghera,2025,10.1093/jamia/ocaf050,yes,4,5,W002,2
+6,"Sensitivity, specificity and avoidable workload of using a large language models for title and abstract screening in systematic reviews and meta-analyses",none listed,2023,10.1101/2023.12.15.23300018,yes,12,6,W003,2
+7,The Use of Generative Artificial Intelligence in Systematic Literature Reviews: A Rapid Review of the Literature,Rachael Fleurence,2026,10.1016/j.jval.2026.06.012,yes,8,7,W012,2
+8,Generative artificial intelligence use in evidence synthesis: A systematic review,Justin Michael Clark,2025,10.1017/rsm.2025.16,yes,7,8,W008,1
+9,Role of Generative Artificial Intelligence in Assisting Systematic Review Process in Health Research: A Systematic Review,Muhammed Rashid,2025,10.1016/j.jval.2025.07.001,yes,19,9,W046,1
+10,Can large language models replace humans in systematic reviews? Evaluating GPT‐4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages,Qusai Khraisha,2024,10.1002/jrsm.1715,yes,11,10,W018,2
+11,Evaluating human and LLM screening workflows in a conceptually complex scoping review: Recall–workload trade-offs and run-to-run consistency,Nikol Figalová,2026,10.48550/arxiv.2608.26885,yes,28,11,W042,2
+12,Title and abstract screening for literature reviews using large language models: an exploratory study in the biomedical domain,Fabio Dennstädt,2024,10.1186/s13643-024-02575-4,yes,9,13,W009,2
+13,Screening articles for systematic reviews with ChatGPT,Eugene Syriani,2024,10.1016/j.cola.2024.101287,yes,25,14,W161,2
+14,Zero-Shot Generative Large Language Models for Systematic Review Screening Automation,Shuai Wang,2024,10.1007/978-3-031-56027-9_25,yes,26,12,W016,2
+15,Accelerating the pace and accuracy of systematic reviews using AI: a validation study,Jiada James Zhan,2025,10.1186/s13643-025-02997-8,yes,14,16,W029,2
+16,Accuracy of Large Language Models for Literature Screening in Thoracic Surgery: Diagnostic Study,Zhang-Yi Dai,2025,10.2196/67488,yes,13,15,W025,2
+17,Validating Large Language Models for Title-Abstract Screening in Low-Prevalence Systematic Reviews: An Environmental Science Case Study,Maximilian Nawrath,2026,10.3390/info17050501,yes,38,19,W070,2
+18,Batch Size Effects on Mid‐2025 State‐of‐the‐Art Large Language Model Performance in Automated Title and Abstract Screening,Petter Fagerberg,2026,10.1002/cesm.70082,yes,34,17,W054,2
+19,Audited large language model triage for systematic review screening in national clinical guideline production: validation and prospective deployment,Petter Fagerberg,2026,10.64898/2026.06.02.26354724,yes,5,20,W004,2
+20,Prompt engineering of large language models for paper screening in medical meta-analyses and systematic reviews: A prospective comparative study,Till Julius Adam,2026,10.1017/rsm.2026.10093,yes,,18,W039,2

@@ -1,0 +1,163 @@
+work_id,grade,rule,rationale
+W112,2,S2,ChatGPT was tested against reference classifications in four diagnostic-review early-screening datasets.
+W054,2,S2,Four LLMs were tested at multiple batch sizes on Cochrane title and abstract reference records.
+W157,1,T1,The title signals a broad examination of LLM performance across systematic reviews without specifying title or abstract screening.
+W062,2,S2,Three GPT-family models screened titles and abstracts against human reference decisions from a scoping review.
+W016,2,S2,Eight generative models performed zero-shot abstract screening on five standard test collections.
+W089,2,S2,GPT-5 mini and GPT-6 Astra provide direct comparisons against human screening choices even though the main model is non-generative.
+W006,2,S5,The systematic review reports screening sensitivity and workload for LLM approaches.
+W022,2,S5,The systematic review meta-analyses LLM title and abstract screening and reports a new screening-model evaluation.
+W037,2,S1,The evaluation reports generative-model title and abstract recall and workload separately from full-text selection.
+W135,2,S6,The conference study tests GPT-4o decisions against independently reviewed systematic-review abstracts.
+W132,1,S5,This broad systematic review reports LLM screening adoption but the abstract does not identify title and abstract screening performance or findings.
+W010,2,S2,MechaScreener reports LLM performance on ten benchmark Cochrane title and abstract review libraries.
+W085,2,S1,A local generative pipeline reports screening recall against three published reviews separately from evidence extraction results.
+W139,1,E1,The benchmark paper describes study screening data and a use case but reports no generative screening performance results in the abstract.
+W113,2,S1,The fine-tuned ChatGPT evaluation reports expert agreement separately for title and abstract and full-text screening.
+W068,2,S2,A five-LLM ensemble was tested against human abstract screening over 4745 records from a systematic review.
+W154,1,S5,The review quantifies AI adoption in abstract screening but does not report empirical evaluations of generative LLM screeners.
+W071,2,S1,SciLitBench reports title and abstract screening results separately from full-text screening and data extraction.
+W159,1,S5,The rapid review directly covers abstract-screening tools but the available abstract does not confirm findings on generative LLM screeners.
+W134,2,S1,Three LLMs were evaluated across several review stages and abstract-screening accuracy was reported separately.
+W130,2,S1,The study reports GPT-3.5 performance against three expert reviews separately at the initial screening phase.
+W031,2,S2,Seven generative models screened titles and abstracts against labels from a real headache review.
+W075,2,S5,The living rapid review reports a separate median recall for LLM abstract screening.
+W088,2,S1,GPT-4 agreement with human reviewers on abstract screening is reported separately from full-text data extraction.
+W114,2,S2,Six LLMs were benchmarked on published English and multilingual abstracts with sensitivity and other screening metrics.
+W040,2,S2,Three generative models were evaluated on reconstructed reference datasets from nine hepatocellular-carcinoma meta-analyses.
+W145,1,S1,The study reports full-text performance and combined screening time but gives no separate title and abstract performance result.
+W108,2,T1,The title and brief abstract describe an empirical GPT-4 title and abstract screening feasibility study using false exclusions as the outcome.
+W149,1,T1,The title describes an LLM screening strategy but does not establish the presence of performance validation.
+W009,2,S2,Four generative models evaluated titles and abstracts against labelled biomedical review datasets.
+W047,2,S2,Eleven LLMs were evaluated across systematic-review screening benchmarks and independent replications.
+W055,2,S2,GPT-3.5 was evaluated on title and abstract decisions against a human scoping-review reference.
+W066,1,S1,The end-to-end evaluation reports aggregate study screening performance without specifying separate title and abstract performance in the abstract.
+W162,1,T1,The title describes a calibration method for LLM review screening without establishing a reference evaluation or the screening stage.
+W033,2,S2,A Gemini-enabled title and abstract screening workflow was validated against a large manual audit.
+W046,1,S5,The systematic review reports generative AI results for study selection broadly without identifying title and abstract screening findings in the abstract.
+W105,2,S2,The effect of uncertainty signals on LLM-assisted title and abstract screening was measured on eight labelled drug-class reviews.
+W126,1,S5,The systematic review examines LLM use across methods but its abstract reports extraction performance and no title and abstract screening findings.
+W025,2,S1,An ensemble of generative models was evaluated separately at title and abstract and full-text screening stages.
+W155,2,T1,The conference title explicitly names development and validation of large-language-model abstract screening for systematic reviews.
+W092,2,S2,Three GPT models screened abstracts against final inclusion decisions in two systematic-review datasets.
+W041,2,S2,The study tested five LLMs on the titles and abstracts of two software-engineering systematic reviews.
+W079,2,S2,Five chatbots screened citation records before full-text review and were compared with expert screening.
+W052,2,S2,Six LLMs and ensembles were tested against citation-screening labels from three healthcare evidence reviews.
+W004,2,S2,An audited ensemble was tested on Cochrane review records and deployed prospectively for title and abstract screening.
+W161,2,S2,Quoted passages report an empirical ChatGPT screening evaluation against five real systematic-review datasets.
+W123,2,S2,GPT-5 abstract ranking was evaluated against the actual inclusions of multiple Cochrane systematic reviews.
+W091,2,S2,An LLM corpus-filtering pipeline was evaluated against a labelled systematic-review candidate corpus of more than 8000 papers.
+W011,2,S2,GPT-4o prompts were tested against human title and abstract decisions in a living systematic review and two updates.
+W070,2,S2,Five generative models were evaluated against a title and abstract screening gold standard.
+W096,2,S6,The conference study measures two generative models against human title and abstract screening for a livestock review.
+W048,1,S1,The abstract states that the LLM screened titles and abstracts but reports its results after the combined full-text workflow.
+W160,1,E1,The available Scite excerpt discusses LLM screening but does not describe an empirical evaluation or its performance.
+W090,2,S3,GPT-3.5 was compared with manual literature screening for a systematic review and reported retrieval of reference-relevant records.
+W020,2,S2,Nine LLMs were benchmarked on labelled title and abstract screening from 24 software engineering reviews.
+W021,2,S2,Three experiments tested GPT models as second screeners on psychological review titles and abstracts.
+W036,2,S2,ChatGPT and Rayyan were compared with human screening decisions on over fifteen thousand review abstracts.
+W127,2,S3,The experiment measures batch effects on LLM screening decisions over labelled records from five systematic reviews.
+W082,2,S2,An LLM-guided abstract ranker was evaluated against review screening benchmarks using mean average precision.
+W069,2,S2,Llama 3 and ChatGPT-4o mini were compared with human title and abstract decisions on 1081 articles.
+W136,2,S6,This conference abstract reports GPT-4 title and abstract decisions compared with reference decisions from a published review.
+W024,2,S2,The diagnostic study measures LLM title and abstract screening against eligibility references for five clinical questions.
+W050,2,S2,Llama screening performance was measured against human eligibility labels from six systematic reviews.
+W147,2,S5,The report presents a systematic rapid evidence assessment with separate findings for generative title and abstract screening.
+W074,2,S2,GPT screening performance was tested under different prompt variants on a reconstructed Cochrane abstract set.
+W039,2,S2,Open-weight generative models screened titles and abstracts against four gold-standard medical reviews.
+W076,2,S2,The trial reports GPT-4o mini title and abstract screening results against human reviewers in five systematic reviews.
+W001,2,S1,Optimised GPT prompts were tested on 48425 citations with separate abstract and full-text screening results.
+W103,2,S1,Four LLMs had separate title and abstract screening evaluations among five systematic-review tasks.
+W059,2,S2,GPT-3.5 and GPT-4 abstract classification was externally validated on two diagnostic-review datasets.
+W067,2,S5,The scoping review maps generative models and findings on title and abstract automation within its evaluated evidence base.
+W137,1,E1,The abstract presents an active-learning method incorporating an LLM but reports no evaluation result against reference review decisions.
+W152,1,T1,The title signals a study-selection comparison but does not distinguish title and abstract screening from full-text selection.
+W094,2,S2,GPT-oss-20b screened bibliographic records against expert decisions and reported recall and precision.
+W086,2,S2,GPTscreenR screened title and abstract records and reports sensitivity and specificity against consensus human labels.
+W030,2,S2,Four generative LLMs screened review citations and were compared against conventional reference decisions.
+W098,2,S2,A GPT-4 Turbo abstract labeller was evaluated against human decisions in a living evidence-synthesis workflow.
+W032,2,S2,Six generative models screened abstracts for systematic and scoping reviews against independent human consensus.
+W101,2,S2,Ten benchmarks were used to evaluate per-criterion LLM inclusion decisions on titles and abstracts.
+W058,2,S1,The system evaluates GPT-4 abstract screening against human decisions separately from data extraction and other review tasks.
+W018,2,S1,The pre-registered study evaluates GPT-4 on title and abstract screening separately from full-text review and data extraction.
+W131,2,S1,The protocol-generation and screening workflow reports separate screening performance on three labelled SYNERGY datasets.
+W044,1,S5,This scoping review reports generative LLM study selection generally but the abstract does not identify title and abstract screening findings.
+W027,1,S2,The supplement describes validated agentic abstract screening but the available abstract does not identify a generative base model.
+W084,2,S2,Twelve GPT configurations screened publications against a human-coded benchmark in a systematic review.
+W081,2,S1,Separate title and abstract screening results are reported in addition to an autonomous retrieval pilot.
+W012,2,S5,The rapid review reports empirical evidence and workload and performance ranges for generative title and abstract screening.
+W065,2,S2,The LLM scored and ranked abstracts for an evaluated active-learning screening workflow on 28 review benchmarks.
+W008,1,S5,The systematic review reports aggregate generative screening errors without identifying title and abstract findings in the available abstract.
+W156,2,S3,Six LLMs were tested for early-stage RCT identification on labelled PubMed datasets with systematic review screening as the intended application.
+W007,2,S2,GPT models processed titles and abstracts and were compared with two-human reference labels across six clinical reviews.
+W042,2,S2,The registered evaluation compares human and varied LLM title and abstract screening process performance against verified scoping-review records.
+W118,2,S2,Nine LLMs were evaluated for title and abstract screening against expert labels.
+W097,2,S1,The scoping-review case reports ChatGPT early-stage relevance-screening omission rates separately from the search task.
+W013,2,S2,Several LLM abstract screeners were compared with human-curated labels on three systematic review benchmarks.
+W148,2,T1,The title explicitly identifies comparative performance of five LLMs in systematic review abstract screening.
+W158,1,T1,The title describes a general scoping-review workflow and does not establish separate title or abstract results.
+W111,2,S1,Four LLMs were compared with human reviewers and the study reports stage-wise screening flows including title and abstract.
+W095,2,S2,Fine-tuned LLaMA and Guanaco models were evaluated on abstract screening against reference benchmark approaches.
+W144,1,T1,The title names the application but does not state whether an empirical evaluation with a reference was carried out.
+W115,2,S1,Generative models were evaluated on abstract screening and risk of bias with separate screening recall and precision.
+W023,2,S2,GPT-3.5 and GPT-4 title and abstract performance was compared with reference decisions in two published reviews.
+W119,2,S1,Three LLMs were tested against experts and title and abstract screening results were reported separately from later eligibility assessment.
+W060,2,S2,GPT-OSS title and abstract screening was tested on three reviews with blinded adjudication of discordant cases.
+W053,2,S2,The study evaluates LLM classifier-assisted abstract screening against reference inclusions in a completed review.
+W056,2,S2,The LARS study tests ChatGPT and other LLMs on title and abstract screening against reference meta-analyses.
+W117,1,E1,The review benchmark reports search and selection results but does not identify a title and abstract screening evaluation in the abstract.
+W051,2,S2,An ensemble of generative LLMs ranked title and abstract records and was evaluated on ten human-annotated environmental reviews.
+W003,2,S2,GPT-3.5 Turbo title and abstract decisions were evaluated against author decisions on five systematic reviews.
+W057,2,S2,A dynamic few-shot LLM screening method was evaluated on the title and abstract records of ten systematic reviews.
+W019,2,S2,The significance statement reports performance dependence and workload reduction for LLM selection of titles and abstracts.
+W150,1,T1,The title describes prompt design for screening but does not state an empirical performance evaluation.
+W014,2,S2,ScreenAgent was validated for title and abstract inclusion decisions on one prospective and two external evidence syntheses.
+W125,2,S2,The study reports human-reference sensitivity and specificity for GPT-3.5 and GPT-4 in systematic-review citation screening.
+W109,1,S5,The scoping review covers AI abstract screening but its abstract does not identify included or reported findings specific to generative LLMs.
+W035,2,S2,Three LLMs screened labelled titles and abstracts from five systematic reviews and were evaluated on recall and workload.
+W061,2,S2,A five-tier LLM screen was evaluated against published systematic-review inclusion decisions on 5643 bibliographic records.
+W146,2,T1,The title explicitly identifies an efficacy and efficiency evaluation of GPT-5 title and abstract screening for systematic reviews.
+W026,2,S2,Three compact generative models were compared with inclusion labels on three systematic reviews.
+W128,2,S2,The study compares qualitative and probabilistic inclusion prompts for four LLMs against title and abstract relevance.
+W029,2,S1,GPT-4 was validated against humans and reports separate title and abstract versus full-text performance.
+W077,2,S1,The evaluation reports GPT Kimi and DeepSeek title and abstract performance separately from full-text results.
+W049,2,S2,GPT-4 title and abstract decisions were evaluated against independent human reviewers in an esophagectomy review.
+W102,2,S2,GPT models screened abstracts for a wastewater evidence synthesis and reported precision and recall.
+W045,2,S2,Multi-LLM abstract screening strategies were tested on 28 systematic reviews with ranking and workload metrics.
+W005,2,S5,The systematic review reports positive and negative agreement specifically for LLM title and abstract screening.
+W141,2,S2,The collaborative screening study measures the LLM's screening recall against manual annotations.
+W104,2,S3,ChatGPT initial article screening was evaluated comparatively in software engineering systematic-review automation.
+W133,2,S5,The PRISMA-based synthesis reports sensitivity ranges and performance for ChatGPT title and abstract screening.
+W106,2,S2,The LLM prioritisation method reports work saved at 95 percent recall across four evidence-synthesis screening datasets.
+W072,2,S2,Synthesa AI abstract decisions were validated against included studies from 17 meta-analyses.
+W110,2,S2,A fine-tuned open-weight generative model screened titles and abstracts against human-coded review records.
+W083,2,S1,Four LLMs were evaluated across review stages and title and abstract accuracy is separately reported.
+W138,1,E1,The work describes an initial screening test but the available abstract gives no reference decision set or measured performance.
+W100,2,S2,Local generative LLMs were tested on titles and abstracts from three Cochrane urology reviews.
+W002,2,S2,Six LLMs and ensembles were evaluated on abstract screening across 23 Cochrane reviews.
+W122,2,S2,GPT-3.5 and GPT-4 performed title and abstract screening in a human-comparison experiment.
+W099,2,S3,GPT-3.5 and GPT-4 screening was tested on labelled records from actual education systematic reviews.
+W087,2,S2,Multiple LLMs screened abstracts and their decisions were checked against downstream human inclusion reference standards.
+W153,2,S5,The systematic rapid review reports abstract screening results for zero-shot approaches and describes commercial LLM use.
+W120,2,S1,The evaluation reports local-model title and abstract accuracy separately from full-text results.
+W063,2,S2,ChatGPT-4 abstract decisions were benchmarked against human scoping-review decisions under multiple eligibility schemes.
+W017,2,S2,ChatGPT's screening of 1198 radiology abstracts was prospectively compared with human screeners.
+W143,1,T1,The title reports improved screening sensitivity but does not establish whether it applies to title and abstract decisions.
+W129,2,S2,The exploratory study evaluates various LLMs on systematic-review title and abstract screening against human reviewers.
+W015,2,S5,The title and stated aim identify a systematic review and meta-analysis of diagnostic performance for LLM evidence-synthesis screening.
+W151,1,T1,The title describes a clinical-guideline screening cascade without identifying a title and abstract evaluation.
+W116,2,S2,Six generative models classified abstracts for systematic-review relevance and were evaluated against benchmark labels.
+W043,2,S2,Three generative models were compared against human title and abstract decisions under varied screening configurations.
+W034,2,S5,The systematic review synthesises GPT and Abstrackr performance for systematic-review citation screening.
+W140,1,S5,The abstract describes a prompt tutorial and illustrative case without reporting validation outcomes against a screening reference.
+W093,2,S2,The LLM-assisted JARVIS system was tested for abstract screening on six systematic-review datasets.
+W028,2,S2,Three GPT models screened titles and abstracts against decisions from an environmental systematic review.
+W073,2,S2,The updated plugin reports Gemini and other LLM title and abstract performance on labelled validation sets.
+W080,2,S1,The tutorial reports empirical LLM abstract and full-text screening results separately on three completed meta-analyses.
+W107,2,S2,The tutorial includes a proof-of-concept comparison of LLM abstract decisions with human-rated meta-analysis abstracts.
+W038,2,S2,GPT-3.5 abstract ranking was validated on CLEF screening datasets with labelled review records.
+W064,2,S2,A two-model generative ensemble screened titles and abstracts against inclusion decisions from 16 Cochrane reviews.
+W121,2,S2,The experiments evaluate local generative LLMs against independent dual-human title and abstract labels from two reviews.
+W124,2,S2,An expert-informed LLM abstract screen reports sensitivity and specificity on a validation set.
+W078,2,S2,Full agreement of ChatGPT Gemini and Claude was empirically evaluated on six title and abstract screening datasets.
+W142,2,S2,Six generative LLMs were evaluated for early citation screening on three systematic-review datasets.

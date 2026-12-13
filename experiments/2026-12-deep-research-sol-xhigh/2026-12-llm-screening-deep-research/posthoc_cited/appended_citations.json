@@ -1,0 +1,176 @@
+[
+  {
+    "citation": 18,
+    "work_id": "W039",
+    "title": "Prompt engineering of large language models for paper screening in medical meta-analyses and systematic reviews: A prospective comparative study",
+    "doi": "10.1017/rsm.2026.10093"
+  },
+  {
+    "citation": 21,
+    "work_id": "W033",
+    "title": "Overcoming high volume and complexity: Developing a large language model-assisted scoping review method for identifying long-term caesarean section outcomes",
+    "doi": "10.1016/j.annepidem.2026.110319"
+  },
+  {
+    "citation": 24,
+    "work_id": "W078",
+    "title": "Using full agreement across multiple large language models for title-and-abstract screening in systematic reviews: a proof-of-concept",
+    "doi": "10.1186/s13643-026-03228-4"
+  },
+  {
+    "citation": 25,
+    "work_id": "W035",
+    "title": "Collaborative large language models (LLMs) are all you need for screening in systematic reviews",
+    "doi": "10.64898/2026.02.07.26345640"
+  },
+  {
+    "citation": 26,
+    "work_id": "W142",
+    "title": "Performance of LLMs in Citation Screening: A Comparison Across Datasets with Varied Inclusion Rates",
+    "doi": "10.3233/shti251264"
+  },
+  {
+    "citation": 29,
+    "work_id": "W103",
+    "title": "Performance and Consistency of Large Language Models in Key Labor‐Intensive Tasks of Systematic Reviews",
+    "doi": "10.1111/jep.70596"
+  },
+  {
+    "citation": 30,
+    "work_id": "W119",
+    "title": "Stage-Aware Governance of Large Language Models: Managing Uncertainty and Human Oversight in AI-Assisted Literature Review Systems",
+    "doi": "10.3390/systems14020153"
+  },
+  {
+    "citation": 31,
+    "work_id": "W045",
+    "title": "LLM-based Multi-Agent Collaboration for Abstract Screening towards Automated Systematic Reviews",
+    "doi": "10.1101/2025.08.11.25333429"
+  },
+  {
+    "citation": 32,
+    "work_id": "W136",
+    "title": "Leveraging ChatGPT for systematic reviews: how accurate is it for screening by title and abstract?",
+    "doi": "10.1093/eurpub/ckae144.410"
+  },
+  {
+    "citation": 33,
+    "work_id": "W104",
+    "title": "Assessing the Ability of ChatGPT to Screen Articles for Systematic Reviews",
+    "doi": "10.48550/arxiv.2307.06464"
+  },
+  {
+    "citation": 34,
+    "work_id": "P001",
+    "title": "Assessing the performance of large language models in literature screening for pharmacovigilance: a comparative study",
+    "doi": "10.3389/fdsfr.2024.1379260"
+  },
+  {
+    "citation": 35,
+    "work_id": "W156",
+    "title": "Performance Comparison of Large Language Models for Efficient Literature Screening",
+    "doi": "10.3390/biomedinformatics5020025"
+  },
+  {
+    "citation": 36,
+    "work_id": "W117",
+    "title": "Can large language models fully automate or partially assist paper selection in systematic reviews?",
+    "doi": "10.1136/bjo-2024-326254"
+  },
+  {
+    "citation": 37,
+    "work_id": "P002",
+    "title": "Accelerating clinical evidence synthesis with large language models",
+    "doi": "10.1038/s41746-025-01840-7"
+  },
+  {
+    "citation": 38,
+    "work_id": "P003",
+    "title": "LLMscreen: A Python Package for Systematic Review Screening of Scientific Texts Using Prompt Engineering",
+    "doi": "10.21203/rs.3.rs-5063165/v1"
+  },
+  {
+    "citation": 39,
+    "work_id": "W110",
+    "title": "Fine-Tuning A Large Language Model for Systematic Review Screening",
+    "doi": "10.48550/arxiv.2603.24767"
+  },
+  {
+    "citation": 40,
+    "work_id": "P004",
+    "title": "From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies",
+    "doi": "10.1109/sami68106.2026.11420449"
+  },
+  {
+    "citation": 41,
+    "work_id": "P005",
+    "title": "Empirical Evaluation of Open Source Large Language Models for Paper Selection: Are LLMs Trustworthy Tools for Scoping Reviews?",
+    "doi": "10.1109/saner-c67878.2026.00047"
+  },
+  {
+    "citation": 42,
+    "work_id": "W111",
+    "title": "Large language models for literature screening in conceptually complex and interdisciplinary reviews",
+    "doi": "10.1108/ajim-06-2025-0363"
+  },
+  {
+    "citation": 43,
+    "work_id": "P006",
+    "title": "Knowledge Synthesis Review Framework: Task-Level Benchmarking of LLM-Based Systems for Multi-Source Evidence Synthesis",
+    "doi": "10.48550/arxiv.2608.12741"
+  },
+  {
+    "citation": 44,
+    "work_id": "P007",
+    "title": "A Hybrid Delphi-Inspired Expert–LLM Workflow for Efficient Evidence Screening in Systematic Reviews",
+    "doi": "10.3233/shti260255"
+  },
+  {
+    "citation": 45,
+    "work_id": "P008",
+    "title": "Cost-Efficient Large Language Model-Assisted Title and Abstract Screening for Systematic Reviews: Method Evaluation and Validation",
+    "doi": "10.21203/rs.3.rs-10909832/v1"
+  },
+  {
+    "citation": 46,
+    "work_id": "W034",
+    "title": "A comparative study of screening performance between abstrackr and GPT models: Systematic review and contextual analysis",
+    "doi": "10.1186/s12911-025-03138-w"
+  },
+  {
+    "citation": 47,
+    "work_id": "W067",
+    "title": "Artificial Intelligence Tools for Automating Evidence Synthesis: Scoping Review",
+    "doi": "10.2196/81597"
+  },
+  {
+    "citation": 48,
+    "work_id": "W153",
+    "title": "Machine Learning Tools To (Semi-)Automate Evidence Synthesis: A Rapid Review and Evidence Map",
+    "doi": "10.23970/ahrqepcwhitepapermachine2"
+  },
+  {
+    "citation": 49,
+    "work_id": "W133",
+    "title": "Can generative AI reliably synthesise literature? exploring hallucination issues in ChatGPT",
+    "doi": "10.1007/s00146-025-02406-7"
+  },
+  {
+    "citation": 50,
+    "work_id": "W122",
+    "title": "The Promise and Challenges of Using LLMs to Accelerate the Screening Process of Systematic Reviews",
+    "doi": "10.1145/3661167.3661172"
+  },
+  {
+    "citation": 51,
+    "work_id": "P009",
+    "title": "Understanding LLMs in Title-Abstract Screening: From Disagreements to Recommendations",
+    "doi": "10.1007/978-3-032-36587-3_16"
+  },
+  {
+    "citation": 52,
+    "work_id": "W071",
+    "title": "SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews",
+    "doi": "10.48550/arxiv.2609.05505"
+  }
+]

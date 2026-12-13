@@ -22,6 +22,13 @@ the grades. One topic, three runs on one day.
 | [`experiments/2026-12-mcp-query-formulation-opus/`](experiments/2026-12-mcp-query-formulation-opus/) | Replication 2 | Claude Code, Claude Opus 5.5, high effort |
 | [`experiments/2026-12-mcp-query-formulation-three-way/`](experiments/2026-12-mcp-query-formulation-three-way/) | Post hoc comparison of all three runs | |
 | [`experiments/2026-12-scite-boolean-optimisation/`](experiments/2026-12-scite-boolean-optimisation/) | Post hoc: why Scite's Boolean did badly, and a field-restricted Boolean that does better | Claude Code |
+| [`experiments/2026-12-llm-screening-deep-research/`](experiments/2026-12-llm-screening-deep-research/) | New topic (LLMs as title and abstract screeners): Undermind deep search against Consensus deep research at `max` effort, deep agents only | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-llm-boolean-search-deep-research/`](experiments/2026-12-llm-boolean-search-deep-research/) | Same design on LLM-generated Boolean search strategies, with Consensus's cited-only papers pre-registered as a secondary list | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-library-wtp-deep-research/`](experiments/2026-12-library-wtp-deep-research/) | Same design on users' willingness to pay for academic library services, a library-science topic outside AI | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-openalex-sr-deep-research/`](experiments/2026-12-openalex-sr-deep-research/) | Same design on whether OpenAlex alone can serve systematic-review searching | Claude Code, Claude Opus 5.5 |
+| [`experiments/2026-12-cross-experiment-comparison/`](experiments/2026-12-cross-experiment-comparison/) | Post hoc: precision, relative recall and nDCG at 5, 10, 20, 30, 50 and full length across the four deep research experiments | |
+| [`experiments/2026-12-deep-research-sol-xhigh/`](experiments/2026-12-deep-research-sol-xhigh/) | Fresh replication of the four deep research experiments, with call logs, relevance judgements, ranking metrics and the screening follow-up | OpenAI Codex, GPT-6.2 Sol, extra-high reasoning |
+| [`experiments/2026-12-gold-standard-arm-b/`](experiments/2026-12-gold-standard-arm-b/) | Draft protocol, not yet run: the deep research agents scored against published reviews' included studies, with leak controls | Claude Code |
 
 Start with the [three-way comparison](experiments/2026-12-mcp-query-formulation-three-way/COMPARISON.md).
 Each folder's README explains its files and how to rebuild its figures. The scripts need only
@@ -33,6 +40,28 @@ Python 3 and its standard library.
   formulation held each time.
 - The deep research agents returned different lists on each run: Consensus deep research
   more so than Undermind deep search. One run per service cannot rank them.
+
+- On a second topic (LLMs as title and abstract screeners), both deep research agents were
+  precise, but Undermind returned 151 relevant works against 30 in Consensus's ranked table
+  (`max` effort). Consensus's table, not its search, set the limit: it reported 100 included
+  papers and cited 15 papers it left out of the table
+  ([details](experiments/2026-12-llm-screening-deep-research/README.md)).
+
+- On LLM-generated Boolean search strategies, a smaller literature, the two agents were close:
+  Undermind 35 relevant works from 40, Consensus 32 from its 35-row table (37 counting papers it
+  cited outside the table). Each found works the other missed (Jaccard 0.60)
+  ([details](experiments/2026-12-llm-boolean-search-deep-research/README.md)).
+
+- On users' willingness to pay for academic library services, a small literature with much
+  non-English and grey material, the two agents found almost the same studies (Jaccard 0.74 on
+  relevant works): Undermind 24 relevant works from 29, Consensus 23 from a 34-row table that
+  ended with four broad valuation reviews. Neither found a qualifying review
+  ([details](experiments/2026-12-library-wtp-deep-research/README.md)).
+
+- On whether OpenAlex alone can serve systematic reviews, a very small literature (9 relevant
+  studies), Consensus found all nine in its top 10 and Undermind seven; Consensus then padded its
+  list with general coverage studies
+  ([details](experiments/2026-12-openalex-sr-deep-research/README.md)).
 
 ## Provenance
 

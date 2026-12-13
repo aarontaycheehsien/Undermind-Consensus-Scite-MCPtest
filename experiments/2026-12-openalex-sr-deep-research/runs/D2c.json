@@ -1,0 +1,274 @@
+{
+  "run_id": "D2c",
+  "service": "Consensus",
+  "tool": "create_thread (effort max)",
+  "query_type": "Research brief",
+  "parsed_from": [
+    "raw/010_Consensus_get_thread.json"
+  ],
+  "ranking_used": "SECONDARY: the D2 ranked table, then the papers cited inline but not in the table, in order of first citation (protocol section 5.2, C5)",
+  "n_items": 29,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "table_text": "Analyzing the Utility of Openalex to Identify Studies for Systematic Reviews: Methods and a Case Study",
+      "doi": "10.1002/cesm.70038",
+      "year": 2025,
+      "vendor_id": "w:e7defdbe-3331-40c8-9ac5-2c1411f51c68",
+      "abstract": ""
+    },
+    {
+      "rank": 2,
+      "title": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "table_text": "Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance: a case study of the international polycystic ovary syndrome guidelines 2023",
+      "doi": "10.1016/j.jclinepi.2025.111789",
+      "year": 2025,
+      "vendor_id": "w:43fec7a0-dea6-4411-97fc-dd5ab995d7f2",
+      "abstract": ""
+    },
+    {
+      "rank": 3,
+      "title": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "table_text": "Automated evidence surveillance with AI-enabled preranking with cutoff in living guideline maintenance: a simulation study",
+      "doi": "10.1016/j.jclinepi.2026.112349",
+      "year": 2026,
+      "vendor_id": "w:37310d8a-218e-4b17-8dce-91602f73d6d0",
+      "abstract": ""
+    },
+    {
+      "rank": 4,
+      "title": "Automated citation searching in systematic review production: A simulation study",
+      "table_text": "Automated citation searching in systematic review production: A simulation study",
+      "doi": "10.1017/rsm.2024.15",
+      "year": 2025,
+      "vendor_id": "w:d38b9d05-0615-44eb-ada9-f06c79e98bbb",
+      "abstract": ""
+    },
+    {
+      "rank": 5,
+      "title": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "table_text": "Ranked (In)direct Citation Searching in Systematic Reviews: A methodological case study",
+      "doi": "10.64898/2026.05.26.26354093",
+      "year": 2026,
+      "vendor_id": "w:3067b8b7-c1e3-4478-a65f-da9412cc1b23",
+      "abstract": ""
+    },
+    {
+      "rank": 6,
+      "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "table_text": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "doi": "10.1080/20008066.2025.2546214",
+      "year": 2025,
+      "vendor_id": "w:eac18f42-691d-47d9-9247-3af6c0a44bb4",
+      "abstract": ""
+    },
+    {
+      "rank": 7,
+      "title": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+      "table_text": "A Large-Scale, Cross-Disciplinary Corpus of Systematic Reviews",
+      "doi": "10.48550/arxiv.2604.22864",
+      "year": 2026,
+      "vendor_id": "w:1958620a-c28c-417d-a54e-268842976c92",
+      "abstract": ""
+    },
+    {
+      "rank": 8,
+      "title": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+      "table_text": "Beyond Google Scholar, Scopus, and Web of Science: An evaluation of the backward and forward citation coverage of 59 databases' citation indices",
+      "doi": "10.1002/jrsm.1729",
+      "year": 2024,
+      "vendor_id": "w:7858e746-195d-44c4-a410-ebd2e50b0734",
+      "abstract": ""
+    },
+    {
+      "rank": 9,
+      "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+      "table_text": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+      "doi": "10.5753/sbes.2025.11559",
+      "year": null,
+      "vendor_id": null,
+      "abstract": ""
+    },
+    {
+      "rank": 10,
+      "title": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models",
+      "table_text": "Orchestrating literature landscaping in drug discovery by coupling citation expansion with large language models",
+      "doi": "10.26434/chemrxiv.15011880/v1",
+      "year": 2026,
+      "vendor_id": "w:a9a07a59-2fe9-4da7-9a42-8ea4ff406d71",
+      "abstract": ""
+    },
+    {
+      "rank": 11,
+      "title": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus",
+      "table_text": "Reference coverage analysis of OpenAlex compared to Web of Science and Scopus",
+      "doi": "10.1007/s11192-025-05293-3",
+      "year": 2025,
+      "vendor_id": "w:3e5e081c-9387-483b-b76f-aa151f4e745d",
+      "abstract": ""
+    },
+    {
+      "rank": 12,
+      "title": "Completeness degree of publication metadata in eight free-access scholarly databases",
+      "table_text": "Completeness degree of publication metadata in eight free-access scholarly databases",
+      "doi": "10.1162/qss_a_00286",
+      "year": 2024,
+      "vendor_id": "w:682aa2db-95a6-4f1f-9ea3-b49156b0f50d",
+      "abstract": ""
+    },
+    {
+      "rank": 13,
+      "title": "One in Eight OpenAlex Abstracts Has Integrity Issues",
+      "table_text": "One in Eight OpenAlex Abstracts Has Integrity Issues",
+      "doi": "10.48550/arxiv.2605.20168",
+      "year": 2026,
+      "vendor_id": "w:c77fad82-bf0b-4370-bf4d-903bbaad5985",
+      "abstract": ""
+    },
+    {
+      "rank": 14,
+      "title": "OpenAlex in focus: Metadata quality of publication type and language fields in an open peer review corpus",
+      "table_text": "OpenAlex in focus: Metadata quality of publication type and language fields in an open peer review corpus",
+      "doi": "10.47989/ir31iconf64207",
+      "year": 2026,
+      "vendor_id": "w:fe0d5315-85c2-45d6-a6a3-fda72b8610b9",
+      "abstract": ""
+    },
+    {
+      "rank": 15,
+      "title": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis",
+      "table_text": "Coverage and metadata completeness and accuracy of African research publications in OpenAlex: A comparative analysis",
+      "doi": "10.1162/qss.a.396",
+      "year": 2025,
+      "vendor_id": "w:08860110-2e87-4639-8d03-7d1b970ec7ea",
+      "abstract": ""
+    },
+    {
+      "rank": 16,
+      "title": "Analysis of the publication and document types in OpenAlex, Web of Science, Scopus, PubMed and Semantic Scholar",
+      "table_text": "Analysis of the publication and document types in OpenAlex, Web of Science, Scopus, PubMed and Semantic Scholar",
+      "doi": "10.1162/qss.a.406",
+      "year": 2026,
+      "vendor_id": "w:1a65b317-f03f-4b2b-9872-14643046c9de",
+      "abstract": ""
+    },
+    {
+      "rank": 17,
+      "title": "Evaluating the linguistic coverage of OpenAlex: An assessment of metadata accuracy and completeness",
+      "table_text": "Evaluating the linguistic coverage of OpenAlex: An assessment of metadata accuracy and completeness",
+      "doi": "10.1002/asi.24979",
+      "year": 2025,
+      "vendor_id": "w:1b8942ab-0295-40a1-ab6c-e1b3990e492c",
+      "abstract": ""
+    },
+    {
+      "rank": 18,
+      "title": "Widespread reference missingness disparities in open scholarly metadata",
+      "table_text": "Widespread reference missingness disparities in open scholarly metadata",
+      "doi": "10.1162/qss.a.400",
+      "year": 2026,
+      "vendor_id": "w:faddf473-b69c-4960-ae9d-d28dadab08b4",
+      "abstract": ""
+    },
+    {
+      "rank": 19,
+      "title": "Comparing conventional and alternative mechanisms of discovering and accessing the scientific literature",
+      "table_text": "Comparing conventional and alternative mechanisms of discovering and accessing the scientific literature",
+      "doi": "10.1073/pnas.2503051122",
+      "year": 2025,
+      "vendor_id": "w:8647a9b7-df31-4a7e-bfc4-481e766ed3b9",
+      "abstract": ""
+    },
+    {
+      "rank": 20,
+      "title": "Alternative mechanisms of discovering and accessing the economics literature",
+      "table_text": "Alternative mechanisms of discovering and accessing the economics literature",
+      "doi": "10.1177/02663821251413486",
+      "year": 2025,
+      "vendor_id": "w:caebbf09-8d63-4400-b918-06f3b057046f",
+      "abstract": ""
+    },
+    {
+      "rank": 21,
+      "title": "OpenAlex: Features, advantages and limitations of an open database for retrieving and analysing scholarly outputs",
+      "doi": "10.48550/arxiv.2512.16434",
+      "year": 2025,
+      "vendor_id": "w:a419a6e7-ff2d-47d7-9952-831cc73d6c10",
+      "abstract": "",
+      "citation_n": 5
+    },
+    {
+      "rank": 22,
+      "title": "Quantitative comparison of publication metadata in eight free-access databases",
+      "doi": null,
+      "year": 2023,
+      "vendor_id": "w:bb2432f8-2a81-4b50-a79c-81e8be819027",
+      "abstract": "",
+      "citation_n": 20
+    },
+    {
+      "rank": 23,
+      "title": "The 'Big Three' of Scientific Information: A comparative bibliometric review of Web of Science, Scopus, and OpenAlex",
+      "doi": "10.5281/zenodo.18411228",
+      "year": 2026,
+      "vendor_id": "w:4d34f379-85eb-4540-b092-5a4de3c6a292",
+      "abstract": "",
+      "citation_n": 21
+    },
+    {
+      "rank": 24,
+      "title": "Presenting a classifier to improve the identification of research journal publications in OpenAlex",
+      "doi": "10.1007/s11192-025-05524-7",
+      "year": 2026,
+      "vendor_id": "w:d857ef45-8ee2-43ae-9b22-907999194dd2",
+      "abstract": "",
+      "citation_n": 23
+    },
+    {
+      "rank": 25,
+      "title": "Beyond openness: inclusiveness and usability of Chinese scholarly data in OpenAlex",
+      "doi": "10.1007/s11192-026-05664-4",
+      "year": 2026,
+      "vendor_id": "w:e8d563de-8d08-42c9-ab5d-14f4bb9490a9",
+      "abstract": "",
+      "citation_n": 24
+    },
+    {
+      "rank": 26,
+      "title": "Geographical and disciplinary coverage of open access journals: OpenAlex, Scopus, and WoS",
+      "doi": "10.1371/journal.pone.0320347",
+      "year": 2025,
+      "vendor_id": "w:80632725-4ffc-47c9-9013-85cd145d7181",
+      "abstract": "",
+      "citation_n": 25
+    },
+    {
+      "rank": 27,
+      "title": "How well does OpenAlex cover the Flemish Social Sciences and Humanities?",
+      "doi": "10.51408/issi2025_074",
+      "year": 2025,
+      "vendor_id": "w:ad6f8203-b84c-49c3-a34f-94c1b2d3d479",
+      "abstract": "",
+      "citation_n": 26
+    },
+    {
+      "rank": 28,
+      "title": "On the open road to universal indexing: OpenAlex and Open Journal Systems",
+      "doi": "10.1162/qss.a.17",
+      "year": 2025,
+      "vendor_id": "w:e7139a09-b051-4fb4-ae69-f7573347f50e",
+      "abstract": "",
+      "citation_n": 27
+    },
+    {
+      "rank": 29,
+      "title": "Equity in Scholarly Visibility: Bridging the Gap for Journals using Open Journal Systems in OpenAlex",
+      "doi": "10.5281/zenodo.13951503",
+      "year": 2024,
+      "vendor_id": "w:1f4398fa-56f4-4ba0-b4d5-9e73efebe8b5",
+      "abstract": "",
+      "citation_n": 28
+    }
+  ]
+}

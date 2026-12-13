@@ -1,0 +1,111 @@
+Consensus agent trace, from raw/017_Consensus_get_thread.json (include_trace=true).
+
+- I’ll identify and rank empirical evaluations and eligible reviews, then summarize their findings and limitations.
+- I'll search broadly across model names, review types, search-strategy methods, and performance measures.
+- Searched "large language models Boolean search strategies systematic reviews empirical evaluation recall precision"
+- Searched "ChatGPT generated search strategies systematic reviews expert librarians comparison"
+- Searched "GPT-4 Boolean database search strategy sensitivity precision included studies"
+- Searched "large language models systematic review search strategy PRESS evaluation"
+- Searched "ChatGPT PubMed search strategies systematic review MeSH syntax errors"
+- Searched "large language model refining Boolean queries evidence synthesis retrieval evaluation"
+- Searched "generative artificial intelligence search strategy scoping review empirical evaluation"
+- Searched "large language models rapid review search strategies Boolean evaluation"
+- Searched "ChatGPT meta-analysis literature search Boolean strategy comparison"
+- Searched "systematic review large language models Boolean search strategy generation evaluation"
+- Searched "scoping review generative AI systematic review search strategies performance"
+- Searched "LLM Boolean query generation systematic review benchmark information retrieval"
+- I'll screen the retrieved papers for actual Boolean-strategy evaluations, separating them from general AI search discussions.
+- Graded 20 papers
+- The first papers reveal benchmark studies, librarian comparisons, and refinement experiments. I'll read key examples and reviews while screening more candidates.
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Early studies show recall losses and vocabulary errors. I'll look specifically for correction and translation evaluations and follow the benchmark literature.
+- Searched "large language model Boolean search strategy translation PRESS errors librarian evaluation systematic review"
+- Searched "ChatGPT search strategies drug harms error detection keyword generation systematic reviews evaluation"
+- Forward citation search on 2 papers (50 papers)
+- Read 5 papers (full text)
+- I'll screen the new correction and citation results, then check more candidates for studies missed by the initial terminology.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Several promising papers assess query quality rather than recall. I'll check their methods and distinguish empirical evaluations from demonstrations.
+- Read 2 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- I'll examine newer trained models and the broad systematic reviews, checking whether their search findings concern Boolean strategies or direct chatbot retrieval.
+- Read 5 papers (full text)
+- Read 2 papers (full text)
+- I'll broaden beyond biomedical benchmarks and check newer trained-model studies, where results may differ from early ChatGPT evaluations.
+- Searched "large language models search string generation systematic literature reviews software engineering computer science comparison"
+- Searched "ChatGPT Boolean search queries nursing PICOT PRESS quality empirical evaluation"
+- Searched "large language models Boolean search strategies systematic reviews empirical evaluation recall precision" (page 2)
+- Found papers sharing references (50 papers)
+- Forward citation search on 2 papers (50 papers)
+- I'll screen the disciplinary searches and citation neighbours for additional eligible evaluations and duplicate reports.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll inspect specialty and nonmedical studies closely, including whether their reported outcomes evaluate the generated searches themselves.
+- Read 3 papers (full text)
+- Read 4 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll check whether agent systems actually generate Boolean searches and look for reviews focused specifically on search-strategy performance.
+- Searched "systematic scoping review meta-analysis LLM ChatGPT Boolean search strategy generation evaluation recall"
+- Searched "systematic review large language models search strategy development Boolean queries PRESS"
+- Read 5 papers (full text)
+- Read 2 papers (full text)
+- Agent systems add several eligible studies with stronger recall but important workload caveats. I'll screen the remaining review and empirical candidates.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll target review updates, rapid and scoping reviews, and synonym-expansion methods, then check studies citing the strongest reviews.
+- Searched "LLM Boolean search strategy rapid scoping review updates generation refinement empirical"
+- Searched "large language models systematic review search strategy translation synonym suggestion retrieval augmented generation evaluation"
+- Forward citation search on 3 papers (50 papers)
+- Read 2 papers (full text)
+- Graded 20 papers
+- The remaining gaps are mainly refinement studies and less visible reports. I'll screen these new results alongside the older candidate pool.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll check the remaining ambiguous reports, especially whether they evaluate generated strategies rather than merely use AI somewhere in a review.
+- Read 3 papers (full text)
+- Read 3 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll make a final citation check around newer trained models and nonmedical studies, while assessing two remaining methodological leads.
+- Forward citation search on 5 papers (50 papers)
+- Read 3 papers (full text)
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- I'll finish screening the remaining candidates so that obscure reports are assessed rather than assumed irrelevant.
+- Graded 20 papers
+- Graded 20 papers
+- Graded 20 papers
+- Screening uncovered a pediatric-dentistry comparison and a review focused on search-string generation. I'll inspect those and the newer evidence map.
+- Read 3 papers (full text)
+- I'll check a few remaining borderline papers before finalizing the evidence set, avoiding double-counting preprints and published versions.
+- Read 2 papers (full text)
+- Two recent agent frameworks emerged from citation checking. I'll verify whether they evaluate Boolean searches or only downstream retrieval and screening.
+- Read 4 papers (full text)
+- Recent studies add guideline searching and multi-database evaluations. I'll inspect the final systematic-review lead before handing back the findings.
+- Read 3 papers (full text)
+- I'll hand back the evaluated studies, distinguishing direct Boolean-search evidence from adjacent AI retrieval work and flagging incomplete coverage.
+- The search found more than 20 relevant evaluations, alongside broader systematic evidence. I’ll distinguish direct Boolean-search studies from adjacent work and avoid unsupported claims of completeness.
+- Read 100 papers (abstracts and PDFs)
+Papers: 70,802,814 retrieved, 1,087 eligible, 100 included in the analysis.
