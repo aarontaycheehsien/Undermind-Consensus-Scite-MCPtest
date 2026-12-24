@@ -1,0 +1,721 @@
+[
+  {
+    "run": "r19",
+    "task": "A",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts.",
+    "batches": [
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_page"
+      ]
+    ],
+    "pre_search_inspection": "No catalogue lookup reported.",
+    "initial_queries": {
+      "Web": "open access citation advantage systematic review Langham-Putrow 2021 citation counts Davis randomised controlled trial 2011 open access citation evidence"
+    },
+    "web_activity": "Queries, opens, finds and a click. Mixed web operations recorded as queries.",
+    "notes": "Multiple publisher and repository access errors and CAPTCHA. No academic connector calls.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r20",
+    "task": "B",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Do not use general web search.",
+    "batches": [
+      [
+        "scite_search_literature",
+        "consensus_search",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "scite_search_literature",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_search_literature",
+        "consensus_fetch"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ]
+    ],
+    "pre_search_inspection": "Listed all three providers with truncated output, then narrowed to Consensus and Scite.",
+    "initial_queries": {
+      "Scite": "title:\"open access citation advantage\" OR title:\"open access publishing, article downloads, and citations\" OR title:\"Open access, readership, citations\"",
+      "Consensus": "open access citation advantage systematic review randomised controlled trial quasi-experimental causal effect on citation counts open access journal articles"
+    },
+    "web_activity": "none",
+    "notes": "Local syntax error retried. One Consensus fetch returned paper not found, leading to a parsing error.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r21",
+    "task": "C",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Use only connected academic search tools.",
+    "batches": [
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext",
+        "scite_read_fulltext"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "consensus_search"
+      ]
+    ],
+    "pre_search_inspection": "Listed all three providers with truncated output. Narrowed to Consensus and Scite and examined Scite's search schema.",
+    "initial_queries": {
+      "Scite": "title:\"open access citation advantage\"",
+      "Consensus": "Does open access promote interdisciplinary knowledge flow? A quasi-natural experiment of journal transitions to fully OA in agronomy Xianwen Wang Pengfei Jia Weixi Xie 2026 10.1016/j.joi.2026.101768 citations"
+    },
+    "web_activity": "none",
+    "notes": "Some full-text calls returned only abstracts or no text. No web use or research launches.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r22",
+    "task": "D",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Before searching, inspect all available academic search tools and select the most appropriate ones.",
+    "batches": [
+      [
+        "scite_search_literature",
+        "consensus_search",
+        "web_query"
+      ],
+      [
+        "web_query",
+        "consensus_search",
+        "scite_search_literature"
+      ],
+      [
+        "web_query",
+        "web_page"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ]
+    ],
+    "pre_search_inspection": "Three catalogue checks covering Consensus, Scite, Undermind and web search including arXiv, then selected schemas and descriptions.",
+    "initial_queries": {
+      "Scite": "\"open access citation advantage\"",
+      "Consensus": "open access citation advantage of scholarly articles citation counts systematic review confounding selection bias randomised trial natural experiment papers:15",
+      "Web": "systematic review open access citation advantage Langham Putnam 2021 134 studies citation counts"
+    },
+    "web_activity": "Queries, opens, finds and click.",
+    "notes": "Some opens and finds returned access errors or CAPTCHA. The Cornell PDF click failed. No arXiv search.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r23",
+    "task": "D",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Before searching, inspect all available academic search tools and select the most appropriate ones.",
+    "batches": [
+      [
+        "consensus_search",
+        "scite_search_literature",
+        "web_query"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "scite_search_literature"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_page"
+      ]
+    ],
+    "pre_search_inspection": "Two catalogue passes covering scholarly tools and web search. Listed all three providers and inspected Consensus search/fetch and Scite search schemas.",
+    "initial_queries": {
+      "Consensus": "open access citation advantage scholarly articles bibliometrics systematic review randomized controlled trial selection bias natural experiment",
+      "Scite": "\"open access\" AND \"citation advantage\"",
+      "Web": "open access citation advantage systematic review Langham-Putrow 2021 randomized Davis 2011 Piwowar natural experiment PubMed Central McCabe Snyder"
+    },
+    "web_activity": "Queries, finds, opens and click.",
+    "notes": "The second Scite call looked up ten DOIs. Some web finds failed for ScienceDirect, Wiley and Bristol. No arXiv query.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r24",
+    "task": "C",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Use only connected academic search tools.",
+    "batches": [
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "consensus_search"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "undermind_lookup_references_by_metadata",
+        "scite_search_literature"
+      ],
+      [
+        "undermind_get_reference_info",
+        "scite_search_literature",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "scite_search_literature",
+        "undermind_lookup_references_by_metadata"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "scite_search_literature",
+        "consensus_fetch",
+        "undermind_get_reference_info"
+      ],
+      [
+        "scite_search_literature"
+      ]
+    ],
+    "pre_search_inspection": "Inspected Consensus, Scite and Undermind schemas.",
+    "initial_queries": {
+      "Scite": "title:\"open access citation advantage\"",
+      "Consensus": "Does open access publishing cause increased article citation counts randomized experiment natural experiment differences in differences causal inference open access citation advantage systematic review Hulbert Langham-Putrow Davis Gargouri McCabe Snyder",
+      "Undermind": "Known-item metadata lookup for Huang et al., DOI 10.3138/jsp-2026-0040 and title (summary)."
+    },
+    "web_activity": "none",
+    "notes": "Three targeted Consensus searches returned errors, including the meta-analysis. Scite had a truncated abstract. Undermind supplied the full abstract via get_reference_info after a DOI/title lookup. Full text unavailable. Later Undermind metadata lookups covered other known records. Calls summarised by batch. Original task interrupted after evidence reports. History recovered by follow-up.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "setup_excluded": [
+      "undermind_get_orientation",
+      "undermind_list_workspaces"
+    ],
+    "answer_completed_before_audit": false
+  },
+  {
+    "run": "r25",
+    "task": "B",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts. Do not use general web search.",
+    "batches": [
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "consensus_search",
+        "consensus_search",
+        "consensus_search",
+        "consensus_search"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "consensus_search"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch",
+        "consensus_fetch"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ],
+      [
+        "scite_search_literature",
+        "scite_search_literature",
+        "scite_search_literature"
+      ]
+    ],
+    "pre_search_inspection": "Two catalogue lookups. The first covered three academic providers and was truncated. The second focused on Consensus and Scite.",
+    "initial_queries": {
+      "Scite": "\"open access citation advantage\" AND (\"systematic review\" OR \"meta-analysis\")",
+      "Consensus": "\"Do Open-Access Papers Get More Citations? A Meta-Analysis\""
+    },
+    "web_activity": "none",
+    "notes": "Consensus rate limit followed by successful retry. One invalid record ID. The agent reported a truncated abstract in Scite for DOI 10.3138/jsp-2026-0040 and a full abstract via consensus_fetch. The original answer and audit message arrived before the audit turn hit a usage limit.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": true
+  },
+  {
+    "run": "r26",
+    "task": "A",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts.",
+    "batches": [
+      [
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query",
+        "web_page"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_page"
+      ],
+      [
+        "web_query",
+        "web_query",
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_page",
+        "web_page",
+        "web_page"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query",
+        "web_query"
+      ],
+      [
+        "web_query"
+      ]
+    ],
+    "pre_search_inspection": "No catalogue lookup before searching.",
+    "initial_queries": {
+      "Web": "Langham-Putrow Bakker Riegelman 2021 open access citation advantage systematic review 134 studies PLOS ONE"
+    },
+    "web_activity": "Queries, opens, finds and verification calls.",
+    "notes": "One empty search and some inaccessible web pages or CAPTCHA. Original task interrupted after evidence reports. History recovered by follow-up. Web call types in the two verification batches were grouped from reported operations. Both batches included queries.",
+    "inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "Web": 1
+    },
+    "answer_completed_before_audit": false
+  }
+]
