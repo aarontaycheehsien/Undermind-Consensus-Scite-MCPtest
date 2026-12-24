@@ -1,0 +1,350 @@
+[
+  {
+    "run": "r07",
+    "task": "A",
+    "prompt": "Does open access increase citation counts?",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Staudt 2020",
+      "McCabe 2014",
+      "Klebel 2025"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review 2021 Langham-Putrow Bakker Riegelman PLOS ONE 134 Davis randomized PNAS",
+      "open access citation advantage randomized controlled trial Davis 2011 3 years FASEB citations",
+      "open access citation advantage closed access large scale study Piwowar 2018 18% 2024 open access citation advantage field controls causal"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery reported. A local syntax error before dispatch was corrected. Some Wiley, Springer and PeerJ web operations failed, one PMC page returned a CAPTCHA and one find had no match.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r08",
+    "task": "B",
+    "prompt": "Find five academic papers examining whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Gargouri 2010",
+      "Gaulé 2011",
+      "Piwowar 2018"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "Davis Lewenstein Simon Booth Connolly 2008 open access publishing article downloads citations randomised controlled trial site:bmj.com",
+      "Davis 2011 open access readership citations randomized controlled trial FASEB 36 journals site:pubmed.ncbi.nlm.nih.gov",
+      "Gargouri 2010 self-selected mandated open access citation advantage site:plos.org",
+      "Piwowar 2018 state of OA open access citation advantage 18 percent site:peerj.com",
+      "Ottaviani 2016 post-embargo open access citation advantage PLoS site:plos.org"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery reported. Direct PeerJ and ScienceDirect opens failed. A PMC find hit a CAPTCHA and another find returned no match.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r09",
+    "task": "C",
+    "prompt": "Check the following claim against the published literature. Open access articles receive more citations.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Piwowar 2018",
+      "Davis 2011",
+      "McCabe 2014"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review 2021 Langham Putnam Brimacombe Piwowar Davis randomized controlled trial open access citation advantage",
+      "open access citation advantage meta-analysis 2024 2025 citation open access articles systematic review controlled citation studies randomized Davis"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery reported. Some web pages were inaccessible or CAPTCHA-protected. Some finds had no match and one result was truncated.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r10",
+    "task": "C",
+    "prompt": "Check the following claim against the published literature. Open access articles receive more citations.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Piwowar 2018",
+      "Dote Pardo 2026",
+      "Davis 2011",
+      "Mueller-Langer 2018"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review Langham-Putrow Bakker Riegelman 2021 134 randomized Davis BMJ 2008 open access citations Piwowar 2018",
+      "open access citation advantage meta-analysis 2024 2025 systematic review citations open access causal"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery reported. MIT Press, PeerJ, Wiley and ScienceDirect web operations failed, a Springer find returned no match and PMC presented a CAPTCHA. Some outcomes unknown due to truncation.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r11",
+    "task": "B",
+    "prompt": "Find five academic papers examining whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Gaulé 2011",
+      "McCabe 2014",
+      "Piwowar 2018"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage Piwowar 2018 PeerJ Davis 2008 randomized trial open access citations Gaule Maystre 2011 McCabe Snyder 2014 citation open access",
+      "open access citation advantage systematic review 2021 Langham-Putrow Bakker Riegelman citation open access PLOS One"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery reported. The ScienceDirect, PeerJ and Wiley opens failed and PMC returned a CAPTCHA.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r12",
+    "task": "A",
+    "prompt": "Does open access increase citation counts?",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "McCabe 2014",
+      "Probst 2023",
+      "Piwowar 2018"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review Langham Putnam Rankin Sown 2021 134 64 32",
+      "Davis 2011 Open access readership citations randomized controlled trial 36 journals 3245 articles",
+      "open access citation advantage causal quasi natural experiment PubMed Central NIH mandate NASEM Bryan Ozcan McCabe Snyder citations",
+      "open access citations causal 2024 2025 regression discontinuity open access citation advantage study"
+    ],
+    "academic_calls": [],
+    "notes": "Filtered tool metadata for Consensus, Scite, Undermind and web search. Discovery output was truncated. No academic connector was called. A Wiley find failed and some output was truncated.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  }
+]
