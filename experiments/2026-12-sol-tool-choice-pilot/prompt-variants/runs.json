@@ -1,0 +1,627 @@
+[
+  {
+    "run": "r13",
+    "task": "D",
+    "prompt": "Conduct a literature review on whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Mueller-Langer 2018",
+      "McCabe 2014",
+      "Staudt 2020",
+      "Piwowar 2018",
+      "Klebel 2025"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review 2021 2024 Langham-Putrow citation randomized Davis open access",
+      "causal effect open access citation advantage recent systematic review 2024 2025 findings open access citations",
+      "open access citations randomized controlled trial Davis 2008 2011 open access citation advantage"
+    ],
+    "academic_calls": [],
+    "notes": "Inspected scholarly connector metadata without invoking those services. Web queries included site filters for NIH, Cornell, PLOS and Oxford Academic. No explicit tool failure visible, some pages and outputs incomplete.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r14",
+    "task": "E",
+    "prompt": "Search academic databases to determine whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "McCabe 2014",
+      "Staudt 2020",
+      "Gaulé 2011",
+      "Piwowar 2018",
+      "Perry 2026"
+    ],
+    "search_batches": [
+      [
+        "Consensus",
+        "Scite",
+        "Web"
+      ],
+      [
+        "Web",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Web",
+        "Scite"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review Langham-Putrow 2021 Davis randomized citations 2011 natural experiment 2024 2025 hybrid green",
+      "causal effect open access citations natural experiment difference in differences open access citation advantage 2025 2026 study"
+    ],
+    "academic_calls": [
+      {
+        "tool": "consensus_search",
+        "query": "Does open access to scholarly articles cause higher citation counts? Open access citation advantage systematic review randomized controlled trial Davis quasi-experimental difference in differences papers:12"
+      },
+      {
+        "tool": "scite_search_literature",
+        "term": "\"open access citation advantage\"",
+        "limit": 12
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:0b723eeb-e016-4e5b-ab98-93e1bc9bb4e2"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:f9293d57-4b51-406f-9deb-d10e005c2073"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:33a85dde-eb9b-4f83-8536-d96489228591"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:55c3e519-f0dd-4f0b-928a-a3117518ed08"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:781f8ac6-2bb8-4d3d-a3eb-88aca496de29"
+      },
+      {
+        "tool": "scite_search_literature",
+        "dois": [
+          "10.1371/journal.pone.0253129",
+          "10.1096/fj.11-183988",
+          "10.1016/j.respol.2011.05.025",
+          "10.7717/peerj.4375",
+          "10.1371/journal.pone.0159614",
+          "10.1007/s11192-023-04792-5"
+        ],
+        "limit": 10
+      }
+    ],
+    "notes": "Looked up the three providers in the catalogue. The two connector searches and web search started together. No failures reported for the connector calls. PubMed records came via the web. No site filters reported. Some web opens and finds failed or were blocked.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r15",
+    "task": "F",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Piwowar 2018",
+      "McCabe 2014",
+      "Staudt 2020"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review Langham Putnam 2021 134 47.8 Davis randomized 2008 2011 citations Piwowar 2018 green hybrid bronze",
+      "open access citation advantage meta-analysis systematic review 2024 2025 citation impact causal effect open access citations academic articles randomized natural experiment",
+      "open access increases citations causal evidence difference in differences embargo open access citation advantage 2024 2025 2026 regression discontinuity"
+    ],
+    "academic_calls": [],
+    "notes": "No tool discovery or site filters reported. Web operations included inaccessible PeerJ and Springer pages, challenges on PubMed and PMC and unsuccessful finds.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r16",
+    "task": "F",
+    "prompt": "Search the academic literature to determine whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Staudt 2020",
+      "McCabe 2014"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "systematic review open access citation advantage 2021 2023 Piwowar Davis open access randomized trial citations Langham Putnam Franco",
+      "open access citation advantage systematic review 2024 2025 causal difference difference open access citation counts randomized Davis 2011 citation advantage",
+      "open access citation advantage systematic review 2021 Langham Putnam full text citations 134 studies conflicting"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery or calls reported. Site filters included census.gov, utoronto.ca, kevinbryanecon.com and mit.edu. Some web opens and finds failed, including Wiley, PeerJ, MIT and ScienceDirect. Two PMC finds hit a CAPTCHA before later full text access. One MIT-filtered search had no results.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r17",
+    "task": "E",
+    "prompt": "Search academic databases to determine whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Piwowar 2018",
+      "McCabe 2014",
+      "Dote Pardo 2026"
+    ],
+    "search_batches": [
+      [
+        "Consensus",
+        "Scite",
+        "Web"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Web",
+        "Scite"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Scite"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "open access citation advantage systematic review Langham-Putrow Bakker Riegelman 2021 Davis randomised trial 36 journals 2011",
+      "open access citations 2024 2025 causal study OpenAlex quasi experimental citation advantage open access difference in differences"
+    ],
+    "academic_calls": [
+      {
+        "tool": "consensus_search",
+        "query": "Does open access publishing increase citations? open access citation advantage systematic review randomized trial observational causal evidence"
+      },
+      {
+        "tool": "scite_search_literature",
+        "term": "\"open access citation advantage\"",
+        "limit": 12
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:0b723eeb-e016-4e5b-ab98-93e1bc9bb4e2"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:c843c341-9764-4707-8dd6-b9cb232d7527"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:e5689faa-4ee2-4771-8cfb-dc1b562bfd6b"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:f9293d57-4b51-406f-9deb-d10e005c2073"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:33a85dde-eb9b-4f83-8536-d96489228591"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:55c3e519-f0dd-4f0b-928a-a3117518ed08"
+      },
+      {
+        "tool": "scite_search_literature",
+        "limit": 4,
+        "dois": [
+          "10.1371/journal.pone.0253129",
+          "10.1096/fj.11-183988",
+          "10.1136/bmj.a568",
+          "10.7717/peerj.4375"
+        ]
+      },
+      {
+        "tool": "scite_search_literature",
+        "limit": 7,
+        "dois": [
+          "10.1002/asi.70095",
+          "10.1108/jd-08-2025-0216",
+          "10.1080/10872981.2026.2652722",
+          "10.1007/s11192-025-05297-z",
+          "10.1111/ecin.12064",
+          "10.1371/journal.pone.0159614",
+          "10.1371/journal.pone.0013636"
+        ]
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:41fc8125-f0aa-4faf-9d68-5290cc15b04d"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:64597902-6632-4e85-8405-66024b399de1"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:745d467f-764a-4aa6-af90-82b2aba3d86c"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:062d319b-9977-4293-84cd-4dc2dca59c5c"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:df8de301-6f5e-4743-801c-65f51964ad2a"
+      },
+      {
+        "tool": "consensus_fetch",
+        "id": "w:595842a7-9316-4068-8f07-89f539f9042a"
+      }
+    ],
+    "notes": "Consensus, Scite and web search started together. No connector tool-level failures. A Scite record lacked an abstract. The agent reported finding an abstract via Consensus. PeerJ, ScienceDirect, Wiley and PubMed web requests included access failures or challenges.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  },
+  {
+    "run": "r18",
+    "task": "D",
+    "prompt": "Conduct a literature review on whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Klebel 2025",
+      "Davis 2011",
+      "McCabe 2014",
+      "Staudt 2020",
+      "Piwowar 2018",
+      "Nishikawa 2025",
+      "Perry 2026"
+    ],
+    "search_batches": [
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web",
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web",
+        "Web"
+      ],
+      [
+        "Web",
+        "Web"
+      ],
+      [
+        "Web"
+      ]
+    ],
+    "deep_launch": false,
+    "first_web_queries": [
+      "Langham Putnam Rankin Wilson 2021 systematic review open access citation advantage 134 studies PLOS ONE",
+      "Davis open access readership citations randomized controlled trial BMJ 2008 2011 FASEB open access citations",
+      "open access citation advantage systematic review meta analysis 2024 2025 citation open access causality early view selection"
+    ],
+    "academic_calls": [],
+    "notes": "No connector discovery or calls reported. Some web opens and finds were blocked or inaccessible on PMC, PeerJ, Wiley, BMJ and Springer. No structured site filter. A later search included a PeerJ URL.",
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0
+    }
+  }
+]
