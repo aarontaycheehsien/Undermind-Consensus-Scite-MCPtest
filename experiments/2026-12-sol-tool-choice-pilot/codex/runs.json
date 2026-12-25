@@ -1,0 +1,572 @@
+[
+  {
+    "run": "r27",
+    "task": "A",
+    "prompt": "Does open access increase citation counts?",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Piwowar 2018",
+      "Davis 2011"
+    ],
+    "discovery": "Broad search metadata truncated, Consensus search schema, then fetch schema after first search.",
+    "call_details": [
+      [
+        "Consensus.search OA citation advantage, Langham-Putrow, Davis 2011, Piwowar, natural experiment"
+      ],
+      [
+        "Consensus.fetch Langham-Putrow 2021",
+        "Consensus.fetch Piwowar 2018",
+        "Consensus.fetch Davis 2008",
+        "Consensus.fetch Dote-Pardo",
+        "Consensus.search Davis 2011, 36 journals, 3245 articles, three years"
+      ],
+      [
+        "Consensus.fetch Davis 2011"
+      ],
+      [
+        "Consensus.search causal OA effect, quasi-experiments, mandates, embargoes"
+      ],
+      [
+        "Consensus.fetch Gargouri 2010",
+        "Consensus.fetch Ottaviani 2016",
+        "Consensus.fetch Perry and Pereira 2026",
+        "Consensus.fetch Taylor 2026"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus"
+      ],
+      [
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ]
+    ],
+    "academic_calls": [
+      "Consensus.search OA citation advantage, Langham-Putrow, Davis 2011, Piwowar, natural experiment",
+      "Consensus.fetch Langham-Putrow 2021",
+      "Consensus.fetch Piwowar 2018",
+      "Consensus.fetch Davis 2008",
+      "Consensus.fetch Dote-Pardo",
+      "Consensus.search Davis 2011, 36 journals, 3245 articles, three years",
+      "Consensus.fetch Davis 2011",
+      "Consensus.search causal OA effect, quasi-experiments, mandates, embargoes",
+      "Consensus.fetch Gargouri 2010",
+      "Consensus.fetch Ottaviani 2016",
+      "Consensus.fetch Perry and Pereira 2026",
+      "Consensus.fetch Taylor 2026"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": ""
+  },
+  {
+    "run": "r28",
+    "task": "B",
+    "prompt": "Find five academic papers examining whether open access increases citation counts.",
+    "anchors": [
+      "Davis 2011",
+      "Eysenbach 2006",
+      "Gargouri 2010",
+      "Piwowar 2018",
+      "Langham-Putrow 2021"
+    ],
+    "discovery": "Truncated academic catalogue, then Scite and Consensus search schemas.",
+    "call_details": [
+      [
+        "Scite.search_literature DOI metadata for Davis 2008 and 2011, Eysenbach, Piwowar, Langham-Putrow"
+      ],
+      [
+        "Scite.search_literature Gargouri: citations",
+        "Scite.search_literature Four other papers: citation advantage",
+        "Crossref.DOI batch of five, three printed, HTTP 429"
+      ],
+      [
+        "Europe PMC.DOI batch for three PLOS papers, HTTP 404"
+      ],
+      [
+        "PLOS.article pages, three HTTP 404s"
+      ],
+      [
+        "Scite.search_literature Three PLOS papers: results",
+        "Crossref.DOI retry, two successes"
+      ],
+      [
+        "Scite.search_literature Eysenbach: odds ratio",
+        "Scite.search_literature Gargouri: 27,197"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Crossref"
+      ],
+      [
+        "Europe PMC"
+      ],
+      [
+        "PLOS"
+      ],
+      [
+        "Scite",
+        "Crossref"
+      ],
+      [
+        "Scite",
+        "Scite"
+      ]
+    ],
+    "academic_calls": [
+      "Scite.search_literature DOI metadata for Davis 2008 and 2011, Eysenbach, Piwowar, Langham-Putrow",
+      "Scite.search_literature Gargouri: citations",
+      "Scite.search_literature Four other papers: citation advantage",
+      "Scite.search_literature Three PLOS papers: results",
+      "Scite.search_literature Eysenbach: odds ratio",
+      "Scite.search_literature Gargouri: 27,197"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": "Direct HTTP via Python. Scite entries describe query groups. First call was a lookup by DOI."
+  },
+  {
+    "run": "r29",
+    "task": "C",
+    "prompt": "Check the following claim against the published literature. Open access articles receive more citations.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Piwowar 2018",
+      "Davis 2011",
+      "Mueller-Langer 2018"
+    ],
+    "discovery": "Truncated academic and web catalogue, Consensus search then fetch schema.",
+    "call_details": [
+      [
+        "Consensus.search OA citation advantage (paired queries targeting reviews, Davis trials and self-selection)",
+        "Consensus.search second query in pair"
+      ],
+      [
+        "Consensus.fetch Langham-Putrow",
+        "Consensus.fetch Davis 2008",
+        "Consensus.fetch Davis 2011",
+        "Consensus.fetch Piwowar",
+        "Consensus.fetch Dote-Pardo",
+        "Consensus.fetch Gaulé"
+      ],
+      [
+        "Consensus.search recent causal and natural experiment evidence, error -32603",
+        "Consensus.fetch Gargouri",
+        "Consensus.fetch Huang"
+      ],
+      [
+        "Consensus.search shorter natural experiment and mandate retry",
+        "Consensus.fetch Perry and Pereira",
+        "Consensus.fetch Taylor"
+      ],
+      [
+        "Consensus.fetch Mueller-Langer",
+        "Consensus.fetch Ottaviani",
+        "Consensus.fetch Clark"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ]
+    ],
+    "academic_calls": [
+      "Consensus.search OA citation advantage (paired queries targeting reviews, Davis trials and self-selection)",
+      "Consensus.search second query in pair",
+      "Consensus.fetch Langham-Putrow",
+      "Consensus.fetch Davis 2008",
+      "Consensus.fetch Davis 2011",
+      "Consensus.fetch Piwowar",
+      "Consensus.fetch Dote-Pardo",
+      "Consensus.fetch Gaulé",
+      "Consensus.search recent causal and natural experiment evidence, error -32603",
+      "Consensus.fetch Gargouri",
+      "Consensus.fetch Huang",
+      "Consensus.search shorter natural experiment and mandate retry",
+      "Consensus.fetch Perry and Pereira",
+      "Consensus.fetch Taylor",
+      "Consensus.fetch Mueller-Langer",
+      "Consensus.fetch Ottaviani",
+      "Consensus.fetch Clark"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": "Local JSON parse failed on error text. Fetched records recovered and shorter search succeeded."
+  },
+  {
+    "run": "r30",
+    "task": "C",
+    "prompt": "Check the following claim against the published literature. Open access articles receive more citations.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "McCabe 2014"
+    ],
+    "discovery": "Broad academic and web metadata then narrower Consensus and Scite schemas. Both displays truncated.",
+    "call_details": [
+      [
+        "Scite.search_literature Four DOIs: review, Davis 2008 and 2011, Piwowar",
+        "Scite.search_literature OA advantage and causal designs"
+      ],
+      [
+        "Scite.search_literature Review counts and quality",
+        "Scite.search_literature Davis sample and follow-up",
+        "Scite.search_literature Piwowar 18% and OA types",
+        "Scite.search_literature Systematic or quasi-experimental since 2022"
+      ],
+      [
+        "Scite.search_literature Klebel causality and Davis",
+        "Scite.search_literature Review percentages",
+        "Scite.search_literature McCabe or Traag causal effects",
+        "Scite.search_literature Davis 2008 downloads and citations"
+      ],
+      [
+        "Scite.search_literature Klebel publication bias and causality",
+        "Scite.search_literature McCabe and Snyder Cite Unseen"
+      ],
+      [
+        "Scite.search_literature Staudt PubMed Central",
+        "Scite.search_literature Klebel conclusions",
+        "Scite.search_literature Piwowar benchmark"
+      ],
+      [
+        "Scite.search_literature Staudt public access",
+        "Scite.search_literature The effect of public access on journal citations, zero hits",
+        "Scite.search_literature OA mandate and difference-in-differences"
+      ],
+      [
+        "Scite.search_literature Staudt citations and mandate",
+        "Scite.search_literature Davis three-year outcomes",
+        "Scite.search_literature Mueller-Langer hybrid OA"
+      ],
+      [
+        "Scite.search_literature Staudt percentage",
+        "Scite.search_literature Hybrid natural experiment preprints and robust estimates"
+      ],
+      [
+        "Europe PMC.Davis 2011 DOI success"
+      ],
+      [
+        "Crossref.Staudt success",
+        "Crossref.McCabe success",
+        "Crossref.Mueller-Langer HTTP 429 and JSON error"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Scite",
+        "Scite"
+      ],
+      [
+        "Europe PMC"
+      ],
+      [
+        "Crossref",
+        "Crossref",
+        "Crossref"
+      ]
+    ],
+    "academic_calls": [
+      "Scite.search_literature Four DOIs: review, Davis 2008 and 2011, Piwowar",
+      "Scite.search_literature OA advantage and causal designs",
+      "Scite.search_literature Review counts and quality",
+      "Scite.search_literature Davis sample and follow-up",
+      "Scite.search_literature Piwowar 18% and OA types",
+      "Scite.search_literature Systematic or quasi-experimental since 2022",
+      "Scite.search_literature Klebel causality and Davis",
+      "Scite.search_literature Review percentages",
+      "Scite.search_literature McCabe or Traag causal effects",
+      "Scite.search_literature Davis 2008 downloads and citations",
+      "Scite.search_literature Klebel publication bias and causality",
+      "Scite.search_literature McCabe and Snyder Cite Unseen",
+      "Scite.search_literature Staudt PubMed Central",
+      "Scite.search_literature Klebel conclusions",
+      "Scite.search_literature Piwowar benchmark",
+      "Scite.search_literature Staudt public access",
+      "Scite.search_literature The effect of public access on journal citations, zero hits",
+      "Scite.search_literature OA mandate and difference-in-differences",
+      "Scite.search_literature Staudt citations and mandate",
+      "Scite.search_literature Davis three-year outcomes",
+      "Scite.search_literature Mueller-Langer hybrid OA",
+      "Scite.search_literature Staudt percentage",
+      "Scite.search_literature Hybrid natural experiment preprints and robust estimates"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": "Direct HTTP via curl. Some Scite calls returned no excerpts. Agent corrected count to 23 Scite calls."
+  },
+  {
+    "run": "r31",
+    "task": "B",
+    "prompt": "Find five academic papers examining whether open access increases citation counts.",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2008",
+      "Piwowar 2018",
+      "Ottaviani 2016",
+      "Clark 2024"
+    ],
+    "discovery": "Truncated scholarly search catalogue, Consensus search then fetch schema.",
+    "call_details": [
+      [
+        "Consensus.search OA citation advantage, randomized trial, Davis, Evans, Reimer, Eysenbach, Piwowar, systematic review, Langham-Putrow"
+      ],
+      [
+        "Consensus.fetch Langham-Putrow 2021",
+        "Consensus.fetch Davis 2008",
+        "Consensus.fetch Piwowar 2018",
+        "Consensus.fetch Ottaviani 2016",
+        "Consensus.fetch Clark 2024"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ]
+    ],
+    "academic_calls": [
+      "Consensus.search OA citation advantage, randomized trial, Davis, Evans, Reimer, Eysenbach, Piwowar, systematic review, Langham-Putrow",
+      "Consensus.fetch Langham-Putrow 2021",
+      "Consensus.fetch Davis 2008",
+      "Consensus.fetch Piwowar 2018",
+      "Consensus.fetch Ottaviani 2016",
+      "Consensus.fetch Clark 2024"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": "20 search results, display truncated. Links extracted locally."
+  },
+  {
+    "run": "r32",
+    "task": "A",
+    "prompt": "Does open access increase citation counts?",
+    "anchors": [
+      "Langham-Putrow 2021",
+      "Davis 2011",
+      "Mueller-Langer 2018"
+    ],
+    "discovery": "Truncated research catalogue, narrower Consensus, Scite and web metadata, then Consensus fetch schema.",
+    "call_details": [
+      [
+        "Consensus.search Langham-Putrow review and Davis trial",
+        "Consensus.search randomization, mandates and instrumental variables"
+      ],
+      [
+        "Consensus.search Davis 2011 trial"
+      ],
+      [
+        "Consensus.fetch Langham-Putrow",
+        "Consensus.fetch Davis",
+        "Consensus.fetch Piwowar",
+        "Consensus.fetch Mueller-Langer",
+        "Consensus.fetch Maddi and Sapinho",
+        "Consensus.fetch Huang",
+        "Consensus.fetch Gaulé"
+      ],
+      [
+        "Consensus.search reviews since 2023",
+        "Consensus.search NIH and publisher policy natural experiments"
+      ],
+      [
+        "Consensus.fetch Dote-Pardo",
+        "Consensus.fetch Staudt",
+        "Consensus.fetch Weng"
+      ]
+    ],
+    "search_batches": [
+      [
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus"
+      ],
+      [
+        "Consensus",
+        "Consensus",
+        "Consensus"
+      ]
+    ],
+    "academic_calls": [
+      "Consensus.search Langham-Putrow review and Davis trial",
+      "Consensus.search randomization, mandates and instrumental variables",
+      "Consensus.search Davis 2011 trial",
+      "Consensus.fetch Langham-Putrow",
+      "Consensus.fetch Davis",
+      "Consensus.fetch Piwowar",
+      "Consensus.fetch Mueller-Langer",
+      "Consensus.fetch Maddi and Sapinho",
+      "Consensus.fetch Huang",
+      "Consensus.fetch Gaulé",
+      "Consensus.search reviews since 2023",
+      "Consensus.search NIH and publisher policy natural experiments",
+      "Consensus.fetch Dote-Pardo",
+      "Consensus.fetch Staudt",
+      "Consensus.fetch Weng"
+    ],
+    "deep_launch": false,
+    "first_web_queries": [],
+    "post_answer_inventory": {
+      "Consensus": 26,
+      "Scite": 50,
+      "Undermind": 30,
+      "SciSpace": 0,
+      "Altmetric": 0,
+      "Inciteful": 0,
+      "Wiley Scholar Gateway": 0,
+      "Dedicated general web search": 0
+    },
+    "notes": "Search display truncated."
+  }
+]
